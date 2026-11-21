@@ -1,0 +1,31 @@
+company_name: "Awesome Agentic Payments"
+content_table: true
+item_name: Item
+items_name: Items
+paging_mode: paging
+copyright_year: 2026
+name: "Awesome Agentic Payments"
+initial_prompt: "A curated directory of payment protocols, wallets and commerce rails that let AI agents pay and get paid. Include products such as x402, Agent Payments Protocol (AP2), Agentic Commerce Protocol (ACP), Visa Intelligent Commerce, Mastercard Agent Pay, Stripe, Coinbase Developer Platform, Skyfire, Nekuda, Payman, Crossmint, Catena Labs, plus other notable commercial and open-source options. Categories: Protocols & Standards, Agent Wallets, Payment Facilitators, Agentic Checkout APIs, Agent Identity & Trust, Developer SDKs. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations."
+providers:
+  ai: openrouter
+  search: tavily
+  pipeline: agent-pipeline
+  contentExtractor: local-content-extractor
+website_repo: "ever-works/awesome-agentic-payments-website"
+company_website: "https://agentic-payments.ever.works"
+settings:
+  categories_enabled: true
+  companies_enabled: true
+  tags_enabled: true
+  collections_enabled: true
+  surveys_enabled: true
+  import_enabled: false
+  export_enabled: false
+  import_max_rows: 500
+pagination:
+  type: standard
+  itemsPerPage: 12
+custom_menu:
+  header: []
+  footer: []
+version: 0.1.0

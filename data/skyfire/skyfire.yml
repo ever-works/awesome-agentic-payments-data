@@ -1,0 +1,13 @@
+name: "Skyfire"
+description: "Payment network built for AI agents, providing agent wallets, identity, and automated settlement across stablecoins and traditional rails."
+source_url: "https://skyfire.xyz/"
+category: "Agent Wallets"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+  - "blockchain"
+  - "stablecoin"
+icon_url: "https://icons.duckduckgo.com/ip3/skyfire.xyz.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://skyfire.xyz/>\n"
+updated_at: "2026-11-21 01:02"

@@ -1,0 +1,12 @@
+- id: protocols-and-standards
+  name: "Protocols & Standards"
+- id: agent-wallets
+  name: "Agent Wallets"
+- id: payment-facilitators
+  name: "Payment Facilitators"
+- id: agentic-checkout-apis
+  name: "Agentic Checkout APIs"
+- id: agent-identity-and-trust
+  name: "Agent Identity & Trust"
+- id: developer-sdks
+  name: "Developer SDKs"

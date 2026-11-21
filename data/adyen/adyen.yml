@@ -1,0 +1,12 @@
+name: "Adyen"
+description: "Enterprise payments platform providing a single API for global payment processing, issuing, and financial services. Used by large merchants and platforms."
+source_url: "https://adyen.com/"
+category: "Payment Facilitators"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "issuing"
+icon_url: "https://icons.duckduckgo.com/ip3/adyen.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://adyen.com/>\n"
+updated_at: "2026-11-21 01:02"

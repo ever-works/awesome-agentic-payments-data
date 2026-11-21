@@ -1,0 +1,13 @@
+name: "Alchemy"
+description: "Blockchain developer platform offering APIs, SDKs, and infrastructure for building on-chain payment and wallet applications."
+source_url: "https://alchemy.com/"
+category: "Developer SDKs"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "blockchain"
+  - "infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/alchemy.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://alchemy.com/>\n"
+updated_at: "2026-11-21 01:02"

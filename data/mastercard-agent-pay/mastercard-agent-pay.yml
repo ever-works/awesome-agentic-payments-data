@@ -1,0 +1,13 @@
+name: "Mastercard Agent Pay"
+description: "Mastercard payment solution for AI agents, providing tokenization and secure checkout for agent-initiated commerce. Designed for banks and merchants enabling autonomous purchases."
+source_url: "https://developer.mastercard.com/"
+category: "Agentic Checkout APIs"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+  - "tokenization"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.mastercard.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://developer.mastercard.com/>\n"
+updated_at: "2026-11-21 01:02"

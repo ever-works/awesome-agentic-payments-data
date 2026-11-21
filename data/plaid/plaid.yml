@@ -1,0 +1,13 @@
+name: "Plaid"
+description: "Financial data network enabling identity verification, bank account linking, and payment initiation. Used for agent KYC and funding account verification."
+source_url: "https://plaid.com/"
+category: "Agent Identity & Trust"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "identity"
+  - "banking"
+icon_url: "https://icons.duckduckgo.com/ip3/plaid.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://plaid.com/>\n"
+updated_at: "2026-11-21 01:02"

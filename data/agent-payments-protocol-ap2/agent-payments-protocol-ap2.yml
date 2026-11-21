@@ -1,0 +1,12 @@
+name: "Agent Payments Protocol (AP2)"
+description: "Open payments protocol for agent-to-agent and agent-to-human transactions. Defines message formats and settlement interfaces for autonomous commerce."
+source_url: "https://ap2.org/"
+category: "Protocols & Standards"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "agent-to-agent"
+icon_url: "https://icons.duckduckgo.com/ip3/ap2.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ap2.org/>\n"
+updated_at: "2026-11-21 01:02"

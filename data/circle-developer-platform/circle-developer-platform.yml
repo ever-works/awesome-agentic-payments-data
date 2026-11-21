@@ -1,0 +1,13 @@
+name: "Circle Developer Platform"
+description: "Platform for building with USDC and euro coin, including wallets, payments, and on-chain rails. Provides APIs for programmable money and agent settlements."
+source_url: "https://circle.com/developers"
+category: "Payment Facilitators"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "blockchain"
+  - "stablecoin"
+icon_url: "https://icons.duckduckgo.com/ip3/circle.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://circle.com/developers>\n"
+updated_at: "2026-11-21 01:02"

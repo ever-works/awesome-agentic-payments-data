@@ -1,0 +1,12 @@
+name: "x402"
+description: "Open protocol that lets AI agents pay for API calls using HTTP 402 Payment Required. Designed for developers building payable endpoints and metered services."
+source_url: "https://x402.org/"
+category: "Protocols & Standards"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "http"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://x402.org/>\n"
+updated_at: "2026-11-21 01:02"

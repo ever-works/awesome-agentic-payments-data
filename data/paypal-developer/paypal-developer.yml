@@ -1,0 +1,12 @@
+name: "PayPal Developer"
+description: "PayPal's developer platform for integrating payment checkout, subscriptions, and payouts. Supports AI agent payment flows via REST APIs and SDKs."
+source_url: "https://developer.paypal.com/"
+category: "Payment Facilitators"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "checkout"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.paypal.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://developer.paypal.com/>\n"
+updated_at: "2026-11-21 01:02"
