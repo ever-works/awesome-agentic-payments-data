@@ -1,0 +1,45 @@
+name: EDGAR Intelligence API
+description: An SEC EDGAR corporate filing intelligence API for AI agents. It
+  provides company search with ticker/CIK, filing history by type
+  (10-K/10-Q/8-K/20-F), and XBRL financial facts with YoY growth rates covering
+  revenue, net income, EPS, and assets. Priced at $0.01 USDC per call on Base.
+source_url: https://edgar.hugen.tokyo
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  EDGAR Intelligence API provides SEC EDGAR corporate filing intelligence for AI
+  agents, including company search, filing history, and XBRL financial facts.
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Base
+
+
+  ## Features
+
+
+  - Company search with ticker/CIK
+
+  - Filing history by type (10-K/10-Q/8-K/20-F)
+
+  - XBRL financial facts with YoY growth rates
+
+  - Revenue, net income, EPS, assets
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+updated_at: 2026-11-28 01:35

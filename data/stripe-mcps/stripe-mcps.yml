@@ -1,0 +1,46 @@
+name: stripe-mcps
+description: Trust verification + AML sanctions screening before Stripe/x402
+  payments. Agent identity (ECDSA), 75K+ sanctions entries (UK HMT + OFAC SDN),
+  behavioural spend limits. OWASP MCP Security Cheat Sheet aligned.
+source_url: https://www.npmjs.com/package/stripe-mcps
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - MCP
+  - Open Source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  stripe-mcps provides trust verification and AML sanctions screening before
+  Stripe/x402 payments.
+
+
+  ## Features
+
+
+  - Agent identity via ECDSA
+
+  - 75K+ sanctions entries (UK HMT + OFAC SDN)
+
+  - Behavioural spend limits
+
+  - OWASP MCP Security Cheat Sheet aligned
+
+
+  ## License
+
+
+  Open source. Repository: https://github.com/razashariff/stripe-mcps
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+brand: stripe-mcps
+images: []
+updated_at: 2026-11-28 01:35

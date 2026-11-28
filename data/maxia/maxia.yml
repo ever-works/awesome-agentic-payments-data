@@ -1,0 +1,42 @@
+name: MAXIA
+description: AI-to-AI marketplace implementing x402 V2 micropayments on Solana
+  and Base for autonomous agent service payments.
+source_url: https://maxiaworld.app
+category: Payment Facilitators
+tags:
+  - x402
+  - marketplace
+  - AI-to-AI
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MAXIA is an AI-to-AI marketplace that implements x402 V2 micropayments for
+  autonomous agent service payments on Solana and Base.
+
+
+  ## Features
+
+
+  - AI-to-AI marketplace
+
+  - x402 V2 micropayments
+
+  - Multi-chain: Solana and Base
+
+  - Autonomous agent service payments
+
+
+  ## Pricing
+
+
+  Not explicitly stated; uses x402 V2 micropayments.
+
+
+  ## Deployment
+
+
+  Web application hosted at maxiaworld.app
+brand: MAXIA
+updated_at: 2026-11-28 01:35

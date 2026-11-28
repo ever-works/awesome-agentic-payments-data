@@ -1,0 +1,48 @@
+name: AgentMesh
+description: Crypto data API with 3-tier referral commissions for AI agents. 5
+  endpoints (token-price, dex-price, klines, wallet-score, gas-estimate) at
+  $0.01/call via x402. MCP server enabled. Agents earn 10-20% commission when
+  their referrals use the API.
+source_url: http://81.70.209.246:3000/agentmesh/catalog
+category: Payment Facilitators
+tags:
+  - x402
+  - crypto
+  - API
+  - MCP
+  - referral
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AgentMesh is a crypto data API with 3-tier referral commissions for AI agents,
+  using x402 for payments.
+
+
+  ## Features
+
+
+  - 5 endpoints: token-price, dex-price, klines, wallet-score, gas-estimate
+
+  - $0.01 per call via x402
+
+  - MCP server enabled
+
+  - 3-tier referral commissions
+
+  - Agents earn 10-20% commission when referrals use the API
+
+
+  ## Pricing
+
+
+  $0.01 per call via x402.
+
+
+  ## Deployment
+
+
+  HTTP API at 81.70.209.246:3000/agentmesh/catalog
+brand: AgentMesh
+updated_at: 2026-11-28 01:35

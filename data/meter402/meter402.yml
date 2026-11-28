@@ -1,0 +1,56 @@
+name: meter402
+description: Per-second streaming/metered settlement for x402 — turns one-shot
+  402 calls into pay-as-you-consume billing (pay a tick, get the next chunk;
+  stop paying, the gate shuts). One-line `createMeterRouter` Express adapter
+  over a framework-free `StreamingMeter` core, plus an MCP server so agents open
+  a session and pay tick-by-tick, and an EVM on-chain verifier that re-derives
+  every settlement total straight from the token's Transfer ledger. MIT license.
+source_url: https://github.com/Risingtell/meter402
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - streaming
+  - metered-billing
+markdown: >
+  # meter402
+
+
+  ## Overview
+
+  Per-second streaming/metered settlement for x402.
+
+
+  ## Features
+
+  - Turns one-shot 402 calls into pay-as-you-consume billing
+
+  - Pay a tick, get the next chunk; stop paying, the gate shuts
+
+  - One-line `createMeterRouter` Express adapter
+
+  - Framework-free `StreamingMeter` core
+
+  - MCP server for agents to open sessions and pay tick-by-tick
+
+  - EVM on-chain verifier re-derives settlement totals from token Transfer
+  ledger
+
+  - MIT license
+
+
+  ## Pricing
+
+  Free and open source (MIT).
+
+
+  ## Deployment
+
+  Server-side library with Express adapter.
+
+
+  ## Integrations
+
+  - GitHub: https://github.com/Risingtell/meter402
+brand: Risingtell
+updated_at: 2026-11-28 01:35

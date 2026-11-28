@@ -1,0 +1,52 @@
+name: Banking Bodyguard
+description: A real-time cbBTC whale movement signal service on Base. It
+  provides scored sentiment (1-10), impact vs 24h DEX volume, and
+  HOLD/TIGHTEN_STOP/EXIT recommendations, indexing approximately 500K signals.
+  x402 enforced at $0.10 USDC per call on Base. Currently in free pilot during
+  CDP facilitator integration.
+source_url: https://bodyguard.finance
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - Freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Banking Bodyguard delivers real-time cbBTC whale movement signals on Base,
+  including scored sentiment, DEX volume impact analysis, and trading
+  recommendations.
+
+
+  ## Pricing
+
+
+  - $0.10 USDC per call on Base (x402 enforced)
+
+  - Currently in free pilot during CDP facilitator integration
+
+
+  ## Features
+
+
+  - Scored sentiment (1-10)
+
+  - Impact vs 24h DEX volume
+
+  - HOLD/TIGHTEN_STOP/EXIT recommendations
+
+  - ~500K signals indexed
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+  - CDP facilitator integration (in progress)
+updated_at: 2026-11-28 01:35

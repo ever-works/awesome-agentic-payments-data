@@ -1,0 +1,52 @@
+name: BORT Inference
+description: OpenAI-compatible LLM chat completions for AI agents on BNB Chain.
+  deepseek-v4-flash at 0.02 $U per call via POST /v1/chat/completions, settled
+  with EIP-3009 transferWithAuthorization (x402, scheme exact/eip3009 on
+  eip155:56). The facilitator sponsors gas so the buyer needs only $U.
+source_url: https://api.bortagent.xyz
+category: Developer SDKs
+tags:
+  - x402
+  - llm
+  - bnb-chain
+  - openai-compatible
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BORT Inference provides OpenAI-compatible LLM chat completions for AI agents
+  on BNB Chain.
+
+
+  ## Features
+
+
+  - OpenAI-compatible LLM chat completions
+
+  - deepseek-v4-flash model
+
+  - POST /v1/chat/completions
+
+  - Settled with EIP-3009 transferWithAuthorization
+
+  - x402 scheme exact/eip3009 on eip155:56
+
+  - Facilitator sponsors gas — buyer needs only $U
+
+  - No account, no API key
+
+
+  ## Pricing
+
+
+  - 0.02 $U per call
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: BORT
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,27 @@
+name: x402scan Explorer
+description: Blockchain explorer for x402 payments with transaction search and
+  verification, payment requirement inspection, and settlement status tracking.
+source_url: https://x402scan.com
+category: Monitoring
+tags:
+  - x402
+  - Pay Per Call
+  - Base
+featured: false
+markdown: |-
+  ## Overview
+
+  x402scan Explorer is a blockchain explorer dedicated to x402 payments.
+
+  ## Features
+
+  - Transaction search and verification
+  - Payment requirement inspection
+  - Settlement status tracking
+
+  ## Pricing
+
+  Free to use blockchain explorer.
+brand: x402scan
+images: []
+updated_at: 2026-11-28 01:35

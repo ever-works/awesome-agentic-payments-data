@@ -1,0 +1,47 @@
+name: AIAgentStore.ai
+description: Insights for founders with x402 payments. Provides marketplace
+  analytics and insights for AI agent founders using x402 payment rails.
+source_url: https://aiagentstore.ai/developer
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AIAgentStore.ai provides insights and analytics for AI agent founders, with
+  payment support via x402 rails.
+
+
+  ## Features
+
+
+  - Insights for AI agent founders
+
+  - Marketplace analytics
+
+  - x402 payment support
+
+
+  ## Pricing
+
+
+  - Pay-per-use via x402
+
+
+  ## Deployment
+
+
+  Cloud-hosted at aiagentstore.ai
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+brand: AIAgentStore.ai
+images:
+  - https://aiagentstore.ai/og.png
+updated_at: 2026-11-28 01:35

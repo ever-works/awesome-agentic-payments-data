@@ -1,0 +1,50 @@
+name: CIPHER Premium
+description: Next.js 16 paywall with 4 gated Solana-quant chapters covering MEV
+  deep-dive, 3-tier wallet, Canadian compliance, and Oracle Cloud Always Free.
+  Charges $0.25 USDC/Base per fetch. Uses a hand-rolled proxy.ts with no
+  facilitator dependencies at advertise time.
+source_url: https://cipher-x402.vercel.app
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - Next.js
+  - Solana
+  - paywall
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CIPHER Premium is a Next.js 16 paywall application that gates access to
+  Solana-quant content chapters. It charges per-fetch via x402 on Base.
+
+
+  ## Features
+
+
+  - Next.js 16 paywall
+
+  - 4 gated Solana-quant chapters: MEV deep-dive, 3-tier wallet, Canadian
+  compliance, Oracle Cloud Always Free
+
+  - $0.25 USDC/Base per fetch
+
+  - Hand-rolled proxy.ts
+
+  - No facilitator dependencies at advertise time
+
+
+  ## Pricing
+
+
+  - $0.25 USDC/Base per fetch via x402
+
+
+  ## Deployment
+
+
+  Cloud-hosted (Vercel)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

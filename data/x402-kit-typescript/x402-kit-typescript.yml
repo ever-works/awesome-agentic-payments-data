@@ -1,0 +1,45 @@
+name: x402-kit (TypeScript)
+description: MIT-licensed Express middleware + slug-routed multi-tenant data
+  plane that powers x402-saas. Includes 38 tests with real x402.rs facilitator
+  wired in.
+source_url: https://github.com/kite-builds-erik/x402-kit
+category: Developer SDKs
+tags:
+  - open-source
+  - typescript
+  - x402
+  - middleware
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402-kit is a MIT-licensed Express middleware and slug-routed multi-tenant
+  data plane that powers x402-saas. It includes 38 tests with a real x402.rs
+  facilitator wired in.
+
+
+  ## Key Features
+
+
+  - MIT-licensed Express middleware
+
+  - Slug-routed multi-tenant data plane
+
+  - Powers x402-saas hosted onboarding proxy
+
+  - 38 tests with real x402.rs facilitator wired in
+
+
+  ## Deployment
+
+
+  Self-hostable from GitHub repository.
+
+
+  ## License
+
+
+  MIT license.
+brand: x402-kit
+updated_at: 2026-11-28 01:35

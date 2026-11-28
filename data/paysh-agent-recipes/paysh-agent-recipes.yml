@@ -1,0 +1,71 @@
+name: paysh-agent-recipes
+description: Copy-pasteable recipes for AI agents that pay per request over
+  pay.sh (backed by Solana Foundation and Google Cloud), no API keys required.
+  Each recipe is a single script with a dry-run demo, including wallet
+  whale-watchers that alert via SMS and realtime block-scans with pluggable
+  sinks (Telegram, webhook, websocket, stdout).
+source_url: https://github.com/nickisanders/paysh-agent-recipes
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - ai-powered
+markdown: >-
+  ## Overview
+
+
+  paysh-agent-recipes is an open-source collection of copy-pasteable scripts for
+  AI agents that need to make payments per request via pay.sh. No API keys are
+  required; each recipe is a standalone script with a dry-run demo mode.
+
+
+  ## Features
+
+
+  - Copy-pasteable payment recipes for AI agents
+
+  - Pay-per-request model via pay.sh
+
+  - No API keys required
+
+  - Each recipe is a single script
+
+  - Dry-run demo mode included
+
+  - Wallet whale-watchers with SMS alerts
+
+  - Realtime block-scanning capability
+
+  - Pluggable sinks: Telegram, webhook, websocket, stdout
+
+  - Backed by Solana Foundation and Google Cloud
+
+
+  ## Pricing
+
+
+  Free and open-source; per-request payment costs apply when recipes are
+  executed.
+
+
+  ## License
+
+
+  Open source (license not specified in source).
+
+
+  ## Deployment
+
+
+  Self-hosted scripts; deployable anywhere.
+
+
+  ## Integrations
+
+
+  - pay.sh payment infrastructure
+
+  - Solana blockchain
+
+  - SMS, Telegram, webhook, websocket, stdout sinks
+updated_at: 2026-11-28 01:35

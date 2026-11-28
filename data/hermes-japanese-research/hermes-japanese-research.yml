@@ -1,0 +1,46 @@
+name: Hermes Japanese Research
+description: AI-powered research service covering Nikkei news, corporate
+  earnings, and Bank of Japan policy summaries for the Japanese market. Priced
+  at $0.02 USDC per call via x402.
+source_url: https://base-worker-01.j23726919.workers.dev/api/japanese-research
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - AI-Powered
+  - API
+  - research
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hermes Japanese Research delivers AI summaries of Nikkei news, corporate
+  earnings, and BOJ policy for the Japanese market.
+
+
+  ## Features
+
+
+  - Nikkei news monitoring
+
+  - Corporate earnings analysis
+
+  - BOJ policy summaries
+
+  - AI-generated summaries
+
+  - x402 pay-per-call pricing
+
+
+  ## Pricing
+
+
+  $0.02 USDC per call via x402.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API (Cloudflare Workers).
+brand: Hermes
+updated_at: 2026-11-28 01:35

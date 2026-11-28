@@ -1,0 +1,59 @@
+name: CYBERA Compliance API
+description: A crypto compliance suite for AI agents with VASP address
+  identification (20,468 addresses, 29 chains), risk scoring (0-100 with signal
+  detection), and sanctions/mixer screening (single + batch). Three endpoints at
+  $0.01 USDC per call on Base. Open source at GitHub.
+source_url: https://compliance-api-ruddy.vercel.app
+category: Agent Identity & Trust
+tags:
+  - x402
+  - API
+  - Paid
+  - Open Source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CYBERA Compliance API is a crypto compliance suite for AI agents offering VASP
+  address identification, risk scoring, and sanctions/mixer screening.
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Base
+
+
+  ## Features
+
+
+  - VASP address identification (20,468 addresses, 29 chains)
+
+  - Risk scoring (0-100 with signal detection)
+
+  - Sanctions/mixer screening (single + batch)
+
+  - Three endpoints
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+
+  ## License
+
+
+  Open source. Repository available on GitHub.
+
+
+  ## Repository
+
+
+  https://github.com/tedddb-ai/compliance-api
+brand: tedddb-ai
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,50 @@
+name: swornly
+description: Deterministic, signed-receipt tools for AI agents — every answer
+  returns an HMAC-signed, re-verifiable receipt. Includes /dry-run/command,
+  /diff/mcp-schema, /snapshot/tool-contract, /convert (Markdown→PDF),
+  /receipts/verify (free). $0.005-$0.02 USDC per call on Base Sepolia testnet
+  (mainnet pending).
+source_url: https://swornly.luci.ws
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  swornly provides deterministic, signed-receipt tools for AI agents. Every
+  answer returns an HMAC-signed, re-verifiable receipt.
+
+
+  ## Features
+
+
+  - HMAC-signed, re-verifiable receipts
+
+  - /dry-run/command: checks if shell/git command is destructive + blast radius
+  before execution
+
+  - /diff/mcp-schema: breaking vs non-breaking MCP tools/list changes
+
+  - /snapshot/tool-contract: stable tools/list fingerprint for contract pinning
+
+  - /convert: Markdown to PDF
+
+  - /receipts/verify: free receipt verification
+
+
+  ## Pricing
+
+
+  $0.005-$0.02 USDC per call on Base Sepolia testnet (mainnet pending).
+
+
+  ## Deployment
+
+
+  Cloud-hosted API.
+updated_at: 2026-11-28 01:35

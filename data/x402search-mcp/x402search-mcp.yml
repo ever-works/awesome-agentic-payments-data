@@ -1,0 +1,38 @@
+name: x402search MCP
+description: x402search MCP searches 14,000+ x402-enabled HTTP APIs by keyword.
+  It is the largest x402 API index available. Agents pay $0.01 USDC per search
+  on Base mainnet with no API keys required. Available on npm and PyPI; also
+  live as an ACP agent on Virtuals Protocol (ID 22531).
+source_url: https://github.com/x402-index/x402search-mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - search
+  - api-index
+markdown: |-
+  ## Overview
+
+  x402search MCP is an MCP server for searching x402-enabled HTTP APIs.
+
+  ## Features
+
+  - Search 14,000+ x402-enabled HTTP APIs by keyword
+  - Largest x402 API index available
+  - Agents pay $0.01 USDC per search on Base mainnet
+  - No API keys required
+  - Available on npm and PyPI
+  - Also live as ACP agent on Virtuals Protocol (ID 22531)
+
+  ## Pricing
+
+  $0.01 USDC per search on Base mainnet.
+
+  ## Deployment
+
+  npm/PyPI package (MCP server).
+brand: x402search
+images: []
+updated_at: 2026-11-28 01:35

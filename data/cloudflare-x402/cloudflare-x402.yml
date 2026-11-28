@@ -1,0 +1,30 @@
+name: Cloudflare x402
+description: Edge computing facilitator on Base/Ethereum with deferred settlement.
+source_url: https://blog.cloudflare.com/x402/
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - cloudflare
+  - edge
+markdown: |
+  # Cloudflare x402
+
+  ## Overview
+  Edge computing x402 facilitator.
+
+  ## Features
+  - Edge computing facilitator
+  - Base/Ethereum support
+  - Deferred settlement
+
+  ## Pricing
+  Not specified in source.
+
+  ## Deployment
+  Hosted service on Cloudflare edge.
+
+  ## Integrations
+  - Blog: https://blog.cloudflare.com/x402/
+brand: Cloudflare
+updated_at: 2026-11-28 01:35

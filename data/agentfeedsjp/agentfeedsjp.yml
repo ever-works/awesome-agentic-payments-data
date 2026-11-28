@@ -1,0 +1,54 @@
+name: agentfeeds.jp
+description: Japan regulatory, sanctions & DEX market data for AI agents. 27
+  paid endpoints ($0.001-$0.05) covering FSA/e-Gov regulatory events, MOF/OFAC
+  sanctions screening, and Base DEX spread/peg statistics. REST + MCP.
+source_url: https://api.agentfeeds.jp
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - USDC
+  - regulatory-data
+  - Japan
+  - MCP
+  - sanctions-screening
+markdown: >-
+  ## Overview
+
+
+  agentfeeds.jp provides Japan-focused regulatory, sanctions, and DEX market
+  data for AI agents. It offers 27 paid endpoints covering Japanese regulatory
+  events, sanctions screening, and Base DEX market statistics.
+
+
+  ## Features
+
+
+  - 27 paid endpoints
+
+  - FSA/e-Gov regulatory events (Japan)
+
+  - MOF/OFAC sanctions screening
+
+  - Base DEX spread/peg statistics
+
+  - REST API
+
+  - MCP interface
+
+  - Pay-per-endpoint pricing
+
+
+  ## Pricing
+
+
+  - $0.001–0.05 USDC per endpoint
+
+
+  ## Deployment
+
+
+  Cloud-hosted; accessible at api.agentfeeds.jp
+brand: agentfeeds.jp
+images:
+  - https://api.agentfeeds.jp
+updated_at: 2026-11-28 01:35

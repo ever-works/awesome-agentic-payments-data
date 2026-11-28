@@ -1,0 +1,40 @@
+name: UCP Python SDK
+description: Official UCP Python SDK from the UCP Tech Standards Council.
+  Enables Python-based agents and merchants to implement Universal Commerce
+  Protocol.
+source_url: https://github.com/Universal-Commerce-Protocol/python-sdk
+category: Developer SDKs
+tags:
+  - open-source
+  - python
+  - sdk
+featured: false
+markdown: |
+  ## Overview
+
+  Official UCP Python SDK from the UCP Tech Standards Council.
+
+  ## Features
+
+  - UCP SDK implementation
+  - Python
+  - Official UCP TSC project
+
+  ## Specification
+
+  - Type: SDK
+  - Protocols: UCP
+  - Language: Python
+  - Maintainer: UCP TSC (official)
+
+  ## Pricing
+
+  Open source.
+
+  ## Deployment
+
+  Self-hosted or cloud, depending on integration.
+brand: Universal Commerce Protocol TSC
+brand_logo_url: https://ucp.dev/logo.svg
+images: []
+updated_at: 2026-11-28 01:35

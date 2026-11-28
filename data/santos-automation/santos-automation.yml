@@ -1,0 +1,56 @@
+name: Santos Automation
+description: "Website intelligence MCP server for AI agents (Streamable HTTP).
+  Pay-per-call tools via x402 (USDC on Base mainnet): SSRF-guarded safe fetch,
+  RSS/Atom/JSON feed parsing, page link maps, screenshots/PDF, page-to-markdown,
+  schema-validated structured extraction, page summaries, quick and
+  browser-rendered website audits, and agent-readiness scoring. No accounts or
+  API keys; free daily preview endpoints."
+source_url: https://api.santosautomation.com/mcp
+category: Developer SDKs
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+  - Free Plan
+  - Paid
+featured: false
+markdown: |-
+  ## Overview
+
+  Santos Automation is a website intelligence MCP server for AI agents.
+
+  ## Features
+
+  - SSRF-guarded safe fetch
+  - RSS/Atom/JSON feed parsing
+  - Page link maps
+  - Screenshots/PDF
+  - Page-to-markdown
+  - Schema-validated structured extraction
+  - Page summaries
+  - Quick and browser-rendered website audits
+  - Agent-readiness scoring
+  - Pay-per-call via x402 (USDC on Base mainnet)
+  - No accounts or API keys
+  - Free daily preview endpoints
+  - Streamable HTTP
+
+  ## Pricing
+
+  - Free daily preview endpoints
+  - Pay-per-call via x402 (USDC on Base mainnet)
+
+  ## Deployment
+
+  Cloud-hosted MCP server (Streamable HTTP); self-hostable via GitHub.
+
+  ## Links
+
+  - GitHub: https://github.com/thereal-baitjet/santos-audit-api
+  - Website: https://www.santosautomation.com
+  - MCP: https://api.santosautomation.com/mcp
+brand: Santos Automation
+brand_logo_url: https://www.santosautomation.com/logo.svg
+images:
+  - https://api.santosautomation.com/mcp
+updated_at: 2026-11-28 01:35

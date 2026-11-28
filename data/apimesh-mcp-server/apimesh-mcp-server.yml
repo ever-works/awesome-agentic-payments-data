@@ -1,0 +1,61 @@
+name: APIMesh MCP Server
+description: "APIMesh MCP Server is a 16-tool MCP server for web analysis
+  including SEO, security headers, Core Web Vitals, domain availability, email
+  security, email verify, tech stack detection, wallet spend tracking, and more.
+  Uses x402 micropayments on Base. Usage: npx @mbeato/apimesh-mcp-server."
+source_url: https://www.npmjs.com/package/@mbeato/apimesh-mcp-server
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - web-analysis
+  - SEO
+markdown: >-
+  ## Overview
+
+
+  APIMesh MCP Server is an MCP server for web analysis and SEO tools with x402
+  micropayment support.
+
+
+  ## Features
+
+
+  - 16 MCP tools
+
+  - SEO analysis
+
+  - Security headers
+
+  - Core Web Vitals
+
+  - Domain availability
+
+  - Email security
+
+  - Email verify
+
+  - Tech stack detection
+
+  - Wallet spend tracking
+
+  - x402 micropayments on Base
+
+  - Usage: `npx @mbeato/apimesh-mcp-server`
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  npm package (MCP server).
+brand: APIMesh
+images: []
+updated_at: 2026-11-28 01:35

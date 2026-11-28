@@ -1,0 +1,50 @@
+name: Bolyra
+description: Agent identity verification and authorization layer for x402
+  endpoints. Provides ZKP-backed credential proofs, scoped delegation with
+  spending caps, and signed proof-envelope receipts. Includes TypeScript SDK,
+  Python SDK, CLI, gateway, and Circom circuits.
+source_url: https://bolyra.ai
+category: Agent Identity & Trust
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Bolyra is an agent identity verification and authorization layer for x402
+  endpoints, offering ZKP-backed credential proofs, scoped delegation with
+  spending caps, and signed proof-envelope receipts.
+
+
+  ## Features
+
+
+  - ZKP-backed credential proofs
+
+  - Scoped delegation with spending caps
+
+  - Signed proof-envelope receipts
+
+  - TypeScript SDK
+
+  - Python SDK
+
+  - CLI
+
+  - Gateway
+
+  - Circom circuits
+
+  - Demo playground
+
+
+  ## Pricing
+
+
+  Not specified.
+brand: Bolyra
+updated_at: 2026-11-28 01:35

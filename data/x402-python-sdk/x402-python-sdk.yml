@@ -1,0 +1,50 @@
+name: x402 Python SDK
+description: Official Python client/server, facilitator, and MCP helpers for the
+  x402 protocol. Provides Python package for client, server, facilitator, and
+  framework integrations, available on PyPI.
+source_url: https://github.com/x402-foundation/x402/tree/main/python/x402
+category: Developer SDKs
+tags:
+  - open-source
+  - python
+  - sdk
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Official Python SDK for the x402 protocol from the x402 Foundation. Provides
+  client, server, facilitator, and MCP helpers for integrating x402 payments
+  into Python applications.
+
+
+  ## Key Features
+
+
+  - Official Python client for x402 payments
+
+  - Server-side payment verification helpers
+
+  - Facilitator integration utilities
+
+  - MCP (Model Context Protocol) helpers
+
+  - Available as PyPI package
+
+  - Part of the x402 Foundation monorepo
+
+
+  ## Deployment
+
+
+  Published as PyPI package, can be self-hosted.
+
+
+  ## License
+
+
+  Open source.
+brand: x402 Foundation
+brand_logo_url: https://www.x402.org/logo.svg
+updated_at: 2026-11-28 01:35

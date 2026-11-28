@@ -1,0 +1,44 @@
+name: Agentic Commerce Plugin Template
+description: xpaysh monorepo template for building agentic commerce plugins.
+  Supports ACP, UCP, and AP2 protocols. TypeScript implementation.
+source_url: https://github.com/xpaysh/agentic-commerce-plugin-template
+category: Developer SDKs
+tags:
+  - open-source
+  - template
+  - typescript
+featured: false
+markdown: >
+  ## Overview
+
+
+  xpaysh monorepo template for building agentic commerce plugins. Supports ACP,
+  UCP, and AP2 protocols. TypeScript implementation.
+
+
+  ## Features
+
+
+  - Monorepo template
+
+  - Protocols: ACP, UCP, AP2
+
+  - Language: TypeScript
+
+  - Maintainer: xpaysh
+
+
+  ## Pricing
+
+
+  Open source. License declared in the linked repo.
+
+
+  ## Deployment
+
+
+  Self-hosted or cloud, depending on implementation.
+brand: xpaysh
+brand_logo_url: https://www.xpay.sh/favicon.ico
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,37 @@
+name: Aura NFT Market Audit
+description: Production x402 API on Base that validates exact-token OpenSea
+  listing and offer structure using token-specific market evidence. Includes
+  OpenAPI and agent instructions.
+source_url: https://aura-revenue.helionixlabs.com
+category: Payment Facilitators
+tags:
+  - x402
+  - nft
+  - opensea
+  - market-audit
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Aura NFT Market Audit is a production x402 API on Base that validates
+  exact-token OpenSea listing and offer structure.
+
+
+  ## Features
+
+
+  - Validates exact-token OpenSea listing and offer structure
+
+  - Uses token-specific market evidence
+
+  - Production x402 API on Base
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Aura NFT Market Audit
+images: []
+updated_at: 2026-11-28 01:35

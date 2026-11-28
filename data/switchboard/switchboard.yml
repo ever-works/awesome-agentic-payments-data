@@ -1,0 +1,37 @@
+name: switchboard
+description: Python middleware + on-chain escrow for agent payments.
+  FastAPI/Flask `X402Middleware` server-side, gas budget tracker, reorg-safe
+  nonce manager, and Solidity `AgentEscrow` with timeout/refund.
+  Protocol-agnostic substrate (x402 + escrow shipping; MPP/AP2 in flight).
+source_url: https://github.com/kcolbchain/switchboard
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - escrow
+  - python
+markdown: |
+  # switchboard
+
+  ## Overview
+  Python middleware + on-chain escrow for agent payments.
+
+  ## Features
+  - FastAPI/Flask `X402Middleware` server-side
+  - Gas budget tracker
+  - Reorg-safe nonce manager
+  - Solidity `AgentEscrow` with timeout/refund
+  - Protocol-agnostic substrate
+  - x402 + escrow shipping
+  - MPP/AP2 in flight
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Server-side Python middleware.
+
+  ## Integrations
+  - GitHub: https://github.com/kcolbchain/switchboard
+brand: switchboard
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,27 @@
+name: BNB Chain Pieverse
+description: BNB Chain facilitator with instant settlement.
+source_url: https://twitter.com/BNBChainDevs/status/1983198549039780026
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - bnb-chain
+markdown: |
+  # BNB Chain Pieverse
+
+  ## Overview
+  BNB Chain x402 facilitator.
+
+  ## Features
+  - Instant settlement
+
+  ## Pricing
+  Not specified in source.
+
+  ## Deployment
+  Hosted service.
+
+  ## Integrations
+  - Twitter: https://twitter.com/BNBChainDevs/status/1983198549039780026
+brand: BNB Chain
+updated_at: 2026-11-28 01:35

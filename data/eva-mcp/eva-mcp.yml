@@ -1,0 +1,66 @@
+name: Eva MCP
+description: Autonomous research desk for crypto, DeFi and global markets from
+  the Everything.inc ecosystem. One paid ask call runs a multi-step AI agent
+  that writes and runs code over live market data (prices, TVL, open interest,
+  funding rates, liquidations, order-book depth, on-chain flows, news and
+  sentiment) and returns a plain-text answer. $0.01 USDC per call on Arbitrum
+  One or Base, x402 v1 and v2, no API keys.
+source_url: https://api.ai.everything.inc/mcp
+category: Agentic Checkout APIs
+tags:
+  - API
+  - AI-Powered
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Eva MCP is an autonomous research desk for crypto, DeFi and global markets
+  from the Everything.inc ecosystem.
+
+
+  ## Features
+
+
+  - One paid `ask` call runs a multi-step AI agent
+
+  - Writes and runs code over live market data
+
+  - Data: prices, TVL, open interest, funding rates, liquidations, order-book
+  depth, on-chain flows, news and sentiment
+
+  - Returns a plain-text answer
+
+  - $0.01 USDC per call on Arbitrum One or Base
+
+  - x402 v1 and v2 support
+
+  - No API keys
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Arbitrum One or Base
+
+  - No API keys required
+
+
+  ## Deployment
+
+
+  Cloud-hosted MCP server.
+
+
+  ## Links
+
+
+  - OpenAPI: https://api.ai.everything.inc/openapi.json
+
+  - MCP: https://api.ai.everything.inc/mcp
+brand: Everything.inc
+brand_logo_url: https://api.ai.everything.inc/logo.svg
+images:
+  - https://api.ai.everything.inc/mcp
+updated_at: 2026-11-28 01:35

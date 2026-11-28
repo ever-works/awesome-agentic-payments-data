@@ -1,0 +1,70 @@
+name: kr-market-briefing
+description: "Korea crypto market intelligence: kimchi premium, KR exchange
+  prices, Korean sentiment + global macro synthesized into decision-ready
+  briefings. $0.35 USDC per call on Base. Provides OpenAPI discovery endpoint."
+source_url: https://kr-intel-agent-production.up.railway.app/api/briefing
+category: Developer SDKs
+tags:
+  - API
+  - AI-Powered
+  - Pay-per-call
+  - Base
+  - USDC
+  - x402
+  - Crypto
+  - Korea
+  - Market Intelligence
+markdown: >-
+  ## Overview
+
+
+  kr-market-briefing provides Korea crypto market intelligence, synthesizing
+  kimchi premium, KR exchange prices, Korean sentiment, and global macro into
+  decision-ready briefings.
+
+
+  ## Features
+
+
+  - Kimchi premium tracking
+
+  - KR exchange prices
+
+  - Korean sentiment analysis
+
+  - Global macro synthesis
+
+  - Decision-ready briefings
+
+  - x402 payment on Base
+
+
+  ## Pricing
+
+
+  - $0.35 USDC per call on Base
+
+
+  ## Deployment
+
+
+  Cloud-hosted API service.
+
+
+  ## Integrations
+
+
+  - Base network
+
+  - USDC
+
+  - x402 payment protocol
+
+
+  ## Discovery
+
+
+  - OpenAPI: https://kr-intel-agent-production.up.railway.app/openapi.json
+brand: kr-market-briefing
+images: []
+updated_at: 2026-11-28 01:35

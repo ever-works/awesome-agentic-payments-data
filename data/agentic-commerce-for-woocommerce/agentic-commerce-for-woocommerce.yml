@@ -1,0 +1,46 @@
+name: Agentic Commerce for WooCommerce
+description: xpaysh reference WordPress plugin implementing ACP, UCP, and AP2
+  protocols for WooCommerce. Supports x402 and cards via PSP rails. PHP
+  implementation.
+source_url: https://github.com/xpaysh/agentic-commerce-for-woocommerce
+category: Agentic Checkout APIs
+tags:
+  - open-source
+  - wordpress
+  - php
+featured: false
+markdown: >
+  ## Overview
+
+
+  xpaysh reference WordPress plugin implementing ACP, UCP, and AP2 protocols for
+  WooCommerce. This is a reference implementation, not a production-hardened
+  first-party path.
+
+
+  ## Features
+
+
+  - Protocols: ACP, UCP, AP2
+
+  - Rails: x402, cards via PSP
+
+  - Type: WordPress plugin (PHP)
+
+  - Maintainer: xpaysh (reference implementation)
+
+
+  ## Pricing
+
+
+  Open source. License declared in the linked repo.
+
+
+  ## Deployment
+
+
+  Self-hosted (WordPress).
+brand: xpaysh
+brand_logo_url: https://www.xpay.sh/favicon.ico
+images: []
+updated_at: 2026-11-28 01:35

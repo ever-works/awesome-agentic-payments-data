@@ -1,0 +1,44 @@
+name: thirdweb x402
+description: x402 facilitator integration and SDK for thirdweb applications.
+  Enables x402 payments on supported networks with thirdweb's payment
+  infrastructure and developer tools.
+source_url: https://portal.thirdweb.com/payments/x402/facilitator
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - sdk
+  - api
+featured: false
+markdown: >-
+  ## Overview
+
+
+  thirdweb x402 is an x402 facilitator integration for thirdweb applications,
+  enabling x402 payment flows across supported networks.
+
+
+  ## Key Features
+
+
+  - x402 facilitator integration for thirdweb
+
+  - Supported networks configuration
+
+  - Developer documentation and quickstart
+
+  - Payment infrastructure for web3 applications
+
+
+  ## Deployment
+
+
+  Cloud-hosted facilitator service.
+
+
+  ## Pricing
+
+
+  Pricing details available in thirdweb documentation.
+brand: thirdweb
+updated_at: 2026-11-28 01:35

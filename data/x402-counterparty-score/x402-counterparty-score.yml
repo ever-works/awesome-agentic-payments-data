@@ -1,0 +1,52 @@
+name: x402 Counterparty Score
+description: Trust verdict (trusted/caution/avoid) with wash-trading ratio,
+  real-buyer count, and repeat-buyer rate for any x402 endpoint URL or pay-to
+  address — deterministic economic-authenticity scoring computed from public
+  on-chain settlement data, refreshed daily. $0.02 USDC per call on Base via CDP
+  facilitator, free sample tool for schema validation.
+source_url: https://x402score.org
+category: Agent Identity & Trust
+tags:
+  - x402
+  - trust
+  - scoring
+  - on-chain
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402 Counterparty Score provides trust verdicts for x402 endpoints and pay-to
+  addresses.
+
+
+  ## Features
+
+
+  - Trust verdict (trusted/caution/avoid)
+
+  - Wash-trading ratio, real-buyer count, and repeat-buyer rate
+
+  - Deterministic economic-authenticity scoring computed from public on-chain
+  settlement data
+
+  - Refreshed daily
+
+
+  ## Pricing
+
+
+  - $0.02 USDC per call on Base via CDP facilitator
+
+  - Free sample tool for schema validation
+
+  - No API keys
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: x402 Counterparty Score
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,72 @@
+name: IteraTools MCP
+description: IteraTools MCP is an 80+ tool MCP server with x402 micropayments
+  covering image generation (Flux), web scraping, TTS, OCR, QR codes, browser
+  automation, sandboxed code execution, DNS, WHOIS, weather, crypto, charts,
+  email validation, URL shortening, and more. Priced $0.001–$0.01 USDC per call
+  on Base.
+source_url: https://api.iteratools.com
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - pay-per-call
+  - utility
+markdown: >-
+  ## Overview
+
+
+  IteraTools MCP provides 80+ MCP tools with x402 micropayment support for a
+  wide range of utility functions.
+
+
+  ## Features
+
+
+  - 80+ MCP tools
+
+  - Image generation (Flux)
+
+  - Web scraping
+
+  - TTS (text-to-speech)
+
+  - OCR
+
+  - QR codes
+
+  - Browser automation
+
+  - Sandboxed code execution
+
+  - DNS, WHOIS
+
+  - Weather
+
+  - Crypto data
+
+  - Charts
+
+  - Email validation
+
+  - URL shortening
+
+  - x402 micropayments on Base
+
+  - Pricing: $0.001–$0.01 USDC per call
+
+
+  ## Pricing
+
+
+  $0.001–$0.01 USDC per call on Base.
+
+
+  ## Deployment
+
+
+  Remote MCP at https://api.iteratools.com.
+brand: IteraTools
+images: []
+updated_at: 2026-11-28 01:35

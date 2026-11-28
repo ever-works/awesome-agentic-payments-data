@@ -1,0 +1,41 @@
+name: agent-payment-guard
+description: Pre-pay risk gate for autonomous payment agents — a Claude Agent
+  SDK `PreToolUse` hook (or framework-agnostic `paymentGuard()`) that blocks
+  prompt-injected destinations, intent mismatches, and overcharges before the
+  agent signs. Fail-closed by default; zero-dep mock demo + optional live x402
+  firewall (402Sentinel).
+source_url: https://github.com/kaditang/agent-payment-guard
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - risk-gate
+  - pre-pay
+markdown: |
+  # agent-payment-guard
+
+  ## Overview
+  Pre-pay risk gate for autonomous payment agents.
+
+  ## Features
+  - Claude Agent SDK `PreToolUse` hook
+  - Framework-agnostic `paymentGuard()`
+  - Blocks prompt-injected destinations
+  - Blocks intent mismatches
+  - Blocks overcharges before agent signs
+  - Fail-closed by default
+  - Zero-dep mock demo
+  - Optional live x402 firewall (402Sentinel)
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Client-side hook/library, no server deployment required.
+
+  ## Integrations
+  - npm package: `@kaditang/agent-payment-guard`
+  - GitHub: https://github.com/kaditang/agent-payment-guard
+  - Live firewall: https://402sentinel.com
+brand: kaditang
+updated_at: 2026-11-28 01:35

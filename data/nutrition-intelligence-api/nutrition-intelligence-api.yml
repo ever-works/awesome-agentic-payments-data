@@ -1,0 +1,45 @@
+name: Nutrition Intelligence API
+description: A USDA FoodData Central nutrition data API for AI agents. It
+  enables searching 350K+ foods with full nutrient profiles and %DV, plus
+  side-by-side comparison. Macros, vitamins, and minerals are categorized.
+  Priced at $0.01 USDC per call on Base.
+source_url: https://nutrition.hugen.tokyo
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Nutrition Intelligence API provides USDA FoodData Central nutrition data for
+  AI agents, supporting search across 350K+ foods.
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Base
+
+
+  ## Features
+
+
+  - Search 350K+ foods
+
+  - Full nutrient profiles with %DV
+
+  - Side-by-side comparison
+
+  - Macros, vitamins, minerals categorized
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+updated_at: 2026-11-28 01:35

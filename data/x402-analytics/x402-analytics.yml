@@ -1,0 +1,43 @@
+name: x402-analytics
+description: Analytics wrapper for x402 payments with monitoring and insights.
+  Available as an NPM package for tracking x402 payment transactions.
+source_url: https://www.npmjs.com/package/x402-analytics
+category: Monitoring
+tags:
+  - npm
+  - analytics
+  - x402
+  - monitoring
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402-analytics is an NPM package that provides analytics wrapper for x402
+  payments with monitoring and insights.
+
+
+  ## Key Features
+
+
+  - Analytics wrapper for x402 payments
+
+  - Monitoring and insights
+
+  - NPM package for easy integration
+
+  - Payment tracking capabilities
+
+
+  ## Deployment
+
+
+  Published as npm package.
+
+
+  ## Pricing
+
+
+  Pricing details available on npm.
+brand: x402-analytics
+updated_at: 2026-11-28 01:35

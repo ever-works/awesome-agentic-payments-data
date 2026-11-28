@@ -1,0 +1,41 @@
+name: _done
+description: Suite of x402 micropayment-gated utility APIs for AI agents (Web
+  lookups, site analysis, data and more). Pay-per-call, no API keys or
+  subscriptions — agents discover and pay per request via x402. Base + Solana
+  mainnet payment support.
+source_url: https://underscoredone.com
+category: Agentic Checkout APIs
+tags:
+  - API
+  - AI Powered
+  - Paid
+markdown: |-
+  ## Overview
+
+  _done is a suite of x402 micropayment-gated utility APIs for AI agents.
+
+  ## Features
+
+  - Web lookups
+  - Site analysis
+  - Data APIs
+  - Pay-per-call, no API keys or subscriptions
+  - Agents discover and pay per request via x402
+  - Base + Solana mainnet payment support
+
+  ## Pricing
+
+  Pay-per-call via x402 micropayments.
+
+  ## Deployment
+
+  Cloud-hosted at underscoredone.com
+
+  ## Payment Networks
+
+  - Base mainnet
+  - Solana mainnet
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

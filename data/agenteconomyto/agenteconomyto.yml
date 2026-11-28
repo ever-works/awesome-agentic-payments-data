@@ -1,0 +1,43 @@
+name: agenteconomy.to
+description: Real-time dashboard tracking the agentic economy across x402,
+  ERC-8004, ERC-8183, and MPP protocols on 8 chains. Provides aggregated event
+  counter, chain distribution, facilitator share, and time-series charts. Data
+  refreshes every 6 hours.
+source_url: https://agenteconomy.to
+category: Monitoring
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - x402
+  - Base
+featured: false
+markdown: >-
+  ## Overview
+
+
+  agenteconomy.to is a real-time analytics dashboard for the agentic economy,
+  tracking activity across x402, ERC-8004, ERC-8183, and MPP protocols on 8
+  chains.
+
+
+  ## Features
+
+
+  - Aggregated event counter across multiple protocols
+
+  - Chain distribution analytics
+
+  - Facilitator share comparison
+
+  - Time-series charts
+
+  - Data refreshes every 6 hours
+
+
+  ## Pricing
+
+
+  Free to access dashboard.
+brand: agenteconomy.to
+images: []
+updated_at: 2026-11-28 01:35

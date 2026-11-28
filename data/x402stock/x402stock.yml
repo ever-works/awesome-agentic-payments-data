@@ -1,0 +1,63 @@
+name: x402stock
+description: "Real-time US stock market data for AI agents. 23 pay-per-call
+  endpoints: quotes, snapshots, OHLC aggregates, company fundamentals,
+  dividends, splits, corporate events, market news, top gainers/losers,
+  whole-market grouped daily, and technical indicators (SMA/EMA/RSI/MACD).
+  $0.01-$0.03 USDC per call on Base via x402 — no API keys, no accounts."
+source_url: https://x402stock.xyz
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - stock-data
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402stock is a real-time US stock market data API for AI agents with 23
+  pay-per-call endpoints accessible via x402 on Base.
+
+
+  ## Features
+
+
+  - 23 pay-per-call endpoints
+
+  - Quotes
+
+  - Snapshots
+
+  - OHLC aggregates
+
+  - Company fundamentals
+
+  - Dividends
+
+  - Splits
+
+  - Corporate events
+
+  - Market news
+
+  - Top gainers/losers
+
+  - Whole-market grouped daily
+
+  - Technical indicators: SMA, EMA, RSI, MACD
+
+  - No API keys, no accounts
+
+
+  ## Pricing
+
+
+  $0.01-$0.03 USDC per call on Base via x402.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API.
+updated_at: 2026-11-28 01:35

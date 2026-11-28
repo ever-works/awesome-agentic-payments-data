@@ -1,0 +1,54 @@
+name: VulnFeed
+description: Pay-per-call CVE and EPSS vulnerability intelligence for AI agents.
+  Keyless CVE/GHSA lookup backed by NVD + GitHub Advisories, with EPSS
+  exploit-probability prioritization and fix-version recommendations. $0.002
+  USDC per call on Base.
+source_url: https://vulnfeed.novadyne.ai
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+  - Base
+  - PyPI
+featured: false
+markdown: >-
+  ## Overview
+
+
+  VulnFeed provides pay-per-call CVE and EPSS vulnerability intelligence for AI
+  agents.
+
+
+  ## Features
+
+
+  - Keyless CVE/GHSA lookup backed by NVD + GitHub Advisories
+
+  - EPSS exploit-probability prioritization
+
+  - Fix-version recommendations
+
+  - $0.002 USDC per call on Base
+
+  - MCP server on PyPI (`vulnfeed-mcp`) scans dependency lockfiles across 6
+  ecosystems
+
+
+  ## Integrations
+
+
+  - GitHub: https://github.com/novadyne-hq/vulnfeed-mcp
+
+  - Discovery:
+  https://agent-worker.infai-tech-corporation.workers.dev/.well-known/x402
+
+
+  ## Pricing
+
+
+  $0.002 USDC per call on Base via x402.
+brand: VulnFeed
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,25 @@
+name: FastAPI example
+description: Complete implementation example for x402 with FastAPI.
+source_url: https://github.com/coinbase/x402/tree/main/examples/python
+category: Developer SDKs
+tags:
+  - x402
+  - fastapi
+  - example
+  - coinbase
+markdown: |
+  # FastAPI example
+
+  ## Overview
+  Complete implementation example for x402 with FastAPI.
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Server-side Python example.
+
+  ## Integrations
+  - GitHub: https://github.com/coinbase/x402/tree/main/examples/python
+brand: Coinbase
+updated_at: 2026-11-28 01:35

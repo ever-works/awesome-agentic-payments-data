@@ -1,0 +1,35 @@
+name: AsterPay
+description: European x402 Facilitator with EUR off-ramp via SEPA Instant. MiCA
+  compliant, ERC-8004 ready, ElizaOS plugin. First European-focused x402
+  infrastructure.
+source_url: https://asterpay.io
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - eur
+  - sepa
+  - mica
+markdown: |
+  # AsterPay
+
+  ## Overview
+  European x402 Facilitator.
+
+  ## Features
+  - EUR off-ramp via SEPA Instant
+  - MiCA compliant
+  - ERC-8004 ready
+  - ElizaOS plugin
+  - First European-focused x402 infrastructure
+
+  ## Pricing
+  Not specified in source.
+
+  ## Deployment
+  Hosted service.
+
+  ## Integrations
+  - Website: https://asterpay.io
+brand: AsterPay
+updated_at: 2026-11-28 01:35

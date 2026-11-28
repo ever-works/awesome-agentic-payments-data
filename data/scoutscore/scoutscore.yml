@@ -1,0 +1,62 @@
+name: ScoutScore
+description: Trust scoring infrastructure for x402 services. Monitors 1,700+
+  services with continuous health checks and fidelity probes using a 4-pillar
+  model (Contract Clarity, Availability, Response Fidelity, Identity & Safety).
+  API docs, npm SDK, and MCP server available.
+source_url: https://scoutscore.ai
+category: Agent Identity & Trust
+tags:
+  - MCP
+  - API
+  - AI Powered
+markdown: >-
+  ## Overview
+
+
+  ScoutScore is trust scoring infrastructure for x402 services, monitoring over
+  1,700 services with continuous health checks and fidelity probes.
+
+
+  ## Features
+
+
+  - Monitors 1,700+ x402 services
+
+  - Continuous health checks
+
+  - Fidelity probes
+
+  - 4-pillar scoring model: Contract Clarity, Availability, Response Fidelity,
+  Identity & Safety
+
+  - API documentation
+
+  - npm SDK (@scoutscore/sdk)
+
+  - MCP server (@scoutscore/mcp-server)
+
+
+  ## Pricing
+
+
+  Freemium model.
+
+
+  ## Deployment
+
+
+  Cloud-hosted at scoutscore.ai
+
+
+  ## Links
+
+
+  - [API Docs](https://scoutscore.ai/docs)
+
+  - [npm SDK](https://www.npmjs.com/package/@scoutscore/sdk)
+
+  - [MCP Server](https://www.npmjs.com/package/@scoutscore/mcp-server)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

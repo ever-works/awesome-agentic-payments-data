@@ -1,0 +1,31 @@
+name: weatherbrief
+description: Hourly weather forecasts for any latitude/longitude, backed by MET
+  Norway locationforecast data. $0.01 USDC on Base per forecast.
+source_url: https://89.106.83.95.sslip.io:8446
+category: Payment Facilitators
+tags:
+  - x402
+  - weather
+  - forecast
+  - met-norway
+featured: false
+markdown: |-
+  ## Overview
+
+  weatherbrief provides hourly weather forecasts for any latitude/longitude.
+
+  ## Features
+
+  - Hourly weather forecasts
+  - Backed by MET Norway locationforecast data
+
+  ## Pricing
+
+  - $0.01 USDC on Base per forecast
+
+  ## Deployment
+
+  Cloud API
+brand: weatherbrief
+images: []
+updated_at: 2026-11-28 01:35

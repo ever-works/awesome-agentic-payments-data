@@ -1,0 +1,63 @@
+name: DeFi Intelligence API
+description: A unified DeFi security, bridging, and analytics API for AI agents
+  with 26 endpoints covering token/address/NFT security analysis, rugpull
+  detection, phishing checks, transaction simulation, cross-chain bridge quotes
+  and routes, protocol TVL/fees, token prices, stablecoin data, and DEX volumes.
+  Integrates GoPlus Security, LI.FI, and DeFi Llama. Priced at $0.005–$0.01 USDC
+  per call on Base.
+source_url: https://defi.hugen.tokyo
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DeFi Intelligence API offers unified DeFi security, bridging, and analytics
+  for AI agents through 26 endpoints.
+
+
+  ## Pricing
+
+
+  - $0.005–$0.01 USDC per call on Base
+
+
+  ## Features
+
+
+  - Token/address/NFT security analysis
+
+  - Rugpull detection
+
+  - Phishing checks
+
+  - Transaction simulation
+
+  - Cross-chain bridge quotes and routes
+
+  - Protocol TVL/fees
+
+  - Token prices
+
+  - Stablecoin data
+
+  - DEX volumes
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+  - GoPlus Security
+
+  - LI.FI
+
+  - DeFi Llama
+updated_at: 2026-11-28 01:35

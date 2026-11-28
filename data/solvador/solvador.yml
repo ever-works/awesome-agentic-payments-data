@@ -1,0 +1,62 @@
+name: Solvador
+description: "Multi-network, multi-scheme x402 facilitator: 10 EVM chains (Base,
+  Arbitrum, Optimism, Polygon, Avalanche, Celo, Linea, Unichain, World Chain,
+  Monad) plus Solana and NEAR mainnet. Supports `exact`, `upto` (Permit2), and
+  `batch-settlement` schemes. Settled-transaction dashboard with API keys."
+source_url: https://solvador.com
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - multi-network
+  - evm
+  - solana
+  - near
+markdown: >
+  # Solvador
+
+
+  ## Overview
+
+  Multi-network, multi-scheme x402 facilitator.
+
+
+  ## Features
+
+  - 10 EVM chains: Base, Arbitrum, Optimism, Polygon, Avalanche, Celo, Linea,
+  Unichain, World Chain, Monad
+
+  - Solana mainnet support
+
+  - NEAR mainnet support
+
+  - Supports `exact` scheme
+
+  - Supports `upto` (Permit2) scheme
+
+  - Supports `batch-settlement` scheme
+
+  - Settled-transaction dashboard
+
+  - API keys
+
+
+  ## Pricing
+
+  Not specified in source.
+
+
+  ## Deployment
+
+  Hosted service.
+
+
+  ## Integrations
+
+  - Supported networks & schemes: https://api.solvador.com/supported
+
+  - Blog: https://blog.solvador.com
+
+  - Website: https://solvador.com
+brand: Solvador
+updated_at: 2026-11-28 01:35

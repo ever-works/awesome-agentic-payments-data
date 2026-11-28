@@ -1,0 +1,40 @@
+name: Vouch
+description: Counterparty trust/risk scoring for x402 payments; explainable
+  score, risk band, and reasons. $0.001 USDC on Base Sepolia (testnet).
+source_url: https://vouch.futuronoti.workers.dev
+category: Agent Identity & Trust
+tags:
+  - x402
+  - trust-scoring
+  - testnet
+  - USDC
+featured: false
+markdown: |-
+  ## Overview
+
+  Vouch is a counterparty trust/risk scoring service for x402 payments.
+
+  ## Features
+
+  - Explainable trust score
+  - Risk band classification
+  - Reason codes for risk assessment
+  - $0.001 USDC on Base Sepolia (testnet)
+
+  ## Pricing
+
+  $0.001 USDC per scoring on Base Sepolia testnet.
+
+  ## Deployment
+
+  Web service at vouch.futuronoti.workers.dev
+
+  ## Source Code
+
+  https://github.com/notifuturo/vouch
+
+  ## x402 Discovery
+
+  https://vouch.futuronoti.workers.dev/.well-known/x402
+brand: Vouch
+updated_at: 2026-11-28 01:35

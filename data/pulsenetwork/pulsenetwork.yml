@@ -1,0 +1,71 @@
+name: PulseNetwork
+description: "75 pay-per-call intelligence APIs (930+ endpoints) for AI agents
+  under one federated catalog: token-safety verdicts across 8 chains including
+  Robinhood Chain, macro & FRED-grade economic primitives, geopolitical risk,
+  clinical-trials intel, US government spending, stablecoin/RWA monitors, sports
+  data, prediction markets, immigration/tax/legal doc-prep, and more."
+source_url: https://pulsenetwork.theaslangroupllc.com
+category: Developer SDKs
+tags:
+  - API
+  - Intelligence
+  - Micropayments
+  - Multi-chain
+  - MCP
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PulseNetwork is a federated catalog of 75 pay-per-call intelligence APIs (930+
+  endpoints) for AI agents.
+
+
+  ## Intelligence Categories
+
+
+  - Token-safety verdicts across 8 chains including Robinhood Chain (memecoin +
+  EVM rug/honeypot analysis)
+
+  - Macro & FRED-grade economic primitives
+
+  - Geopolitical risk
+
+  - Clinical-trials intel
+
+  - US government spending
+
+  - Stablecoin/RWA monitors
+
+  - Sports data
+
+  - Prediction markets
+
+  - Immigration/tax/legal doc-prep
+
+
+  ## Deployment
+
+
+  Cloud-based on Base + Solana, native USDG on Robinhood Chain (eip155:4663) via
+  CDP-facilitated settlement.
+
+
+  ## Pricing
+
+
+  $0.001–$2.00 per call. No API keys or signup required.
+
+
+  ## Resources
+
+
+  - Hub & catalog: https://pulsenetwork.theaslangroupllc.com
+
+  - llms.txt: https://pulsenetwork.theaslangroupllc.com/llms.txt
+
+  - OpenAPI: https://pulsenetwork.theaslangroupllc.com/openapi.json
+
+  - MCP: https://pulsenetwork.theaslangroupllc.com/mcp
+brand: PulseNetwork
+updated_at: 2026-11-28 01:35

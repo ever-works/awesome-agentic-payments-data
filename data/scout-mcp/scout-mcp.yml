@@ -1,0 +1,55 @@
+name: Scout MCP
+description: Multi-source search across code, academic, social, and community
+  platforms. One call returns structured JSON. From $0.01 USDC on Base; $0.25
+  for aggregated reports. Open source at GitHub.
+source_url: https://scout.hugen.tokyo
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - Open Source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Scout MCP performs multi-source search across code, academic, social, and
+  community platforms, returning structured JSON from a single call.
+
+
+  ## Pricing
+
+
+  - From $0.01 USDC on Base
+
+  - $0.25 for aggregated reports
+
+
+  ## Features
+
+
+  - Multi-source search (code, academic, social, community platforms)
+
+  - Structured JSON output
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+
+  ## License
+
+
+  Open source. Repository available on GitHub.
+
+
+  ## Repository
+
+
+  https://github.com/bartonguestier1725-collab/scout-mcp
+updated_at: 2026-11-28 01:35

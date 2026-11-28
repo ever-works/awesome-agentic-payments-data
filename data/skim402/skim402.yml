@@ -1,0 +1,66 @@
+name: Skim
+description: x402-native clean reader for AI agents. POST a URL and get back
+  agent-ready Markdown plus structured metadata (title, byline, site, publish
+  date, language) in milliseconds. No signup, no API keys, no accounts. Also
+  offers structured extraction via /api/v2/extract. MCP server available via npm
+  package skim-mcp.
+source_url: https://skim402.com
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+  - ai-powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Skim is an x402-native clean reader designed for AI agents. It converts web
+  pages into agent-ready Markdown with structured metadata, enabling agents to
+  consume web content without signup, API keys, or accounts.
+
+
+  ## Features
+
+
+  - POST a URL, get agent-ready Markdown plus structured metadata
+
+  - Returns title, byline, site, publish date, and language
+
+  - Response in milliseconds
+
+  - No signup, no API keys, no accounts required
+
+  - Structured extraction via /api/v2/extract endpoint
+
+  - x402 micropayment native
+
+  - MCP server available via npm (skim-mcp)
+
+
+  ## Pricing
+
+
+  - $0.002 USDC per call on Base mainnet
+
+  - No subscriptions required
+
+
+  ## Deployment
+
+
+  Cloud-hosted at skim402.com
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base mainnet USDC
+
+  - MCP server via skim-mcp npm package
+brand: Skim
+images:
+  - https://skim402.com/og.png
+updated_at: 2026-11-28 01:35

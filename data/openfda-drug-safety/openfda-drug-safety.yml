@@ -1,0 +1,56 @@
+name: openFDA Drug Safety
+description: "Pay-per-call FDA drug safety profiles for AI agents: label
+  highlights (boxed warning, contraindications, interactions),
+  pregnancy/pediatric/geriatric flags, top adverse-event signals, recent
+  recalls, and shortage & marketing/discontinued status — all in one call.
+  RxNorm-normalized drug-name resolution with a match confidence score. $0.04
+  USDC on Base via Coinbase CDP facilitator. Data: openFDA (CC0)."
+source_url: https://openfda-drug-safety.xplowdiaka.workers.dev
+category: Payment Facilitators
+tags:
+  - x402
+  - fda
+  - drug-safety
+  - healthcare
+featured: false
+markdown: >-
+  ## Overview
+
+
+  openFDA Drug Safety provides pay-per-call FDA drug safety profiles for AI
+  agents.
+
+
+  ## Features
+
+
+  - Label highlights (boxed warning, contraindications, interactions)
+
+  - Pregnancy/pediatric/geriatric flags
+
+  - Top adverse-event signals
+
+  - Recent recalls
+
+  - Shortage & marketing/discontinued status
+
+  - RxNorm-normalized drug-name resolution with match confidence score
+
+
+  ## Pricing
+
+
+  - $0.04 USDC on Base via Coinbase CDP facilitator
+
+  - No API key, no account
+
+  - Data: openFDA (CC0)
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: openFDA Drug Safety
+images: []
+updated_at: 2026-11-28 01:35

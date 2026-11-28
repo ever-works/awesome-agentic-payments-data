@@ -1,0 +1,51 @@
+name: Phidata Agents
+description: Multi-modal agent framework with x402 integration, enabling
+  developers to build AI agents that can make and receive payments via the x402
+  protocol.
+source_url: https://github.com/phidatahq/phidata
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - AI-Powered
+  - SDK
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Phidata is a multi-modal agent framework that supports x402 integration,
+  allowing developers to build AI agents capable of making and receiving
+  payments through the x402 protocol.
+
+
+  ## Features
+
+
+  - Multi-modal agent development
+
+  - x402 payment integration
+
+  - Open source on GitHub
+
+  - Agent memory, knowledge, and tool use
+
+
+  ## Pricing
+
+
+  Free and open source under an OSI-approved license.
+
+
+  ## Deployment
+
+
+  Self-hosted or cloud-deployable.
+
+
+  ## Repository
+
+
+  https://github.com/phidatahq/phidata
+brand: Phidata
+updated_at: 2026-11-28 01:35

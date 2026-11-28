@@ -1,0 +1,51 @@
+name: Content Intelligence API
+description: An AI-powered web content extraction and analysis API for AI
+  agents. It provides clean text extraction with trafilatura (F1=0.909),
+  metadata/OG tags, link classification, AI summarization with key points and
+  entity extraction, and full sentiment/topic/credibility analysis via Gemini. 5
+  endpoints from $0.003 USDC on Base.
+source_url: https://content.hugen.tokyo
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Content Intelligence API provides AI-powered web content extraction and
+  analysis for AI agents through 5 endpoints.
+
+
+  ## Pricing
+
+
+  - 5 endpoints from $0.003 USDC on Base
+
+
+  ## Features
+
+
+  - Clean text extraction with trafilatura (F1=0.909)
+
+  - Metadata/OG tags
+
+  - Link classification
+
+  - AI summarization with key points and entity extraction
+
+  - Full sentiment/topic/credibility analysis via Gemini
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+  - Gemini
+updated_at: 2026-11-28 01:35

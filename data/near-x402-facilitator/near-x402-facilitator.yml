@@ -1,0 +1,34 @@
+name: NEAR x402 Facilitator
+description: Open-source, API-key-gated facilitator for exact Circle USDC
+  payments on NEAR and Base, with sponsored gas and durable settlement recovery.
+source_url: https://x402.mikedotexe.com/
+category: Payment Facilitators
+tags:
+  - open-source
+  - x402
+  - facilitator
+  - near
+  - base
+markdown: |
+  # NEAR x402 Facilitator
+
+  ## Overview
+  Open-source, API-key-gated x402 facilitator.
+
+  ## Features
+  - Exact Circle USDC payments
+  - NEAR and Base support
+  - Sponsored gas
+  - Durable settlement recovery
+  - API-key-gated
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Self-hosted or hosted.
+
+  ## Integrations
+  - Website: https://x402.mikedotexe.com/
+brand: NEAR x402 Facilitator
+updated_at: 2026-11-28 01:35

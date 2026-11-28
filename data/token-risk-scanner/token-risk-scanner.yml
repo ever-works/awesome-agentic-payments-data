@@ -1,0 +1,53 @@
+name: Token Risk Scanner
+description: Smart contract security scanner for AI agents. Honeypot detection,
+  rug pull analysis, tax traps, hidden owners, and risk scoring (0-100) across
+  10+ EVM chains.
+source_url: https://token-risk-scanner-production.up.railway.app
+category: Payment Facilitators
+tags:
+  - Paid
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Token Risk Scanner is a smart contract security scanner for AI agents across
+  10+ EVM chains.
+
+
+  ## Features
+
+
+  - Honeypot detection
+
+  - Rug pull analysis
+
+  - Tax traps detection
+
+  - Hidden owners detection
+
+  - Risk scoring (0-100)
+
+  - Crosses 10+ EVM chains
+
+
+  ## Pricing
+
+
+  $0.003 USDC per scan on Base mainnet.
+
+
+  ## Integrations
+
+
+  - Discovery:
+  https://token-risk-scanner-production.up.railway.app/.well-known/x402
+
+  - Documentation: https://token-risk-scanner-production.up.railway.app/llms.txt
+
+  - Source: https://github.com/xuansun/token-risk-scanner
+
+  - x402 payment protocol on Base (eip155:8453)
+brand: Token Risk Scanner
+updated_at: 2026-11-28 01:35

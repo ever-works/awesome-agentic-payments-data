@@ -1,0 +1,43 @@
+name: snapbrief
+description: Full-page PNG screenshots of any public URL rendered in headless
+  Chromium, with SSRF protection blocking private and loopback targets. $0.02
+  USDC on Base per capture.
+source_url: https://89.106.83.95.sslip.io:8445
+category: Payment Facilitators
+tags:
+  - x402
+  - screenshot
+  - chromium
+  - ssrf-protection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  snapbrief provides full-page PNG screenshots of public URLs rendered in
+  headless Chromium.
+
+
+  ## Features
+
+
+  - Full-page PNG screenshots of any public URL
+
+  - Rendered in headless Chromium
+
+  - SSRF protection blocking private and loopback targets
+
+
+  ## Pricing
+
+
+  - $0.02 USDC on Base per capture
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: snapbrief
+images: []
+updated_at: 2026-11-28 01:35

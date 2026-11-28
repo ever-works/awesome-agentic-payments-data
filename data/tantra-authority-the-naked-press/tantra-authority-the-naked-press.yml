@@ -1,0 +1,39 @@
+name: Tantra Authority / The Naked Press
+description: 49 AOP offers (courses, eBooks, meditations, readings), each
+  x402-buyable in USDC on Base. Offer discovery via index.adagencyforagents.com.
+source_url: https://api.tantra-authority.com
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - digital-products
+  - usdc
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Tantra Authority / The Naked Press offers 49 AOP offers (courses, eBooks,
+  meditations, readings), each x402-buyable in USDC on Base.
+
+
+  ## Features
+
+
+  - 49 AOP offers (courses, eBooks, meditations, readings)
+
+  - Each x402-buyable in USDC on Base
+
+
+  ## Pricing
+
+
+  - Varies per offer
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Tantra Authority
+images: []
+updated_at: 2026-11-28 01:35

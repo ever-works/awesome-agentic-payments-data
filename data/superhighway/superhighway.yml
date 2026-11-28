@@ -1,0 +1,49 @@
+name: Superhighway
+description: Live web search API with x402 pay-per-call supporting search, news,
+  images, scrape, and research at $0.001/call on Base. MCP server (npx -y
+  superhighway-mcp) lets Claude and other agents discover and call it
+  autonomously with no signup; wallet pays directly.
+source_url: https://superhighway.walls.sh
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - MCP
+  - search
+  - API
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Superhighway is a live web search API that uses x402 pay-per-call
+  micropayments on Base.
+
+
+  ## Features
+
+
+  - Search, news, images, scrape, and research capabilities
+
+  - $0.001 per call on Base
+
+  - MCP server: npx -y superhighway-mcp
+
+  - No signup required
+
+  - Autonomous agent discovery and calling
+
+  - Wallet pays directly
+
+
+  ## Pricing
+
+
+  $0.001 per call on Base (x402 micropayments).
+
+
+  ## Deployment
+
+
+  Cloud-hosted API with MCP server integration.
+brand: Superhighway
+updated_at: 2026-11-28 01:35

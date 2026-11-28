@@ -1,0 +1,42 @@
+name: MaximumSats MCP
+description: MaximumSats MCP provides Lightning-native MCP tools with L402
+  micropayments and Nostr Web-of-Trust scoring APIs for AI agents.
+source_url: https://github.com/joelklabo/maximumsats-mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - Lightning
+  - L402
+  - Nostr
+  - micropayments
+markdown: >-
+  ## Overview
+
+
+  MaximumSats MCP is an MCP server providing Lightning-native tools with L402
+  micropayment support and Nostr Web-of-Trust scoring.
+
+
+  ## Features
+
+
+  - Lightning-native MCP tools
+
+  - L402 micropayments
+
+  - Nostr Web-of-Trust scoring APIs
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  MCP server (GitHub repository).
+brand: MaximumSats
+images: []
+updated_at: 2026-11-28 01:35

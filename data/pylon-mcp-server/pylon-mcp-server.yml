@@ -1,0 +1,38 @@
+name: Pylon MCP Server
+description: Pylon MCP Server is a 20-tool MCP server for utility APIs including
+  web extraction, search, translation, code execution, image generation, email,
+  and more. Accessible via npx @pylonapi/mcp.
+source_url: https://www.npmjs.com/package/@pylonapi/mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - utility
+  - web-extraction
+  - translation
+  - image-generation
+markdown: |-
+  ## Overview
+
+  Pylon MCP Server provides 20 MCP tools for various utility APIs.
+
+  ## Features
+
+  - 20 MCP tools
+  - Web extraction
+  - Search
+  - Translation
+  - Code execution
+  - Image generation
+  - Email
+  - Usage: `npx @pylonapi/mcp`
+
+  ## Pricing
+
+  Not specified.
+
+  ## Deployment
+
+  npm package (MCP server).
+brand: Pylon
+images: []
+updated_at: 2026-11-28 01:35

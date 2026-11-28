@@ -1,0 +1,35 @@
+name: MoltsPay Python
+description: "Python SDK for x402 agent payments. LangChain compatible.
+  Auto-creates wallets, discovers services, pays via x402. Multi-chain: Base,
+  Polygon, Solana, BNB."
+source_url: https://github.com/Yaqing2023/moltspay-python
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - python
+  - langchain
+markdown: |
+  # MoltsPay Python
+
+  ## Overview
+  Python SDK for x402 agent payments.
+
+  ## Features
+  - LangChain compatible
+  - Auto-creates wallets
+  - Discovers services
+  - Pays via x402
+  - Multi-chain: Base, Polygon, Solana, BNB
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Client-side Python SDK.
+
+  ## Integrations
+  - PyPI: https://pypi.org/project/moltspay/
+  - GitHub: https://github.com/Yaqing2023/moltspay-python
+brand: MoltsPay
+updated_at: 2026-11-28 01:35

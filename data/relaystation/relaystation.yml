@@ -1,0 +1,48 @@
+name: Relaystation
+description: "Pay-per-call agent infrastructure with x402 micropayments: durable
+  file storage and handoff (batons), 150+ compute ops (PDF, data/CSV, image,
+  audio/video, text), agent-to-human messaging, e-signatures, identity
+  verification, sanctions screening, and agent contracts. Sub-cent USDC/EURC
+  pricing on Base; no account required."
+source_url: https://relaystation.ai
+category: Payment Facilitators
+tags:
+  - API
+  - AI-Powered
+  - Paid
+featured: false
+markdown: |-
+  ## Overview
+
+  Relaystation is pay-per-call agent infrastructure with x402 micropayments.
+
+  ## Features
+
+  - Durable file storage and handoff (batons)
+  - 150+ compute ops: PDF, data/CSV, image, audio/video, text
+  - Agent-to-human messaging
+  - E-signatures
+  - Identity verification
+  - Sanctions screening
+  - Agent contracts
+  - Sub-cent USDC/EURC pricing on Base
+  - No account required
+
+  ## Pricing
+
+  - Sub-cent USDC/EURC per call on Base
+  - Pay per call via x402 micropayments
+
+  ## Deployment
+
+  Cloud-hosted MCP server.
+
+  ## Links
+
+  - MCP: https://api.relaystation.ai/mcp
+  - Docs: https://relaystation.ai/api-reference
+brand: Relaystation
+brand_logo_url: https://relaystation.ai/logo.svg
+images:
+  - https://api.relaystation.ai/mcp
+updated_at: 2026-11-28 01:35

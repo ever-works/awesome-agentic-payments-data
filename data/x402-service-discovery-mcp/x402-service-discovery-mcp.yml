@@ -1,0 +1,50 @@
+name: x402 Service Discovery MCP
+description: "x402 Service Discovery MCP is an MCP server for discovering 251+
+  x402-payable services at runtime with quality signals (uptime, latency, trust
+  scores). It provides 6 tools: x402_discover, x402_health_check, x402_trust,
+  x402_register, x402_facilitator_check, x402_route. Available as a Docker
+  image."
+source_url: https://github.com/rplryan/x402-discovery-mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - discovery
+  - docker
+  - trust-scoring
+markdown: >-
+  ## Overview
+
+
+  x402 Service Discovery MCP helps AI agents discover and evaluate x402-payable
+  services at runtime.
+
+
+  ## Features
+
+
+  - Discover 251+ x402-payable services
+
+  - Quality signals: uptime, latency, trust scores
+
+  - 6 MCP tools: x402_discover, x402_health_check, x402_trust, x402_register,
+  x402_facilitator_check, x402_route
+
+  - Smithery score: 100/100
+
+  - Docker: ghcr.io/rplryan/x402-discovery-mcp:latest
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Docker container; MCP server.
+brand: x402 Service Discovery MCP
+images: []
+updated_at: 2026-11-28 01:35

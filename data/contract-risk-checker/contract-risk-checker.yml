@@ -1,0 +1,59 @@
+name: Contract Risk Checker
+description: AI-powered legal contract analysis for autonomous agents. Detects
+  killer clauses, calculates a risk score from 0–100 (RED/YELLOW/GREEN),
+  generates negotiation scripts and exact fix suggestions. Supports PDF, DOCX,
+  and TXT files up to ~600 pages. $10 USDC per analysis on Base and Solana. No
+  subscription, no account required.
+source_url: https://contract-checker-572078894996.us-central1.run.app
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - USDC
+  - legal
+  - contract-analysis
+  - AI-powered
+markdown: >-
+  ## Overview
+
+
+  Contract Risk Checker is an AI-powered legal contract analysis service
+  designed for autonomous agents. It analyzes contracts for risk, detects
+  problematic clauses, and generates actionable fix suggestions.
+
+
+  ## Features
+
+
+  - Killer clause detection
+
+  - Risk score calculation (0–100, RED/YELLOW/GREEN)
+
+  - Negotiation script generation
+
+  - Exact fix suggestions
+
+  - Supports PDF, DOCX, and TXT formats
+
+  - Handles documents up to ~600 pages
+
+  - No subscription required
+
+  - No account required
+
+  - x402 USDC payment on Base and Solana
+
+
+  ## Pricing
+
+
+  - $10 USDC per analysis
+
+
+  ## Deployment
+
+
+  Cloud-hosted (Google Cloud Run)
+brand: Contract Risk Checker
+images:
+  - https://contract-checker-572078894996.us-central1.run.app
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,45 @@
+name: ICME Labs
+description: Formal verification for AI agent actions using the ARc paper
+  approach. Natural language policies compile to SMT-LIB formal logic, checked
+  by an SMT solver — SAT = allowed, UNSAT = blocked. Wrapped in zero knowledge
+  proofs for sub-1s verification, private policies, and cryptographic audit
+  trails per decision. 99%+ soundness under adversarial pressure.
+source_url: https://docs.icme.io
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ICME Labs provides formal verification for AI agent actions using the ARc
+  paper approach.
+
+
+  ## Features
+
+
+  - Natural language policies compile to SMT-LIB formal logic
+
+  - Checked by an SMT solver — SAT = allowed, UNSAT = blocked
+
+  - Wrapped in zero knowledge proofs for sub-1s verification
+
+  - Private policies
+
+  - Cryptographic audit trails per decision
+
+  - 99%+ soundness under adversarial pressure
+
+
+  ## Pricing
+
+
+  $0.10 USDC per check on Base, no account needed. Live demo policy available.
+brand: ICME Labs
+images: []
+updated_at: 2026-11-28 01:35

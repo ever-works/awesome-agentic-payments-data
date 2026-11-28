@@ -1,0 +1,50 @@
+name: Crypto Data Agent
+description: Live crypto prices (up to 25 coins per call) and DeFi yield pools
+  (APY/TVL with chain/stablecoin filters) for AI agents. Dual-rail payments on
+  Base and Solana mainnet with gas sponsored by the facilitator — no ETH/SOL
+  needed. Bazaar-listed with a free live sample at /api/sample.
+source_url: https://x402-crypto-data.vercel.app
+category: Payment Facilitators
+tags:
+  - x402
+  - crypto
+  - defi
+  - pay-per-call
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Crypto Data Agent provides live crypto prices and DeFi yield pools for AI
+  agents via x402 payments.
+
+
+  ## Features
+
+
+  - Live crypto prices (up to 25 coins per call)
+
+  - DeFi yield pools (APY/TVL with chain/stablecoin filters)
+
+  - Dual-rail payments on Base and Solana mainnet
+
+  - Gas sponsored by the facilitator — no ETH/SOL needed
+
+  - Bazaar-listed
+
+  - Free live sample at /api/sample
+
+
+  ## Pricing
+
+
+  - ~$0.002 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Crypto Data Agent
+images: []
+updated_at: 2026-11-28 01:35

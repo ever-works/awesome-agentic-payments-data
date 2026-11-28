@@ -1,0 +1,62 @@
+name: DeadDrop
+description: One-time secret relay for humans and AI agents built on x402. Users
+  POST a secret ($0.01 USDC on Base via x402) and receive a link that
+  self-destructs after one read. Client-side AES-GCM encryption is used; the
+  server stores only ciphertext and requires no accounts. Reading is free.
+  Includes an MCP server for agent integration.
+source_url: https://deaddrop.jerrywrongalot.workers.dev
+category: Protocols & Standards
+tags:
+  - x402
+  - open-source
+  - self-hosted
+  - AI-Powered
+  - MCP
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DeadDrop is a one-time secret relay for humans and AI agents built on the x402
+  payment protocol. It enables paid, ephemeral secret sharing with client-side
+  encryption.
+
+
+  ## Features
+
+
+  - One-time secret sharing: POST a secret, get a self-destructing link
+
+  - Payment: $0.01 USDC on Base via x402
+
+  - Client-side AES-GCM encryption; server stores only ciphertext
+
+  - No accounts required
+
+  - Reading is free
+
+  - MCP Server available for AI agent integration
+
+
+  ## Pricing
+
+
+  - Secret submission: $0.01 USDC on Base via x402
+
+  - Reading: Free
+
+
+  ## Deployment
+
+
+  Self-hosted via MCP server repository.
+
+
+  ## Integrations
+
+
+  - MCP Server: https://github.com/jerrywrongalot-byte/deaddrop-mcp
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

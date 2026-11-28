@@ -1,0 +1,48 @@
+name: Harvey Verify
+description: Harvey Verify is an x402-paid MCP server for post-transaction
+  outcome verification using LLM-as-judge. It tracks aggregated service quality
+  scores and offers 5 tools at $0.002–0.01 USDC on Solana.
+source_url: https://verify.rugslayer.com
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - Solana
+  - USDC
+  - verification
+  - outcome
+markdown: >-
+  ## Overview
+
+
+  Harvey Verify is an x402-paid MCP server for verifying post-transaction
+  outcomes using LLM-as-judge.
+
+
+  ## Features
+
+
+  - Post-transaction outcome verification
+
+  - LLM-as-judge
+
+  - Tracks aggregated service quality scores
+
+  - 5 MCP tools
+
+  - Pricing: $0.002–0.01 USDC on Solana
+
+
+  ## Pricing
+
+
+  $0.002–0.01 USDC on Solana.
+
+
+  ## Deployment
+
+
+  Remote MCP at https://verify.rugslayer.com.
+brand: Harvey Verify
+images: []
+updated_at: 2026-11-28 01:35

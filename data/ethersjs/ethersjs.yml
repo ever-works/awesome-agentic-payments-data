@@ -1,0 +1,24 @@
+name: ethers.js
+description: Alternative Ethereum library used for signing payments in x402 integrations.
+source_url: https://docs.ethers.org/
+category: Developer SDKs
+tags:
+  - ethereum
+  - library
+  - signing
+markdown: |
+  # ethers.js
+
+  ## Overview
+  Alternative Ethereum library used for signing payments in x402 integrations.
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Client-side library.
+
+  ## Integrations
+  - Website: https://docs.ethers.org/
+brand: ethers.js
+updated_at: 2026-11-28 01:35

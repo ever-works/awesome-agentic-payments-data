@@ -1,0 +1,52 @@
+name: SEC Reg CF Raise Tracker
+description: "Track US Regulation Crowdfunding (Form C) startup raises for AI
+  agents: query live and historical offerings by issuer CIK, industry (SIC),
+  state, security type, minimum size, or recency — returns parsed deal terms
+  with honest open/closed/unknown statuses and index-freshness metadata. 1,200+
+  offerings indexed from SEC EDGAR (public domain). $0.02 USDC on Base via
+  Coinbase CDP facilitator."
+source_url: https://sec-regcf-tracker.xplowdiaka.workers.dev
+category: Payment Facilitators
+tags:
+  - x402
+  - sec
+  - crowdfunding
+  - startup
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SEC Reg CF Raise Tracker tracks US Regulation Crowdfunding (Form C) startup
+  raises for AI agents.
+
+
+  ## Features
+
+
+  - Query live and historical offerings by issuer CIK, industry (SIC), state,
+  security type, minimum size, or recency
+
+  - Returns parsed deal terms (amount sought, max, raised-so-far, deadline,
+  funding portal, issuer financials)
+
+  - Honest open/closed/unknown statuses and index-freshness metadata
+
+  - 1,200+ offerings indexed from SEC EDGAR (public domain)
+
+
+  ## Pricing
+
+
+  - $0.02 USDC on Base via Coinbase CDP facilitator
+
+  - No API key, no account
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: SEC Reg CF Raise Tracker
+images: []
+updated_at: 2026-11-28 01:35

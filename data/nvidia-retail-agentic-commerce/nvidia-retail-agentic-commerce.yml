@@ -1,0 +1,59 @@
+name: NVIDIA Retail Agentic Commerce
+description: Reference architecture from NVIDIA AI Blueprints for agentic
+  commerce, supporting ACP and UCP protocols. Implemented in Python and
+  maintained officially by NVIDIA.
+source_url: https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce
+category: Developer SDKs
+tags:
+  - open-source
+  - python
+  - reference-architecture
+featured: false
+markdown: >
+  ## Overview
+
+
+  NVIDIA Retail Agentic Commerce is a reference architecture from NVIDIA AI
+  Blueprints for building agentic commerce applications. Supports ACP and UCP
+  protocols.
+
+
+  ## Features
+
+
+  - Reference architecture for retail agentic commerce
+
+  - Supports ACP and UCP protocols
+
+  - Python implementation
+
+  - Official NVIDIA project
+
+
+  ## Specification
+
+
+  - Type: Reference architecture
+
+  - Protocols: ACP, UCP
+
+  - Language: Python
+
+  - Maintainer: NVIDIA (official)
+
+
+  ## Pricing
+
+
+  Open source. NVIDIA AI platform pricing may apply for underlying
+  infrastructure.
+
+
+  ## Deployment
+
+
+  Self-hosted or cloud.
+brand: NVIDIA
+brand_logo_url: https://www.nvidia.com/favicon.ico
+images: []
+updated_at: 2026-11-28 01:35

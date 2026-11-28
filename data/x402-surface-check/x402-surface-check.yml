@@ -1,0 +1,50 @@
+name: x402 Surface Check
+description: No-payment CLI and GitHub Action that reviews x402 manifests,
+  OpenAPI specs, HTTP 402 challenges, browser CORS/payment-header behavior,
+  cache policy, resource binding, and price/rail drift before launch.
+source_url: https://github.com/TateLyman/x402-surface-check
+category: Developer SDKs
+tags:
+  - Open Source
+  - Free Plan
+  - API
+markdown: >-
+  ## Overview
+
+
+  x402 Surface Check is a no-payment CLI and GitHub Action for reviewing x402
+  implementation before launch.
+
+
+  ## Features
+
+
+  - Reviews x402 manifests
+
+  - Reviews OpenAPI specs
+
+  - Reviews HTTP 402 challenges
+
+  - Browser CORS/payment-header behavior review
+
+  - Cache policy review
+
+  - Resource binding review
+
+  - Price/rail drift review
+
+
+  ## Pricing
+
+
+  No payment required.
+
+
+  ## Integrations
+
+
+  - npm: https://www.npmjs.com/package/x402-surface-check
+
+  - GitHub Action: https://github.com/marketplace/actions/x402-surface-check
+brand: x402 Surface Check
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,57 @@
+name: Aeon
+description: Autonomous agent framework that runs unattended on GitHub Actions.
+  Skills can hit x402-gated endpoints and settle USDC through the Bankr gateway,
+  enabling scheduled agents to make paid API calls and on-chain actions without
+  human intervention. MIT licensed.
+source_url: https://github.com/aaronjmars/aeon
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - AI-Powered
+  - autonomous
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Aeon is an autonomous agent framework that runs unattended on GitHub Actions.
+  Its skills can hit x402-gated endpoints and settle USDC through the Bankr
+  gateway, letting scheduled agents make paid API calls and on-chain actions
+  with no human in the loop.
+
+
+  ## Features
+
+
+  - Autonomous agent execution on GitHub Actions
+
+  - x402-gated endpoint access
+
+  - USDC settlement via Bankr gateway
+
+  - Scheduled agent operation
+
+  - No human intervention required
+
+  - MIT licensed
+
+
+  ## Pricing
+
+
+  Free and open source under the MIT license.
+
+
+  ## Deployment
+
+
+  Self-hosted via GitHub Actions.
+
+
+  ## Repository
+
+
+  https://github.com/aaronjmars/aeon
+brand: Aeon
+updated_at: 2026-11-28 01:35

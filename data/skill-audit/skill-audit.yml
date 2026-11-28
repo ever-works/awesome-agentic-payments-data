@@ -1,0 +1,50 @@
+name: skill-audit
+description: Scans MCP servers and AI-agent skills/plugins for 68 malicious
+  patterns including prompt injection, data exfiltration, and unsafe execution.
+  Priced at $0.01 USDC per call on Base. The project is open source and
+  available on GitHub.
+source_url: https://eltociear-skill-audit.hf.space/audit
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - Open Source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  skill-audit scans MCP servers and AI-agent skills/plugins for 68 malicious
+  patterns such as prompt injection, data exfiltration, and unsafe execution.
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Base
+
+
+  ## License
+
+
+  Open source. Repository available on GitHub.
+
+
+  ## Repository
+
+
+  https://github.com/eltociear/skill-audit-mcp
+
+
+  ## Features
+
+
+  - Scans for 68 malicious patterns including prompt injection and data
+  exfiltration
+
+  - x402-gated access on Base
+
+  - No signup required; wallet is auth
+brand: eltociear
+updated_at: 2026-11-28 01:35

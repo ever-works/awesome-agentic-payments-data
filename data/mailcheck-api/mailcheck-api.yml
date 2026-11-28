@@ -1,0 +1,62 @@
+name: Mailcheck API
+description: An email validation API that checks syntax, MX records, disposable
+  domain detection, free provider check, role-based address detection, and typo
+  suggestion. Priced at $0.01 USDC on Base. Open source at GitHub.
+source_url: https://mailcheck.hugen.tokyo
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - Open Source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Mailcheck API provides email validation for AI agents, checking syntax, MX
+  records, disposable domains, free providers, role-based addresses, and
+  suggesting typos.
+
+
+  ## Pricing
+
+
+  - $0.01 USDC on Base
+
+
+  ## Features
+
+
+  - Syntax validation
+
+  - MX records check
+
+  - Disposable domain detection
+
+  - Free provider check
+
+  - Role-based address detection
+
+  - Typo suggestion
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+
+  ## License
+
+
+  Open source. Repository available on GitHub.
+
+
+  ## Repository
+
+
+  https://github.com/bartonguestier1725-collab/x402-mailcheck-api
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,51 @@
+name: SYNTHORA md-extract
+description: Western EN/EU web → clean markdown + token budget for AI agents.
+  Every response ships an Ed25519 attestation receipt for offline cryptographic
+  verification of output origin and integrity. $0.005 USDC per call on Base,
+  keyless facilitator (xpay.sh), no accounts, no signup.
+source_url: https://pay.hergertsynthora.com/service
+category: Payment Facilitators
+tags:
+  - x402
+  - scraping
+  - markdown
+  - attestation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SYNTHORA md-extract converts Western EN/EU web content to clean markdown with
+  token budget for AI agents.
+
+
+  ## Features
+
+
+  - Western EN/EU web → clean markdown
+
+  - Token budget for AI agents
+
+  - Ed25519 attestation receipt with every response for offline cryptographic
+  verification
+
+  - Cryptographic chain-of-custody
+
+
+  ## Pricing
+
+
+  - $0.005 USDC per call on Base
+
+  - Keyless facilitator (xpay.sh)
+
+  - No accounts, no signup
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: SYNTHORA
+images: []
+updated_at: 2026-11-28 01:35

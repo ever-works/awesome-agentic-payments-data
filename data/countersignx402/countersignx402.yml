@@ -1,0 +1,41 @@
+name: "@countersign/x402"
+description: "Spend governance for agents that pay over x402: parse the 402
+  challenge, check it against a spend policy pre-flight (per-tx/daily caps,
+  allowlists, decoy-resistant asset pinning), pay only on allow — backed by a
+  sub-second kill switch and a signed hash-chained audit ledger. Also exposed as
+  an MCP tool (`countersign_guard_x402`)."
+source_url: https://github.com/countersign-network/packages
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - spend-governance
+  - mcp
+markdown: |
+  # @countersign/x402
+
+  ## Overview
+  Spend governance for agents that pay over x402.
+
+  ## Features
+  - Parse the 402 challenge
+  - Check against spend policy pre-flight
+  - Per-tx/daily caps
+  - Allowlists
+  - Decoy-resistant asset pinning
+  - Pay only on allow
+  - Sub-second kill switch
+  - Signed hash-chained audit ledger
+  - MCP tool: `countersign_guard_x402`
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Client-side SDK, no server deployment required.
+
+  ## Integrations
+  - npm package: `@countersign/x402`
+  - GitHub: https://github.com/countersign-network/packages
+brand: Countersign Network
+updated_at: 2026-11-28 01:35

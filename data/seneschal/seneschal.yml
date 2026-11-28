@@ -1,0 +1,73 @@
+name: Seneschal
+description: "Monero & Zcash payment watching for AI agents: hand over a view
+  key (read-only) and a webhook URL, get an HMAC-signed POST for every inbound
+  XMR/ZEC payment. Watches run on the operator's own full nodes, credit-metered
+  at $0.02/day + $0.005/event, topped up via x402 USDC or natively in XMR/ZEC.
+  Also provides historical note scans, free Zcash UFVK derivation, live XMR/ZEC
+  chain facts from $0.001, DeFi liquidation telemetry, and Ethereum builder bid
+  distributions. Settles via Coinbase CDP with Bazaar discovery on every route.
+  REST + MCP, no API keys."
+source_url: https://seneschal.space
+category: Agent Wallets
+tags:
+  - x402
+  - api
+  - ai-powered
+  - paid
+  - blockchain
+  - wallet
+  - monero
+  - zcash
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Seneschal provides Monero & Zcash payment watching for AI agents using
+  read-only view keys and webhook notifications.
+
+
+  ## Features
+
+
+  - Monero & Zcash payment watching via view key (read-only)
+
+  - HMAC-signed POST webhook for every inbound XMR/ZEC payment
+
+  - Watches run on operator's own full nodes
+
+  - Credit-metered: $0.02/day + $0.005/event
+
+  - Top up via x402 USDC or natively in XMR/ZEC
+
+  - Historical note scans
+
+  - Free Zcash UFVK derivation
+
+  - Live XMR/ZEC chain facts from $0.001
+
+  - DeFi liquidation telemetry (Aave, Morpho, Spark, Compound at-risk borrowers)
+
+  - Ethereum builder bid distributions
+
+  - Settles via Coinbase CDP with Bazaar discovery on every route
+
+  - REST + MCP, no API keys
+
+
+  ## Pricing
+
+
+  - $0.02/day + $0.005/event
+
+  - Top up via x402 USDC or natively in XMR/ZEC
+
+
+  ## Deployment
+
+
+  Cloud-hosted with full nodes, settlement via Coinbase CDP x402 payment rail.
+brand: Seneschal
+brand_logo_url: https://seneschal.space/logo.svg
+images: []
+updated_at: 2026-11-28 01:35

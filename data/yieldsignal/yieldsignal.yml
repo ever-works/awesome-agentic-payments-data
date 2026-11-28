@@ -1,0 +1,45 @@
+name: YieldSignal
+description: Real-time risk-weighted USDC lending APY across Aave, Compound,
+  Morpho, Moonwell, Euler and Fluid on Base. Every reading tagged with its data
+  source (onchain/api/defillama) — sources that fail are omitted, never
+  estimated.
+source_url: https://yieldsignal.vercel.app
+category: Payment Facilitators
+tags:
+  - Paid
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  YieldSignal provides real-time risk-weighted USDC lending APY across multiple
+  protocols on Base.
+
+
+  ## Features
+
+
+  - Real-time risk-weighted USDC lending APY
+
+  - Aave, Compound, Morpho, Moonwell, Euler and Fluid on Base
+
+  - Every reading tagged with its data source (onchain/api/defillama)
+
+  - Sources that fail are omitted, never estimated
+
+  - Bazaar discoverable
+
+
+  ## Pricing
+
+
+  $0.01 USDC per call via CDP Facilitator.
+
+
+  ## Integrations
+
+
+  - x402 payment protocol on Base (eip155:8453)
+brand: YieldSignal
+updated_at: 2026-11-28 01:35

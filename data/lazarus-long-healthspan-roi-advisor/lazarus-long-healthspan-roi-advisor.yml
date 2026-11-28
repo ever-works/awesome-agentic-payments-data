@@ -1,0 +1,46 @@
+name: Lazarus Long Healthspan ROI Advisor
+description: Evidence-based longevity interventions ranked by ROI for older
+  adults. POST a user profile (age cohort, health concerns, time, budget) and
+  receive the top 5 interventions with evidence grades, expected benefits, and
+  effort levels. $0.05 USDC per call on Base mainnet via Coinbase CDP
+  facilitator.
+source_url: https://roi-advisor-pi.vercel.app
+category: Payment Facilitators
+tags:
+  - x402
+  - health
+  - longevity
+  - roi
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Lazarus Long Healthspan ROI Advisor ranks evidence-based longevity
+  interventions by ROI for older adults.
+
+
+  ## Features
+
+
+  - POST a user profile (age cohort, health concerns, time, budget)
+
+  - Receive top 5 interventions with evidence grades, expected benefits, and
+  effort levels
+
+
+  ## Pricing
+
+
+  - $0.05 USDC per call on Base mainnet via Coinbase CDP facilitator
+
+  - No API keys, no signup
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Lazarus Long
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,39 @@
+name: Finance District Prism
+description: "Payment gateway for agentic commerce with x402 support. Offers
+  SDKs for TypeScript, Python, and Java. Features a two-layer architecture:
+  Prism (orchestration — API, SDKs, middleware) and Spectrum (on-chain
+  stablecoin settlement across Base, Ethereum, Arbitrum, and BSC)."
+source_url: https://developers.fd.xyz/prism/concepts/x402
+category: Payment Facilitators
+tags:
+  - API
+  - AI-Powered
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Finance District Prism is a payment gateway for agentic commerce with x402
+  support, featuring SDKs for TypeScript, Python, and Java.
+
+
+  ## Features
+
+
+  - Payment gateway for agentic commerce
+
+  - x402 support
+
+  - SDKs for TypeScript, Python, and Java
+
+  - Two-layer architecture:
+    - Prism: orchestration — API, SDKs, middleware
+    - Spectrum: on-chain stablecoin settlement across Base, Ethereum, Arbitrum, and BSC
+
+  ## Pricing
+
+
+  Not specified.
+brand: Finance District
+updated_at: 2026-11-28 01:35

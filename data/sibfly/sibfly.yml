@@ -1,0 +1,57 @@
+name: SibFly
+description: Measured ground-motion (subsidence & uplift) data for any US
+  address, in mm/year from NASA OPERA Sentinel-1 InSAR — for AI agents assessing
+  property, infrastructure, and climate risk. One report per call, $0.40 USDC on
+  Base via the Coinbase CDP facilitator. Hosted MCP server (9 tools), OpenAPI,
+  and llms.txt.
+source_url: https://sibfly.com
+category: Payment Facilitators
+tags:
+  - x402
+  - insar
+  - subsidence
+  - climate-risk
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SibFly provides measured ground-motion (subsidence & uplift) data for US
+  addresses from NASA OPERA Sentinel-1 InSAR.
+
+
+  ## Features
+
+
+  - Measured ground-motion data (subsidence & uplift) in mm/year
+
+  - From NASA OPERA Sentinel-1 InSAR
+
+  - For AI agents assessing property, infrastructure, and climate risk
+
+  - One report per call
+
+  - 402 responses carry the x402 `accepts` block
+
+  - `X-PAYMENT` settles and serves in one round trip
+
+  - Honest prepaid-credit billing, no signup wall
+
+  - One-call self-registration at `POST /api/v1/autonomous/register`
+
+  - Hosted MCP server (9 tools), OpenAPI, and llms.txt
+
+
+  ## Pricing
+
+
+  - $0.40 USDC per call on Base via Coinbase CDP facilitator
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: SibFly
+images: []
+updated_at: 2026-11-28 01:35

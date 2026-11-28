@@ -1,0 +1,96 @@
+name: Aegis by Boris Inc
+description: "Trust registry and payment router for x402. Scores services on
+  measured behaviour rather than self-report — liveness, well-formed 402
+  challenge, on-wire vs registered price honesty, paid-delivery spot checks,
+  latency and longevity — across 2,463 indexed services and 1.47M recorded
+  probes. Where score-only oracles stop at a verdict, /route acts on it: resells
+  any registry service with trust-ranked failover and auth-then-capture, so a
+  failed delivery is never charged. Ed25519-signed receipts; daily
+  tamper-evident hash-chain over the registry, with the root anchored on-chain
+  to Base."
+source_url: https://aegis.borisinc.com
+category: Agent Identity & Trust
+tags:
+  - x402
+  - trust
+  - payment-router
+  - Base
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Aegis by Boris Inc is a trust registry and payment router for x402 that scores
+  services on measured behaviour.
+
+
+  ## Features
+
+
+  - Scores services on measured behaviour rather than self-report
+
+  - Liveness checks
+
+  - Well-formed 402 challenge validation
+
+  - On-wire vs registered price honesty
+
+  - Paid-delivery spot checks
+
+  - Latency and longevity scoring
+
+  - 2,463 indexed services
+
+  - 1.47M recorded probes (as of 2026-07-27)
+
+  - /route acts on verdicts: resells registry service with trust-ranked failover
+  and auth-then-capture
+
+  - Failed delivery is never charged
+
+  - Ed25519-signed receipts
+
+  - Daily tamper-evident hash-chain over the registry
+
+  - Root anchored on-chain to Base
+
+  - First /trust call free; /discover and /registry.json free
+
+
+  ## Pricing
+
+
+  First /trust call free; /discover and /registry.json free.
+
+
+  ## Deployment
+
+
+  Web service at aegis.borisinc.com
+
+
+  ## Registry
+
+
+  https://aegis.borisinc.com/registry.json
+
+
+  ## x402 Discovery
+
+
+  https://aegis.borisinc.com/.well-known/x402
+
+
+  ## Agent Card
+
+
+  https://aegis.borisinc.com/.well-known/agent-card.json
+
+
+  ## Pairing
+
+
+  Pairs with aegis-buy (spend-policy buyer client):
+  https://github.com/Donk338/aegis-buy
+brand: Aegis
+updated_at: 2026-11-28 01:35

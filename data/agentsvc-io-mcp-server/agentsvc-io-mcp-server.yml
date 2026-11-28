@@ -1,0 +1,88 @@
+name: agentsvc.io MCP Server
+description: "20 pay-per-call utility tools via MCP + x402: screenshots
+  (Playwright), OCR (Tesseract), PDF generation, webpage reader, web/news
+  search, weather, forex/crypto/stock prices, DNS, IP geolocation, geocoding,
+  translation, QR codes, email/phone/SSL validation, WHOIS. $0.001–$0.008 USDC
+  per call on Base."
+source_url: https://agentsvc.io/mcp-server.mjs
+category: Developer SDKs
+tags:
+  - x402
+  - MCP
+  - API
+  - USDC
+featured: false
+markdown: >-
+  ## Overview
+
+
+  agentsvc.io MCP Server provides 20 pay-per-call utility tools via MCP + x402
+  for AI agents.
+
+
+  ## Features
+
+
+  - Screenshots (Playwright)
+
+  - OCR (Tesseract)
+
+  - PDF generation
+
+  - Webpage reader
+
+  - Web/news search
+
+  - Weather
+
+  - Forex/crypto/stock prices
+
+  - DNS
+
+  - IP geolocation
+
+  - Geocoding
+
+  - Translation
+
+  - QR codes
+
+  - Email/phone/SSL validation
+
+  - WHOIS
+
+  - 20 total tools
+
+  - $0.001–$0.008 USDC per call on Base
+
+  - Download via curl and npm
+
+
+  ## Pricing
+
+
+  $0.001–$0.008 USDC per call on Base.
+
+
+  ## Installation
+
+
+  ```bash
+
+  curl -O https://agentsvc.io/mcp-server.mjs && npm install viem x402
+
+  ```
+
+
+  ## Repository
+
+
+  https://github.com/jakobautomation/agentsvc-mcp
+
+
+  ## Catalog
+
+
+  https://agentsvc.io/api/v1/services
+brand: agentsvc.io
+updated_at: 2026-11-28 01:35

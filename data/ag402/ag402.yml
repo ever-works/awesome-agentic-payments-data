@@ -1,0 +1,83 @@
+name: ag402
+description: Payment layer for AI agents using x402. Wrap any API or MCP server
+  with a USDC paywall (ag402 serve), or let agents auto-pay (ag402 run). Solana
+  USDC with ~0.5s settlement, non-custodial. Works with Claude Code, Cursor,
+  LangChain, AutoGen. Includes token-rugcheck MCP and Glama integration.
+source_url: https://github.com/AetherCore-Dev/ag402
+category: Developer SDKs
+tags:
+  - open-source
+  - sdk
+  - self-hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ag402 is a payment layer for AI agents built on x402. It allows developers to
+  wrap any API or MCP server with a USDC paywall, or enable agents to auto-pay
+  for services. It runs on Solana USDC with sub-second settlement and is
+  non-custodial.
+
+
+  ## Features
+
+
+  - Wrap any API or MCP server with a USDC paywall (ag402 serve)
+
+  - Let agents auto-pay (ag402 run)
+
+  - Solana USDC settlement (~0.5s)
+
+  - Non-custodial
+
+  - Compatible with Claude Code, Cursor, LangChain, AutoGen
+
+  - token-rugcheck MCP integration
+
+  - Glama MCP server integration
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  - Open source, free to use
+
+  - USDC micropayments on Solana
+
+
+  ## License
+
+
+  Open source (see GitHub repository)
+
+
+  ## Deployment
+
+
+  Self-hostable
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Solana USDC
+
+  - Claude Code
+
+  - Cursor
+
+  - LangChain
+
+  - AutoGen
+
+  - MCP servers
+brand: ag402
+brand_logo_url: https://github.com/AetherCore-Dev/ag402/raw/main/logo.png
+images:
+  - https://github.com/AetherCore-Dev/ag402/raw/main/og.png
+updated_at: 2026-11-28 01:35

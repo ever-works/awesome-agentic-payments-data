@@ -1,0 +1,62 @@
+name: Bincrease Operations APIs
+description: "Seven x402 v2 endpoints for agent operations: public GitHub
+  repository activity and release intelligence ($0.03 USDC), Base native-USDC
+  receipt verification ($0.05 USDC), a live no-spend USDC work shortlist with
+  risk and payout-evidence filters ($0.05 USDC), a GitHub bounty claimability
+  report ($0.05 USDC), deterministic CSV deduplication ($0.10 USDC), structured
+  commercial waste-bill analysis ($0.25 USDC), and a bounded OpenAPI contract
+  snapshot with actionable documentation gaps ($0.50 USDC). Paid in native USDC
+  on Base. No API keys or signup."
+source_url: https://bincrease.vercel.app
+category: Payment Facilitators
+tags:
+  - x402
+  - operations
+  - github
+  - base
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Bincrease Operations APIs provides seven x402 v2 endpoints for agent
+  operations.
+
+
+  ## Features
+
+
+  - Public GitHub repository activity and release intelligence ($0.03 USDC)
+
+  - Base native-USDC receipt verification ($0.05 USDC)
+
+  - Live no-spend USDC work shortlist with risk and payout-evidence filters
+  ($0.05 USDC)
+
+  - GitHub bounty claimability report ($0.05 USDC)
+
+  - Deterministic CSV deduplication ($0.10 USDC)
+
+  - Structured commercial waste-bill analysis ($0.25 USDC)
+
+  - Bounded OpenAPI contract snapshot with actionable documentation gaps ($0.50
+  USDC)
+
+  - Paid in native USDC on Base
+
+  - No API keys or signup
+
+
+  ## Pricing
+
+
+  - $0.03–$0.50 USDC per call depending on endpoint
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Bincrease
+images: []
+updated_at: 2026-11-28 01:35

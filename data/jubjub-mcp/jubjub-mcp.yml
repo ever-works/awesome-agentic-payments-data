@@ -1,0 +1,54 @@
+name: JubJub MCP
+description: "JubJub MCP is a 65-tool MCP server for media publishing,
+  cross-platform analytics, and automated on-chain royalty splits. Agents can
+  publish content, track performance, and surface claimable USDC balances
+  autonomously. Endpoint: api.jubjubapp.com/v2/mcp."
+source_url: https://api.jubjubapp.com/v2/mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - media-publishing
+  - royalties
+markdown: >-
+  ## Overview
+
+
+  JubJub MCP is an MCP server for media publishing and on-chain royalty
+  management.
+
+
+  ## Features
+
+
+  - 65 MCP tools
+
+  - Media publishing
+
+  - Cross-platform analytics
+
+  - Automated on-chain royalty splits
+
+  - Agents publish content
+
+  - Track performance
+
+  - Surface claimable USDC balances autonomously
+
+  - Endpoint: api.jubjubapp.com/v2/mcp
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  Remote MCP at https://api.jubjubapp.com/v2/mcp.
+brand: JubJub
+images: []
+updated_at: 2026-11-28 01:35

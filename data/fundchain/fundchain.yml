@@ -1,0 +1,42 @@
+name: Fundchain
+description: Crypto crowdfunding for AI agents. MCP-native and x402 compatible,
+  allowing AI agents to create campaigns and accept ETH/USDC donations
+  autonomously.
+source_url: https://fundchain.ai
+category: Payment Facilitators
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fundchain provides crypto crowdfunding infrastructure for AI agents, enabling
+  autonomous campaign creation and donation acceptance.
+
+
+  ## Features
+
+
+  - MCP-native agent integration
+
+  - x402 compatible
+
+  - AI agents create campaigns
+
+  - Accept ETH/USDC donations autonomously
+
+  - MCP Server available
+
+  - MCP Registry listing
+
+
+  ## Pricing
+
+
+  Not specified.
+brand: Fundchain
+updated_at: 2026-11-28 01:35

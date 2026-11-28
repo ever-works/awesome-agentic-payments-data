@@ -1,0 +1,35 @@
+name: Paybound
+description: Open-source governance proxy for x402 agent payments. Provides
+  per-agent budgets, circuit breakers, and SQLite audit trail.
+source_url: https://github.com/pando-b/paybound
+category: Agent Identity & Trust
+tags:
+  - Open Source
+  - Self-Hosted
+markdown: |-
+  ## Overview
+
+  Paybound is an open-source governance proxy for x402 agent payments.
+
+  ## Features
+
+  - Per-agent budgets
+  - Circuit breakers
+  - SQLite audit trail
+  - Open-source governance proxy
+
+  ## Pricing
+
+  Open source, free to use.
+
+  ## Deployment
+
+  Self-hosted
+
+  ## Links
+
+  - [GitHub](https://github.com/pando-b/paybound)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

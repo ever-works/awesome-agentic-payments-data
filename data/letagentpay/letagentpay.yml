@@ -1,0 +1,68 @@
+name: LetAgentPay
+description: Rail-agnostic spend-control policy layer for AI agents. Same policy
+  engine (daily/weekly/monthly caps, categories, schedule, human-in-the-loop
+  approval) governs x402, Stripe, and prepaid wallets. Non-custodial x402
+  facilitator-ready with USDC ↔ USD reconciliation, tx-hash dedup, and
+  stablecoin de-peg protection.
+source_url: https://letagentpay.com
+category: Agent Identity & Trust
+tags:
+  - open-source
+  - spend-control
+  - policy
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LetAgentPay is a rail-agnostic spend-control policy layer for AI agents that
+  governs spending across multiple payment rails.
+
+
+  ## Features
+
+
+  - Same policy engine governs x402, Stripe, and prepaid wallets
+
+  - Daily/weekly/monthly caps
+
+  - Category-based controls
+
+  - Schedule-based controls
+
+  - Human-in-the-loop approval
+
+  - Non-custodial x402 facilitator-ready
+
+  - USDC ↔ USD reconciliation
+
+  - Transaction hash deduplication
+
+  - Stablecoin de-peg protection
+
+
+  ## Pricing
+
+
+  Not explicitly stated.
+
+
+  ## Deployment
+
+
+  Web application at letagentpay.com
+
+
+  ## PyPI Package
+
+
+  https://pypi.org/project/letagentpay/
+
+
+  ## npm Package
+
+
+  https://www.npmjs.com/package/letagentpay
+brand: LetAgentPay
+updated_at: 2026-11-28 01:35

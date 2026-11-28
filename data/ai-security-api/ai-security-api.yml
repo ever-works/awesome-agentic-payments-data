@@ -1,0 +1,30 @@
+name: AI Security API
+description: Token risk analysis powered by MiniMax AI M2.7. Risk scoring 1-10
+  with detailed reasons. $0.02 USDC per call on Base mainnet. No signup
+  required.
+source_url: http://203.194.112.129:3000
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+  - Base
+featured: false
+markdown: |-
+  ## Overview
+
+  AI Security API provides token risk analysis powered by MiniMax AI M2.7.
+
+  ## Features
+
+  - Token risk scoring 1-10 with detailed reasons
+  - $0.02 USDC per call on Base mainnet
+  - No signup required
+
+  ## Pricing
+
+  $0.02 USDC per call on Base mainnet via x402.
+brand: AI Security API
+images: []
+updated_at: 2026-11-28 01:35

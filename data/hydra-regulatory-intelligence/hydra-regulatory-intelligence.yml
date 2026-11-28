@@ -1,0 +1,44 @@
+name: HYDRA Regulatory Intelligence
+description: Real-time regulatory risk scoring, FOMC signals, and prediction
+  market data. 22 paid endpoints via x402.
+source_url: https://hydra-api-nlnj.onrender.com
+category: Payment Facilitators
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - x402
+  - Base
+featured: false
+markdown: >-
+  ## Overview
+
+
+  HYDRA Regulatory Intelligence provides real-time regulatory risk scoring, FOMC
+  signals, and prediction market data via x402 payments.
+
+
+  ## Features
+
+
+  - Real-time regulatory risk scoring
+
+  - FOMC signals
+
+  - Prediction market data
+
+  - 22 paid endpoints via x402
+
+
+  ## Pricing
+
+
+  Pay-per-call via x402 USDC on Base.
+
+
+  ## Repository
+
+
+  GitHub: https://github.com/OGCryptoKitty/hydra-arm3
+brand: HYDRA
+images: []
+updated_at: 2026-11-28 01:35

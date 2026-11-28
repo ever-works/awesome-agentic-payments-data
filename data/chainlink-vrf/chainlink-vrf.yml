@@ -1,0 +1,23 @@
+name: Chainlink VRF
+description: Random number generation for NFT minting with payment demo.
+source_url: https://chain.link
+category: Payment Facilitators
+tags:
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Chainlink VRF (Verifiable Random Function) provides random NFT minting with
+  payment demo.
+
+
+  ## Features
+
+
+  - Verifiable random number generation
+
+  - NFT minting with payment demo
+brand: Chainlink
+updated_at: 2026-11-28 01:35

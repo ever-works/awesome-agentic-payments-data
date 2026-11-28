@@ -1,0 +1,47 @@
+name: Hermes Asia Intelligence
+description: Business intelligence service for China/Taiwan/Japan covering trade
+  policy, market dynamics, and regulatory changes. Bilingual Chinese/Japanese
+  output. Priced at $0.02 USDC per call via x402.
+source_url: https://base-worker-01.j23726919.workers.dev/api/asia-intelligence
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - AI-Powered
+  - API
+  - intelligence
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hermes Asia Intelligence provides business intelligence for China/Taiwan/Japan
+  markets, covering trade policy, market dynamics, and regulatory changes with
+  Chinese/Japanese bilingual output.
+
+
+  ## Features
+
+
+  - Trade policy monitoring for China/Taiwan/Japan
+
+  - Market dynamics analysis
+
+  - Regulatory change tracking
+
+  - Bilingual Chinese/Japanese output
+
+  - x402 pay-per-call pricing
+
+
+  ## Pricing
+
+
+  $0.02 USDC per call via x402.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API (Cloudflare Workers).
+brand: Hermes
+updated_at: 2026-11-28 01:35

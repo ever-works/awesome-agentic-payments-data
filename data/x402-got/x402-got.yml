@@ -1,0 +1,24 @@
+name: x402-got
+description: Got HTTP client integration for x402 payments.
+source_url: https://www.npmjs.com/package/x402-got
+category: Developer SDKs
+tags:
+  - x402
+  - http-client
+  - got
+markdown: |
+  # x402-got
+
+  ## Overview
+  Got HTTP client integration for x402 payments.
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Client-side library.
+
+  ## Integrations
+  - npm package: `x402-got`
+brand: x402-got
+updated_at: 2026-11-28 01:35

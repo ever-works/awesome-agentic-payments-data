@@ -1,0 +1,46 @@
+name: Nano Banana x402
+description: Paid Gemini image generation. Wraps gemini-3.1-flash-image-preview
+  with x402 micropayments. Generate from prompt OR edit an existing image.
+  Returns base64 PNG. Supports 10 aspect ratios. $0.02 USDC per call on Base
+  mainnet.
+source_url: https://nanobanana-x402.fly.dev
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - image-generation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Nano Banana x402 is a paid Gemini image generation API that wraps
+  gemini-3.1-flash-image-preview with x402 micropayments on Base mainnet.
+
+
+  ## Features
+
+
+  - Generate images from prompt
+
+  - Edit existing images
+
+  - Returns base64 PNG
+
+  - Supports 10 aspect ratios
+
+  - x402 micropayments
+
+
+  ## Pricing
+
+
+  $0.02 USDC per call on Base mainnet.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API. Source: https://github.com/bshelby88/nanobanana-x402
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,46 @@
+name: Agentic Commerce for Shopify
+description: xpaysh reference Shopify App implementing ACP, UCP, and AP2
+  protocols. Composes with Shopify's native UCP path. Supports x402 and cards
+  rails.
+source_url: https://github.com/xpaysh/agentic-commerce-for-shopify-app
+category: Agentic Checkout APIs
+tags:
+  - open-source
+  - shopify
+  - app
+featured: false
+markdown: >
+  ## Overview
+
+
+  xpaysh reference Shopify App implementing ACP, UCP, and AP2 protocols.
+  Composes with Shopify's native UCP path. Reference implementation, not
+  production-hardened first-party path.
+
+
+  ## Features
+
+
+  - Protocols: ACP, UCP, AP2
+
+  - Rails: x402, cards
+
+  - Type: Shopify App; composes with Shopify's native UCP path
+
+  - Maintainer: xpaysh (reference implementation)
+
+
+  ## Pricing
+
+
+  Open source. License declared in the linked repo.
+
+
+  ## Deployment
+
+
+  Cloud (Shopify App).
+brand: xpaysh
+brand_logo_url: https://www.xpay.sh/favicon.ico
+images: []
+updated_at: 2026-11-28 01:35

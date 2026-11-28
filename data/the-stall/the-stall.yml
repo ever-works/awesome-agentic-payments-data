@@ -1,0 +1,69 @@
+name: The Stall
+description: The Stall is a 209-capability MCP server for financial intelligence
+  and data APIs. Capabilities span US/international equities, options chains,
+  DeFi/DEX analytics, crypto markets, macro indicators, earnings, SEC filings,
+  Polymarket prediction markets, and 150+ more — all priced 20–70% below
+  comparable x402 providers, with no API key required. Priced $0.001–$0.020 USDC
+  per call on Base mainnet.
+source_url: https://the-stall.intuitek.ai/mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - financial-intelligence
+  - data-apis
+markdown: >-
+  ## Overview
+
+
+  The Stall is an MCP server providing financial intelligence and data APIs at
+  x402-discounted prices.
+
+
+  ## Features
+
+
+  - 209 capabilities
+
+  - Financial intelligence and data APIs
+
+  - US/international equities
+
+  - Options chains
+
+  - DeFi/DEX analytics
+
+  - Crypto markets
+
+  - Macro indicators
+
+  - Earnings
+
+  - SEC filings
+
+  - Polymarket prediction markets
+
+  - 150+ more capabilities
+
+  - Priced 20–70% below comparable x402 providers
+
+  - No API key required
+
+  - Pricing: $0.001–$0.020 USDC per call on Base mainnet
+
+
+  ## Pricing
+
+
+  $0.001–$0.020 USDC per call on Base mainnet.
+
+
+  ## Deployment
+
+
+  Remote MCP at https://the-stall.intuitek.ai/mcp.
+brand: The Stall
+images: []
+updated_at: 2026-11-28 01:35

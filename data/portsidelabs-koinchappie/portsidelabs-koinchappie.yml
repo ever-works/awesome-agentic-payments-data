@@ -1,0 +1,47 @@
+name: PortsideLabs KoinChappie
+description: A crypto signals API with x402 pay-per-request. It returns bull and
+  bear signals for the top 10 cryptocurrencies by market cap across 8 timeframes
+  (1m–1D) using SMA(14). Single-coin lookup supports any CryptoCompare symbol.
+  USDC micropayments on Base mainnet and Solana mainnet. Priced at $0.001 USDC
+  per call.
+source_url: https://portsidelabs-x402-koinchappie-536698811508.us-west1.run.app
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PortsideLabs KoinChappie is a crypto signals API that returns bull and bear
+  signals for top cryptocurrencies using SMA(14) across multiple timeframes.
+
+
+  ## Pricing
+
+
+  - $0.001 USDC per call
+
+
+  ## Features
+
+
+  - Bull and bear signals for top 10 cryptocurrencies by market cap
+
+  - 8 timeframes (1m–1D)
+
+  - SMA(14) based signals
+
+  - Single-coin lookup supports any CryptoCompare symbol
+
+
+  ## Integrations
+
+
+  - USDC on Base mainnet and Solana mainnet for micropayments
+
+  - x402 payment enforcement
+brand: PortsideLabs
+updated_at: 2026-11-28 01:35

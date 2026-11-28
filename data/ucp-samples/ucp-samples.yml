@@ -1,0 +1,55 @@
+name: UCP Samples
+description: Official UCP sample agents and merchants from the UCP Tech
+  Standards Council. Mixed-language reference implementations for Universal
+  Commerce Protocol.
+source_url: https://github.com/Universal-Commerce-Protocol/samples
+category: Developer SDKs
+tags:
+  - open-source
+  - samples
+  - reference
+featured: false
+markdown: >
+  ## Overview
+
+
+  Official UCP sample agents and merchants from the UCP Tech Standards Council.
+  Mixed-language reference implementations for Universal Commerce Protocol.
+
+
+  ## Features
+
+
+  - Sample agents and merchants
+
+  - Mixed-language implementations
+
+  - Official UCP TSC project
+
+
+  ## Specification
+
+
+  - Type: Sample agents + merchants
+
+  - Protocols: UCP
+
+  - Language: mixed
+
+  - Maintainer: UCP TSC (official)
+
+
+  ## Pricing
+
+
+  Open source.
+
+
+  ## Deployment
+
+
+  Self-hosted or cloud, depending on implementation.
+brand: Universal Commerce Protocol TSC
+brand_logo_url: https://ucp.dev/logo.svg
+images: []
+updated_at: 2026-11-28 01:35

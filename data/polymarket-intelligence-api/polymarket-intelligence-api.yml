@@ -1,0 +1,43 @@
+name: Polymarket Intelligence API
+description: A prediction market anomaly signals API for AI agents. It uses
+  z-score detection on Polymarket odds to surface events where odds moved 2+
+  standard deviations from rolling mean. Covers fed rates, crypto prices,
+  regulation, geopolitics, and tariffs. Priced at $0.01 USDC per call on Base.
+source_url: https://polymarket.hugen.tokyo
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Polymarket Intelligence API provides prediction market anomaly signals for AI
+  agents using z-score detection on Polymarket odds.
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Base
+
+
+  ## Features
+
+
+  - Z-score detection on Polymarket odds
+
+  - Surfaces events where odds moved 2+ standard deviations from rolling mean
+
+  - Covers fed rates, crypto prices, regulation, geopolitics, tariffs
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+updated_at: 2026-11-28 01:35

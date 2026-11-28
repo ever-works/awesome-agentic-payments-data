@@ -1,0 +1,45 @@
+name: σ-gate Coherence Scorer
+description: x402-payable endpoint that scores LLM output for coherence and
+  hallucination. Agents call GET /check?text=..., receive an HTTP 402 challenge,
+  pay 0.001 USDC on Solana, then re-call with &tx=. Non-custodial with no
+  account, no KYC, and payment sent directly to a Solana wallet.
+source_url: https://sigmagate.ambitiousdesert-2c4075a0.northeurope.azurecontainerapps.io
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - Solana
+  - micropayments
+featured: false
+markdown: >-
+  ## Overview
+
+
+  σ-gate Coherence Scorer is an x402-payable API endpoint that evaluates
+  LLM-generated text for coherence and hallucination.
+
+
+  ## How It Works
+
+
+  1. Agent sends `GET /check?text=...`
+
+  2. Endpoint returns HTTP 402 with a price of 0.001 USDC on Solana
+
+  3. Agent pays and re-calls with `&tx=`
+
+  4. No account, no KYC required; non-custodial settlement to a Solana wallet
+
+
+  ## Pricing
+
+
+  0.001 USDC per check on Solana. Pay-per-call via x402.
+
+
+  ## Deployment
+
+
+  Hosted on Azure Container Apps and Hugging Face Spaces.
+brand: σ-gate
+images: []
+updated_at: 2026-11-28 01:35

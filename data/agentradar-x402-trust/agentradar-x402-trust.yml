@@ -1,0 +1,68 @@
+name: AgentRadar x402-trust
+description: Pre-pay trust gate for x402 payments. Before settling a 402, score
+  the payee with AgentRadar and block/warn on scam or low-trust wallets — the
+  "Stripe Radar" for agent payments. Library-agnostic fetch wrapper, zero
+  runtime deps, powered by an on-chain trust oracle (ERC-8004 reputation +
+  static analysis + scam DB).
+source_url: https://www.npmjs.com/package/@agentradar/x402-trust
+category: Agent Identity & Trust
+tags:
+  - open-source
+  - x402
+  - trust
+  - security
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AgentRadar x402-trust is a pre-pay trust gate for x402 payments that scores
+  payees before settlement.
+
+
+  ## Features
+
+
+  - Score payee before settling a 402
+
+  - Block/warn on scam or low-trust wallets
+
+  - "Stripe Radar" for agent payments
+
+  - Library-agnostic fetch wrapper
+
+  - Zero runtime dependencies
+
+  - Powered by on-chain trust oracle
+
+  - ERC-8004 reputation
+
+  - Static analysis
+
+  - Scam database
+
+
+  ## Pricing
+
+
+  Not explicitly stated.
+
+
+  ## Repository
+
+
+  https://github.com/Bichev/agentradar-integrations
+
+
+  ## npm Package
+
+
+  https://www.npmjs.com/package/@agentradar/x402-trust
+
+
+  ## API
+
+
+  https://api.vvpro.ai
+brand: AgentRadar
+updated_at: 2026-11-28 01:35

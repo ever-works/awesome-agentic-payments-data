@@ -1,0 +1,59 @@
+name: Power Pack x402
+description: Outreach email scorer. Scores subject quality, body quality,
+  predicted open rate, spam risk, tone, length, personalization, and CTA
+  clarity. Returns top 3 specific improvement suggestions and a stronger
+  rewritten subject. Powered by Claude Haiku 4.5. $0.01 USDC per call on Base
+  mainnet.
+source_url: https://power-pack-x402.fly.dev
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Power Pack x402 is an outreach email scoring API that evaluates email quality
+  across multiple dimensions and provides improvement suggestions.
+
+
+  ## Features
+
+
+  - Subject quality scoring
+
+  - Body quality scoring
+
+  - Predicted open rate
+
+  - Spam risk assessment
+
+  - Tone analysis
+
+  - Length analysis
+
+  - Personalization scoring
+
+  - CTA clarity scoring
+
+  - Top 3 improvement suggestions
+
+  - Stronger rewritten subject
+
+  - Powered by Claude Haiku 4.5
+
+
+  ## Pricing
+
+
+  $0.01 USDC per call on Base mainnet.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API. Source: https://github.com/bshelby88/power-pack-x402
+updated_at: 2026-11-28 01:35

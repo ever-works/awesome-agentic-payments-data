@@ -1,0 +1,61 @@
+name: "@tensorfeed/x402-base-mcp"
+description: Read-only Base mainnet chain reader purpose-built for x402 payment
+  verification. Offers 11 tools to verify on-chain USDC settlements match
+  claimed x402 receipts, parse publisher /.well-known/x402 manifests, list
+  recent USDC payments to an address, check AFTA federation status, and perform
+  generic Base reads. No private keys, no signing, no broadcasts (verification
+  only). Published with cryptographic provenance via GitHub Actions OIDC.
+source_url: https://www.npmjs.com/package/@tensorfeed/x402-base-mcp
+category: Developer SDKs
+tags:
+  - x402
+  - MCP
+  - Base
+  - USDC
+  - verification
+  - read-only
+markdown: >-
+  ## Overview
+
+
+  @tensorfeed/x402-base-mcp is an MCP server that provides read-only access to
+  Base mainnet blockchain data, specifically designed for verifying x402 payment
+  receipts.
+
+
+  ## Features
+
+
+  - 11 MCP tools for Base mainnet chain reading
+
+  - Verify on-chain USDC settlement matches claimed x402 receipt (recipient +
+  amount)
+
+  - Parse publisher /.well-known/x402 manifests
+
+  - List recent USDC payments to an address
+
+  - Check AFTA federation status
+
+  - Generic Base reads
+
+  - No private keys, no signing, no broadcasts (verification only)
+
+  - Cryptographic provenance via GitHub Actions OIDC
+
+  - Usage: `npx -y @tensorfeed/x402-base-mcp`
+
+
+  ## Pricing
+
+
+  Not specified (read-only verification service).
+
+
+  ## Deployment
+
+
+  npm package; can be run locally or remotely via MCP.
+brand: TensorFeed
+images: []
+updated_at: 2026-11-28 01:35

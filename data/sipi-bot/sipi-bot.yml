@@ -1,0 +1,71 @@
+name: sipi.bot
+description: Pre-spend firewall for autonomous AI agents. One call before a
+  payment returns APPROVED, BLOCKED, or FLAGGED, enforcing per-transaction caps,
+  daily totals, velocity limits, merchant allow/block, category rules, and time
+  windows, plus a human-in-the-loop approval queue and a tamper-evident audit
+  log. Rail-agnostic — governs x402, AP2, and AgentKit payments. MCP + HTTP +
+  CLI, open-source core (MIT), free to self-host.
+source_url: https://sipi.bot
+category: Agent Identity & Trust
+tags:
+  - open-source
+  - MCP
+  - firewall
+  - spend-control
+featured: false
+markdown: >-
+  ## Overview
+
+
+  sipi.bot is a pre-spend firewall for autonomous AI agents that enforces
+  spending policies before payments are made.
+
+
+  ## Features
+
+
+  - One call before payment returns APPROVED, BLOCKED, or FLAGGED
+
+  - Per-transaction caps
+
+  - Daily totals enforcement
+
+  - Velocity limits (runaway-loop protection)
+
+  - Merchant allow/block lists
+
+  - Category rules
+
+  - Time windows
+
+  - Human-in-the-loop approval queue
+
+  - Tamper-evident audit log
+
+  - Rail-agnostic: governs x402, AP2, and AgentKit payments
+
+  - MCP + HTTP + CLI interfaces
+
+  - Open-source core (MIT)
+
+  - Free to self-host
+
+
+  ## Pricing
+
+
+  Open source, free to self-host.
+
+
+  ## License
+
+
+  MIT
+
+
+  ## Repository
+
+
+  https://github.com/kindrat86/sipi-bot
+brand: sipi.bot
+updated_at: 2026-11-28 01:35

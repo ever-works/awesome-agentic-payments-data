@@ -1,0 +1,67 @@
+name: Capital x402
+description: Agent micro-utilities paid via x402 USDC on Base mainnet starting
+  at $0.001 USDC per call (value-tiered). Provides stable discovery on
+  voidd.live; live paid host is listed in paid-url.json when the rail is public.
+  Exposes agent.json, Bazaar manifest, and paid-url discovery endpoints.
+source_url: https://voidd.live/capital/
+category: Payment Facilitators
+tags:
+  - api
+  - paid
+  - base
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Capital x402 is an agent micro-utility service that enables AI agents to pay
+  for utility API calls via x402 USDC micropayments on Base mainnet.
+
+
+  ## Features
+
+
+  - Agent micro-utilities paid via x402 USDC on Base mainnet
+
+  - Pricing from $0.001 USDC per call (value-tiered)
+
+  - Stable discovery on voidd.live
+
+  - Live paid host listed in paid-url.json when rail is public
+
+  - agent.json discovery endpoint
+
+  - x402 Bazaar manifest support
+
+  - paid-url.json for live host discovery
+
+
+  ## Pricing
+
+
+  - From $0.001 USDC per call on Base mainnet
+
+  - Value-tiered pricing model
+
+
+  ## Deployment
+
+
+  Cloud-hosted on voidd.live
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base mainnet USDC
+
+  - agent.json discovery
+
+  - x402 Bazaar manifest
+brand: Voidd
+brand_logo_url: https://voidd.live/logo.svg
+images:
+  - https://voidd.live/og.png
+updated_at: 2026-11-28 01:35

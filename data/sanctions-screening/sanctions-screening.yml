@@ -1,0 +1,55 @@
+name: Sanctions Screening
+description: "Screen a person, company, or crypto wallet address against the
+  OFAC SDN list (US Treasury) and the UN Security Council Consolidated List in
+  one call: matches with source list, sanction programs, alias matched, and
+  match type (exact/token/address), plus list-freshness metadata. Covers 20k+
+  sanctioned entities and 400+ sanctioned wallet addresses across chains (ETH,
+  BTC, TRX, XMR...). $0.02 USDC on Base via Coinbase CDP facilitator."
+source_url: https://sanctions-screening.xplowdiaka.workers.dev
+category: Agent Identity & Trust
+tags:
+  - x402
+  - sanctions
+  - ofac
+  - aml
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Sanctions Screening screens people, companies, and crypto wallet addresses
+  against sanctions lists.
+
+
+  ## Features
+
+
+  - Screen against OFAC SDN list (US Treasury) and UN Security Council
+  Consolidated List
+
+  - Matches with source list, sanction programs, alias matched, and match type
+  (exact/token/address)
+
+  - List-freshness metadata
+
+  - Covers 20k+ sanctioned entities and 400+ sanctioned wallet addresses across
+  chains (ETH, BTC, TRX, XMR...)
+
+  - Data: US Treasury + UN (public government data)
+
+
+  ## Pricing
+
+
+  - $0.02 USDC on Base via Coinbase CDP facilitator
+
+  - No API key, no account
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Sanctions Screening
+images: []
+updated_at: 2026-11-28 01:35

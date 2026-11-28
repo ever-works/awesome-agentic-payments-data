@@ -1,0 +1,57 @@
+name: Watchtower
+description: Deterministic sanctions & export-control name screening for AI
+  agents. Screens people, companies, vessels, and crypto addresses against OFAC
+  (SDN + Consolidated), UN, EU, UK OFSI, Canada (SEMA), Australia (DFAT), and US
+  export-control lists (BIS Entity List, Denied Persons, State
+  ITAR-Debarred/Nonproliferation) — ~48,000 parties, refreshed daily.
+  Typo/alias/non-Latin-tolerant matching; every response carries a snapshot hash
+  + reproducible receipt for audit.
+source_url: https://watchtower-api.com
+category: Agent Identity & Trust
+tags:
+  - x402
+  - sanctions
+  - export-control
+  - aml
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Watchtower provides deterministic sanctions & export-control name screening
+  for AI agents.
+
+
+  ## Features
+
+
+  - Screens people, companies, vessels, and crypto addresses
+
+  - Against OFAC (SDN + Consolidated), UN, EU, UK OFSI, Canada (SEMA), Australia
+  (DFAT)
+
+  - US export-control lists (BIS Entity List, Denied Persons, State
+  ITAR-Debarred/Nonproliferation)
+
+  - ~48,000 parties, refreshed daily
+
+  - Typo/alias/non-Latin-tolerant matching
+
+  - Every response carries snapshot hash + reproducible receipt for audit
+
+
+  ## Pricing
+
+
+  - $0.02/name via x402 (USDC on Base), MCP, or API key
+
+  - No signup
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Watchtower
+images: []
+updated_at: 2026-11-28 01:35

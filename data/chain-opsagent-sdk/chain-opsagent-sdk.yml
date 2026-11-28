@@ -1,0 +1,56 @@
+name: "@chain-ops/agent-sdk"
+description: One-line SDK combining x402 payments (V1 + V2) with ERC-8004 agent
+  identity. `agent.pay(url)` attaches the ERC-8004 identity, signs EIP-712,
+  checks counterparty trust, and updates reputation after settlement — in a
+  single call. Configurable price cap and min counterparty score. USDC on Base.
+source_url: https://github.com/dlrjsdl200-byte/agent-sdk
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - erc-8004
+  - agent-identity
+markdown: >
+  # @chain-ops/agent-sdk
+
+
+  ## Overview
+
+  One-line SDK combining x402 payments with ERC-8004 agent identity.
+
+
+  ## Features
+
+  - x402 payments (V1 + V2)
+
+  - ERC-8004 agent identity
+
+  - `agent.pay(url)` attaches identity, signs EIP-712, checks counterparty
+  trust, updates reputation
+
+  - Single-call settlement
+
+  - Configurable price cap
+
+  - Configurable min counterparty score
+
+  - USDC on Base
+
+
+  ## Pricing
+
+  Free and open source.
+
+
+  ## Deployment
+
+  Client-side SDK, no server deployment required.
+
+
+  ## Integrations
+
+  - npm package: `@chain-ops/agent-sdk`
+
+  - GitHub: https://github.com/dlrjsdl200-byte/agent-sdk
+brand: chain-ops
+updated_at: 2026-11-28 01:35

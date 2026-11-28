@@ -1,0 +1,35 @@
+name: x402-api
+description: "Pay-per-call DeFi & crypto data API. 8 endpoints: price feeds,
+  whale tracking, gas tracker, DEX quotes, token scanner, yield scanner, funding
+  rates, wallet profiler. USDC micropayments on Base. ERC-8004 Agent #18763."
+source_url: https://x402-api.fly.dev
+category: Payment Facilitators
+tags:
+  - Paid
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  x402-api is a pay-per-call DeFi & crypto data API with USDC micropayments on
+  Base.
+
+
+  ## Features
+
+
+  - 8 endpoints: price feeds, whale tracking, gas tracker, DEX quotes, token
+  scanner, yield scanner, funding rates, wallet profiler
+
+  - USDC micropayments on Base
+
+  - ERC-8004 Agent #18763
+
+
+  ## Pricing
+
+
+  Pay-per-call USDC micropayments on Base mainnet.
+brand: x402-api
+updated_at: 2026-11-28 01:35

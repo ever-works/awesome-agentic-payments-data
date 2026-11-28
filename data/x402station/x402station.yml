@@ -1,0 +1,38 @@
+name: x402station
+description: "Independent risk-signal layer for x402 agentic commerce: probes
+  x402 endpoints (decoy / zombie / price-trap / never-paid) and returns endpoint
+  evidence before an agent authorizes payment. MCP + REST + open x402-signals
+  spec."
+source_url: https://x402station.io
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+  - MCP
+featured: false
+markdown: |-
+  ## Overview
+
+  x402station.io is an independent risk-signal layer for x402 agentic commerce.
+
+  ## Features
+
+  - Probes x402 endpoints (decoy / zombie / price-trap / never-paid)
+  - Returns endpoint evidence before an agent authorizes payment
+  - MCP + REST interfaces
+  - Open x402-signals specification
+
+  ## Integrations
+
+  - GitHub: https://github.com/sF1nX/x402station-mcp
+  - npm: https://www.npmjs.com/package/x402station-mcp
+  - x402-signals spec: https://github.com/sF1nX/x402-signals
+
+  ## Pricing
+
+  Open source specification; MCP and REST endpoints available.
+brand: x402station
+images: []
+updated_at: 2026-11-28 01:35

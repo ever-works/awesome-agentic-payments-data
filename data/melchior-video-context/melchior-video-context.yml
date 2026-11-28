@@ -1,0 +1,48 @@
+name: Melchior Video Context
+description: Pay-per-request YouTube caption extraction and transcript
+  normalization with timestamped segments, model-sized chunks, and source
+  citations. $0.01/$0.003 USDC on Base and Solana via x402 v2; no account or API
+  key.
+source_url: https://transcript.melchiorlabs.com
+category: Payment Facilitators
+tags:
+  - x402
+  - youtube
+  - transcript
+  - captions
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Melchior Video Context provides pay-per-request YouTube caption extraction and
+  transcript normalization.
+
+
+  ## Features
+
+
+  - YouTube caption extraction
+
+  - Transcript normalization with timestamped segments
+
+  - Model-sized chunks
+
+  - Source citations
+
+
+  ## Pricing
+
+
+  - $0.01/$0.003 USDC on Base and Solana via x402 v2
+
+  - No account or API key
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Melchior Video Context
+images: []
+updated_at: 2026-11-28 01:35

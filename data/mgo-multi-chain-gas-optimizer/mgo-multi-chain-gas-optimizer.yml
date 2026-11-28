@@ -1,0 +1,54 @@
+name: MGO — Multi-chain Gas Optimizer
+description: "Compares real-time gas prices across EVM chains and returns a
+  cheapest-chain recommendation so agents can pick the cheapest chain before
+  executing. Two tiers on Base via Coinbase CDP facilitator: basic $0.001 (4
+  chains), premium $0.002 (9 chains). x402 v2 with Bazaar discovery extension.
+  Free demo, no API keys."
+source_url: https://api.mgo.chain-ops.xyz
+category: Payment Facilitators
+tags:
+  - x402
+  - gas
+  - evm
+  - optimization
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MGO — Multi-chain Gas Optimizer compares real-time gas prices across EVM
+  chains.
+
+
+  ## Features
+
+
+  - Compares real-time gas prices across EVM chains
+
+  - Returns cheapest-chain recommendation
+
+  - Two tiers on Base via Coinbase CDP facilitator
+
+  - Basic: $0.001 (4 chains — ETH, Base, Arbitrum, Optimism)
+
+  - Premium: $0.002 (9 chains — adds BNB, Polygon, Avalanche, zkSync,
+  Hyperliquid)
+
+  - x402 v2 with Bazaar discovery extension
+
+  - Free demo, no API keys
+
+
+  ## Pricing
+
+
+  - $0.001–$0.002 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: MGO
+images: []
+updated_at: 2026-11-28 01:35

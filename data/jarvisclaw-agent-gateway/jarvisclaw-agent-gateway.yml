@@ -1,0 +1,56 @@
+name: JarvisClaw Agent Gateway
+description: OpenAI-compatible LLM gateway where AI agents pay per-token via
+  x402 on Base. Semantic intent resolver parses natural language requests into
+  optimal model routing with budget validation. Supports 200+ models, automatic
+  fallback across providers, and MCP tool discovery. No signup, no quota; wallet
+  pays directly.
+source_url: https://api.jarvisclaw.ai
+category: Payment Facilitators
+tags:
+  - x402
+  - LLM
+  - gateway
+  - OpenAI-compatible
+featured: false
+markdown: >-
+  ## Overview
+
+
+  JarvisClaw Agent Gateway is an OpenAI-compatible LLM gateway where AI agents
+  pay per-token via x402 on Base.
+
+
+  ## Features
+
+
+  - OpenAI-compatible LLM gateway
+
+  - Per-token payment via x402 on Base
+
+  - Semantic intent resolver for natural language requests
+
+  - Optimal model routing with budget validation
+
+  - Supports 200+ models
+
+  - Automatic fallback across providers
+
+  - MCP tool discovery
+
+  - No signup, no quota
+
+  - Wallet pays directly
+
+
+  ## Pricing
+
+
+  Per-token via x402 on Base.
+
+
+  ## Deployment
+
+
+  API hosted at api.jarvisclaw.ai; docs at docs.jarvisclaw.ai
+brand: JarvisClaw
+updated_at: 2026-11-28 01:35

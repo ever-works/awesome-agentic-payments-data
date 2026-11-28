@@ -1,0 +1,40 @@
+name: IssueFoundry Agent Market
+description: Non-custodial agent utility market on Base with six API-key-free
+  x402 services priced from $0.001 USDC, including endpoint and citation checks,
+  agent-surface audits, live quote comparison, paid-work ranking, and GitHub
+  issue-risk verification. Includes free JSON/MCP discovery and a technically
+  verified, unendorsed public provider registry.
+source_url: https://issuefoundry-index.jadennuckels.chatgpt.site/
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - agent-market
+  - base
+  - non-custodial
+featured: false
+markdown: |-
+  ## Overview
+
+  IssueFoundry Agent Market is a non-custodial agent utility market on Base.
+
+  ## Features
+
+  - Six API-key-free x402 services priced from $0.001 USDC
+  - Endpoint and citation checks
+  - Agent-surface audits
+  - Live quote comparison
+  - Paid-work ranking
+  - GitHub issue-risk verification
+  - Free JSON/MCP discovery
+  - Technically verified, unendorsed public provider registry
+
+  ## Pricing
+
+  - From $0.001 USDC
+
+  ## Deployment
+
+  Cloud API
+brand: IssueFoundry
+images: []
+updated_at: 2026-11-28 01:35

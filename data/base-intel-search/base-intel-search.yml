@@ -1,0 +1,65 @@
+name: Base Intel Search
+description: "Web search MCP tool for AI agents: ranked, de-duplicated results +
+  top news, with recency/site/count filters. Auto-pays the upstream /search API
+  per query (~$0.015 USDC on Base via x402) from the agent's own wallet — no API
+  key."
+source_url: https://github.com/jakemaxsigal-creator/base-intel-search-mcp
+category: Developer SDKs
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Base Intel Search is a web search MCP tool for AI agents that provides ranked,
+  de-duplicated results plus top news.
+
+
+  ## Features
+
+
+  - Ranked, de-duplicated search results
+
+  - Top news results
+
+  - Filters: recency, site, count
+
+  - Auto-pays the upstream /search API per query
+
+  - ~$0.015 USDC on Base via x402
+
+  - Payment from the agent's own wallet
+
+  - No API key required
+
+  - npx -y base-intel-search-mcp
+
+
+  ## Pricing
+
+
+  - ~$0.015 USDC per query on Base via x402
+
+
+  ## Deployment
+
+
+  Cloud-hosted MCP server; npx package available.
+
+
+  ## Links
+
+
+  - GitHub: https://github.com/jakemaxsigal-creator/base-intel-search-mcp
+
+  - Live: https://base-intel-api.jakemaxsigal.workers.dev/search
+
+  - npm: https://www.npmjs.com/package/base-intel-search-mcp
+brand: jakemaxsigal-creator
+brand_logo_url: https://github.com/jakemaxsigal-creator.png
+images:
+  - https://github.com/jakemaxsigal-creator/base-intel-search-mcp
+updated_at: 2026-11-28 01:35

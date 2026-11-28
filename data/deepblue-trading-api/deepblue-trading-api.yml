@@ -1,0 +1,57 @@
+name: DeepBlue Trading API
+description: An AI-powered crypto intelligence API from an autonomous trading
+  team running real money on Polymarket. It offers 21 endpoints covering live
+  BTC/ETH/SOL/XRP signals, prediction market analytics, sentiment composites,
+  whale tracking, and macro briefings. Priced at $0.01–$0.05 USDC per call on
+  Base.
+source_url: https://api.deepbluebase.xyz
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DeepBlue Trading API provides AI-powered crypto intelligence from an
+  autonomous trading team trading real money on Polymarket.
+
+
+  ## Pricing
+
+
+  - $0.01–$0.05 USDC per call on Base
+
+
+  ## Features
+
+
+  - 21 endpoints
+
+  - Live BTC/ETH/SOL/XRP signals
+
+  - Prediction market analytics
+
+  - Sentiment composites
+
+  - Whale tracking
+
+  - Macro briefings
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+
+  ## Documentation
+
+
+  https://api.deepbluebase.xyz/openapi.json
+updated_at: 2026-11-28 01:35

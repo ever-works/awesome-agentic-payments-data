@@ -1,0 +1,48 @@
+name: TrustBench
+description: Non-custodial routing and audit layer on top of x402. Provides
+  Ed25519-signed receipts with on-chain settlement evidence, verifiable offline.
+  Includes fail-safe paywall on Base via the Coinbase CDP facilitator. Verifier
+  available as npm package @trustbench/verify-receipt.
+source_url: https://trustbench.io
+category: Agent Identity & Trust
+tags:
+  - open-source
+  - x402
+  - audit
+  - receipts
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TrustBench is a non-custodial routing and audit layer on top of x402. It
+  provides Ed25519-signed receipts with on-chain settlement evidence that can be
+  verified offline.
+
+
+  ## Key Features
+
+
+  - Non-custodial routing and audit layer for x402
+
+  - Ed25519-signed receipts
+
+  - On-chain settlement evidence, verifiable offline
+
+  - Fail-safe paywall on Base via Coinbase CDP facilitator
+
+  - Verifier available as npm package: @trustbench/verify-receipt
+
+
+  ## Deployment
+
+
+  Web service at trustbench.io, npm package for verification.
+
+
+  ## License
+
+
+  Open source.
+brand: TrustBench
+updated_at: 2026-11-28 01:35

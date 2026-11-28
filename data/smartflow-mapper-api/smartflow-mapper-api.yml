@@ -1,0 +1,53 @@
+name: SmartFlow Mapper API
+description: JSON REST API exposing 22,251+ catalogued x402 endpoints with
+  uptime, payment-success, and facilitator metadata. Free tier (100 req/day) +
+  paid bulk export.
+source_url: https://api.smartflowproai.com
+category: Developer SDKs
+tags:
+  - API
+  - Freemium
+markdown: >-
+  ## Overview
+
+
+  SmartFlow Mapper API is a JSON REST API exposing over 22,251 catalogued x402
+  endpoints with uptime, payment-success, and facilitator metadata.
+
+
+  ## Features
+
+
+  - 22,251+ catalogued x402 endpoints
+
+  - Uptime metadata
+
+  - Payment-success metadata
+
+  - Facilitator metadata
+
+  - Free tier: 100 req/day
+
+  - Paid bulk export
+
+
+  ## Pricing
+
+
+  Free tier (100 req/day) + paid bulk export.
+
+
+  ## Deployment
+
+
+  Cloud-hosted at api.smartflowproai.com
+
+
+  ## Links
+
+
+  - [Live stats](https://api.smartflowproai.com/v1/stats)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

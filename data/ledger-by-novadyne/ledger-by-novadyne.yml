@@ -1,0 +1,56 @@
+name: Ledger by Novadyne
+description: Ledger by Novadyne is an x402-native double-entry bookkeeping API
+  and MCP server for AI agents. Agents pay per call in USDC on Base
+  ($0.002/read, $0.01/write) with no signup or API key. Provides sum-to-zero
+  double-entry invariant and Ed25519-signed attestation at
+  /.well-known/attestation.
+source_url: https://ledger.novadyne.ai
+category: Payment Facilitators
+tags:
+  - x402
+  - MCP
+  - bookkeeping
+  - USDC
+  - Base
+  - double-entry
+markdown: >-
+  ## Overview
+
+
+  Ledger by Novadyne provides x402-native double-entry bookkeeping for AI agents
+  via an API and MCP server.
+
+
+  ## Features
+
+
+  - x402-native double-entry bookkeeping API
+
+  - MCP server for AI agents
+
+  - Pay per call in USDC on Base
+
+  - No signup or API key required
+
+  - $0.002/read, $0.01/write
+
+  - Sum-to-zero double-entry invariant
+
+  - Ed25519-signed attestation at /.well-known/attestation
+
+  - Usage: `pip install ledger-mcp`
+
+
+  ## Pricing
+
+
+  $0.002 per read, $0.01 per write (USDC on Base).
+
+
+  ## Deployment
+
+
+  MCP server + API (cloud).
+brand: Novadyne
+images: []
+updated_at: 2026-11-28 01:35

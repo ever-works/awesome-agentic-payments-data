@@ -1,0 +1,45 @@
+name: Agentic Commerce for Salesforce B2C Commerce
+description: xpaysh reference B2C Commerce cartridge implementing ACP, UCP, and
+  AP2 protocols. Includes PWA Kit extension. Supports x402 and cards rails.
+source_url: https://github.com/xpaysh/agentic-commerce-for-salesforce-commerce
+category: Agentic Checkout APIs
+tags:
+  - open-source
+  - salesforce
+  - cartridge
+featured: false
+markdown: >
+  ## Overview
+
+
+  xpaysh reference B2C Commerce cartridge implementing ACP, UCP, and AP2
+  protocols for Salesforce B2C Commerce. Includes PWA Kit extension. Reference
+  implementation, not production-hardened first-party path.
+
+
+  ## Features
+
+
+  - Protocols: ACP, UCP, AP2
+
+  - Rails: x402, cards
+
+  - Type: B2C Commerce cartridge + PWA Kit extension
+
+  - Maintainer: xpaysh (reference implementation)
+
+
+  ## Pricing
+
+
+  Open source. License declared in the linked repo.
+
+
+  ## Deployment
+
+
+  Cloud (Salesforce B2C Commerce).
+brand: xpaysh
+brand_logo_url: https://www.xpay.sh/favicon.ico
+images: []
+updated_at: 2026-11-28 01:35

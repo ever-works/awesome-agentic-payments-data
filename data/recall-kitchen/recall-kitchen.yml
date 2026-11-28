@@ -1,0 +1,46 @@
+name: Recall Kitchen
+description: Recall Kitchen is an MCP server for searching food, product, and
+  vehicle recalls. It accepts x402 payments with no account required, priced at
+  $0.025 USDC on Base per request.
+source_url: https://recallkitchen.com/docs/#mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - recalls
+  - search
+markdown: >-
+  ## Overview
+
+
+  Recall Kitchen is an MCP server for searching product recalls with x402
+  payment support.
+
+
+  ## Features
+
+
+  - Search food, product, and vehicle recalls
+
+  - Accepts x402 payments
+
+  - No account required
+
+  - $0.025 USDC on Base per request
+
+
+  ## Pricing
+
+
+  $0.025 USDC on Base per request.
+
+
+  ## Deployment
+
+
+  MCP server (documentation at recallkitchen.com/docs/#mcp).
+brand: Recall Kitchen
+images: []
+updated_at: 2026-11-28 01:35

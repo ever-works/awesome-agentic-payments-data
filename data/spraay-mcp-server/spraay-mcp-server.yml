@@ -1,0 +1,64 @@
+name: Spraay MCP Server
+description: Spraay MCP Server is a 60+ tool MCP server for multi-chain DeFi
+  payments including batch sends, payroll, token swaps, bridge, escrow, AI
+  inference, and Robot Task Protocol (RTP). It offers 76+ x402 endpoints across
+  13 chains (Base, Ethereum, Solana, Bitcoin, + 9 more). Priced $0.005–$0.25
+  USDC.
+source_url: https://smithery.ai/server/@plagtech/spraay-x402-mcp
+category: Payment Facilitators
+tags:
+  - MCP
+  - x402
+  - USDC
+  - multi-chain
+  - DeFi
+  - payments
+markdown: >-
+  ## Overview
+
+
+  Spraay MCP Server is an MCP server for multi-chain DeFi payments with x402
+  support.
+
+
+  ## Features
+
+
+  - 60+ MCP tools
+
+  - Multi-chain DeFi payments
+
+  - Batch sends
+
+  - Payroll
+
+  - Token swaps
+
+  - Bridge
+
+  - Escrow
+
+  - AI inference
+
+  - Robot Task Protocol (RTP)
+
+  - 76+ x402 endpoints across 13 chains (Base, Ethereum, Solana, Bitcoin, + 9
+  more)
+
+  - Pricing: $0.005–$0.25 USDC
+
+
+  ## Pricing
+
+
+  $0.005–$0.25 USDC.
+
+
+  ## Deployment
+
+
+  MCP server (available on Smithery); gateway at https://gateway.spraay.app;
+  docs at https://docs.spraay.app.
+brand: Spraay
+images: []
+updated_at: 2026-11-28 01:35

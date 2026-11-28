@@ -1,0 +1,54 @@
+name: Apollo Intelligence MCP Server
+description: Apollo Intelligence MCP Server is a 26-tool MCP server covering
+  intelligence feeds, crypto, OSINT, DeFi, proxy, and search. Accessible via npx
+  @apollo_ai/mcp-proxy.
+source_url: https://www.npmjs.com/package/@apollo_ai/mcp-proxy
+category: Developer SDKs
+tags:
+  - MCP
+  - intelligence
+  - crypto
+  - OSINT
+  - DeFi
+  - search
+markdown: >-
+  ## Overview
+
+
+  Apollo Intelligence MCP Server provides 26 MCP tools for intelligence-related
+  data access.
+
+
+  ## Features
+
+
+  - 26 MCP tools
+
+  - Intelligence feeds
+
+  - Crypto data
+
+  - OSINT
+
+  - DeFi data
+
+  - Proxy tools
+
+  - Search
+
+  - Usage: `npx @apollo_ai/mcp-proxy`
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  npm package (MCP server).
+brand: Apollo Intelligence
+images: []
+updated_at: 2026-11-28 01:35

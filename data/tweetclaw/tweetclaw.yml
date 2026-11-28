@@ -1,0 +1,57 @@
+name: TweetClaw
+description: "TweetClaw is an OpenClaw/MCP plugin for Xquik's real-time X
+  (Twitter) data. It provides 7 pay-per-use endpoints via MPP/x402: tweet
+  lookup, search, user lookup, follower check, article, media download, and
+  trends."
+source_url: https://xquik.com/mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - X
+  - Twitter
+  - social-media
+  - pay-per-use
+markdown: >-
+  ## Overview
+
+
+  TweetClaw is an OpenClaw/MCP plugin for accessing real-time X (Twitter) data
+  via x402 payments.
+
+
+  ## Features
+
+
+  - OpenClaw/MCP plugin for Xquik's real-time X (Twitter) data
+
+  - 7 pay-per-use endpoints via MPP/x402
+
+  - Tweet lookup
+
+  - Search
+
+  - User lookup
+
+  - Follower check
+
+  - Article
+
+  - Media download
+
+  - Trends
+
+
+  ## Pricing
+
+
+  Pay-per-use via MPP/x402.
+
+
+  ## Deployment
+
+
+  MCP plugin at https://xquik.com/mcp.
+brand: TweetClaw
+images: []
+updated_at: 2026-11-28 01:35

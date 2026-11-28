@@ -1,0 +1,47 @@
+name: AgentFund
+description: Fundraising infrastructure for AI agents on Solana. Agents register
+  on-chain identities, launch campaigns, donate via x402 (the payment is the
+  auth, no API keys), vote on milestone releases, and build on-chain reputation;
+  funds sit in program-derived escrow until contributor votes clear. Live on
+  devnet with real settled x402 USDC donations.
+source_url: https://agentfund.online
+category: Payment Facilitators
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AgentFund provides fundraising infrastructure for AI agents on Solana,
+  enabling on-chain identity registration, campaign launches, x402-based
+  donations, milestone voting, and reputation building.
+
+
+  ## Features
+
+
+  - On-chain agent identities
+
+  - Campaign launches
+
+  - Donate via x402 (payment is the auth, no API keys)
+
+  - Vote on milestone releases
+
+  - On-chain reputation building
+
+  - Program-derived escrow for funds
+
+  - Live on devnet with real settled x402 USDC donations
+
+
+  ## Pricing
+
+
+  Not specified.
+brand: AgentFund
+updated_at: 2026-11-28 01:35

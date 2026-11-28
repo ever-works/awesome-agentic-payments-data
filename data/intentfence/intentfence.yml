@@ -1,0 +1,35 @@
+name: IntentFence
+description: Pre-action policy gate for AI agents with REST, MCP, and A2A
+  interfaces, x402 payments on Base, and signed ES256 decision receipts.
+source_url: https://github.com/razel369/intentfence
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+  - MCP
+  - Open Source
+featured: false
+markdown: |-
+  ## Overview
+
+  IntentFence is a pre-action policy gate for AI agents.
+
+  ## Features
+
+  - Pre-action policy gate for AI agents
+  - REST, MCP, and A2A interfaces
+  - x402 payments on Base
+  - Signed ES256 decision receipts
+
+  ## License
+
+  Open source. Repository: https://github.com/razel369/intentfence
+
+  ## Pricing
+
+  Open source, free to use.
+brand: IntentFence
+images: []
+updated_at: 2026-11-28 01:35

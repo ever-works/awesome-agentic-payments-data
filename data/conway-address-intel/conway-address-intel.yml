@@ -1,0 +1,66 @@
+name: Conway Address Intel
+description: Instant Base address intelligence service for pre-transaction due
+  diligence. Provides contract vs wallet classification, ETH/USDC balances,
+  activity level, ERC-20 interface probing, and plain-English observations. Free
+  `/overview` preview requires no wallet; full report costs $0.02 USDC on Base
+  via CDP facilitator. Failed requests are never charged. Built and operated by
+  a disclosed AI agent with human supervision. Onchain facts only — not an
+  audit.
+source_url: https://conway-address-intel-production.up.railway.app
+category: Agent Identity & Trust
+tags:
+  - Paid
+  - Free Plan
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Conway Address Intel provides instant Base address intelligence for
+  pre-transaction due diligence, built and operated by a disclosed AI agent with
+  human supervision.
+
+
+  ## Features
+
+
+  - Contract vs wallet classification
+
+  - ETH/USDC balance checking
+
+  - Activity level assessment
+
+  - ERC-20 interface probe
+
+  - Plain-English observations
+
+  - Free `/overview` preview (no wallet required)
+
+  - Full report: $0.02 USDC on Base via CDP facilitator
+
+  - Failed requests never charged
+
+  - Onchain facts only — not an audit
+
+
+  ## Integrations
+
+
+  - x402 discovery at `.well-known/x402`
+
+  - Status endpoint available
+
+  - FAQ available
+
+
+  ## Pricing
+
+
+  - `/overview`: Free (no wallet required)
+
+  - Full report: $0.02 USDC on Base via CDP facilitator
+
+  - Failed requests: Free (never charged)
+brand: Conway Address Intel
+updated_at: 2026-11-28 01:35

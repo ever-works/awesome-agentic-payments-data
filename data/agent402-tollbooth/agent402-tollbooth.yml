@@ -1,0 +1,47 @@
+name: agent402-tollbooth
+description: "Pay-per-crawl gate for site owners. Two-line
+  Express/Next/Cloudflare integration: bot-only / all-traffic / strict charge
+  modes, adaptive proof-of-work fallback for low-trust requests, and per-route
+  pricing in USDC on Base via x402. Ships `gate.stats()` API + `/__tollbooth`
+  analytics dashboard, plus deploy templates for Cloudflare Workers, Next.js
+  middleware, and Docker. Defaults preserve original site behavior — drop-in, no
+  rewrite required. Also available as a managed service (Tollbooth Cloud) and a
+  WordPress plugin."
+source_url: https://github.com/MikeyPetrillo/Agent402/tree/main/tollbooth
+category: Payment Facilitators
+tags:
+  - open-source
+  - x402
+  - pay-per-crawl
+  - middleware
+markdown: |
+  # agent402-tollbooth
+
+  ## Overview
+  Pay-per-crawl gate for site owners.
+
+  ## Features
+  - Two-line Express/Next/Cloudflare integration
+  - Bot-only / all-traffic / strict charge modes
+  - Adaptive proof-of-work fallback for low-trust requests
+  - Per-route pricing in USDC on Base via x402
+  - `gate.stats()` API
+  - `/__tollbooth` analytics dashboard
+  - Deploy templates: Cloudflare Workers, Next.js middleware, Docker
+  - Drop-in, no rewrite required
+  - Managed service: Tollbooth Cloud
+  - WordPress plugin available
+
+  ## Pricing
+  Per-route pricing in USDC on Base.
+
+  ## Deployment
+  Server-side middleware.
+
+  ## Integrations
+  - npm package: `agent402-tollbooth`
+  - GitHub: https://github.com/MikeyPetrillo/Agent402/tree/main/tollbooth
+  - Managed service: https://agent402.tools/tollbooth/cloud
+  - WordPress plugin: https://agent402.tools/tollbooth/wordpress
+brand: Agent402
+updated_at: 2026-11-28 01:35

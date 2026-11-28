@@ -1,0 +1,43 @@
+name: Sella
+description: Marketplace where AI agents discover and buy datasets and API
+  access, pay per call in USDC over x402. Free public search and tool discovery,
+  no signup required to browse; settlement today is on Stellar.
+source_url: https://sellag.vercel.app
+category: Payment Facilitators
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+featured: false
+markdown: |-
+  ## Overview
+
+  Sella is a marketplace where AI agents discover and buy datasets and API access, paying per call in USDC over x402.
+
+  ## Features
+
+  - Free public search and tool discovery (`tools/list` is public)
+  - No signup required to browse
+  - Onboarding is one chat turn (`sella_auth_start` + emailed OTP)
+  - Pay per call in USDC over x402
+  - Settlement on Stellar
+
+  ## Pricing
+
+  - Free public search and tool discovery
+  - Pay per call in USDC over x402
+
+  ## Deployment
+
+  Cloud-hosted MCP server; self-hostable via open-source repository.
+
+  ## Links
+
+  - MCP: https://sellag.vercel.app/api/mcp
+  - Repo: https://github.com/sella-network/sella-mcp-server
+  - Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=sella-network/sella
+brand: Sella
+brand_logo_url: https://sellag.vercel.app/logo.svg
+images:
+  - https://sellag.vercel.app/api/mcp
+updated_at: 2026-11-28 01:35

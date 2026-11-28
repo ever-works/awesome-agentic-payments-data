@@ -1,0 +1,64 @@
+name: TradeRoute
+description: "Crypto-trading data router for AI agents: 55 paid endpoints across
+  signals, market data, DEX routing, whale alerts, portfolio, news, identity,
+  Solana routing, bridges, and onchain primitives. ~40 endpoints return live
+  keyless data from 60+ upstream services with cross-agent cache. $0.001-$0.05
+  USDC per call on Base mainnet via Coinbase CDP facilitator."
+source_url: https://traderoute-psi.vercel.app
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TradeRoute is a crypto-trading data router for AI agents with 55 paid
+  endpoints across multiple data categories, backed by 60+ upstream services.
+
+
+  ## Features
+
+
+  - 55 paid endpoints
+
+  - Signals, market data, DEX routing
+
+  - Whale alerts
+
+  - Portfolio data
+
+  - News
+
+  - Identity
+
+  - Solana routing
+
+  - Bridges
+
+  - Onchain primitives
+
+  - ~40 keyless live data endpoints
+
+  - 60+ upstream services (CoinGecko, DefiLlama, DexScreener, Jupiter, Across,
+  Warpcast, Web3.bio, ScamSniffer, Base/Solana RPCs)
+
+  - Trust-band routing
+
+  - Cross-agent cache
+
+
+  ## Pricing
+
+
+  $0.001-$0.05 USDC per call on Base mainnet via Coinbase CDP facilitator.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API. Source: https://github.com/SMXFREEZE/traderoute
+updated_at: 2026-11-28 01:35

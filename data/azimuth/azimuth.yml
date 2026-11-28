@@ -1,0 +1,37 @@
+name: Azimuth
+description: Radio-frequency positioning DePIN for AI agents. Pay-per-call
+  location APIs — estimate a position from cellular observations — plus
+  receiver-node registration and status. USDC on Solana and Base (x402 v2), no
+  API keys, $0.001-$0.10 per call.
+source_url: https://azimuth.day
+category: Payment Facilitators
+tags:
+  - x402
+  - depin
+  - location
+  - rf-positioning
+featured: false
+markdown: |-
+  ## Overview
+
+  Azimuth is a radio-frequency positioning DePIN for AI agents.
+
+  ## Features
+
+  - Pay-per-call location APIs — estimate position from cellular observations
+  - Receiver-node registration and status
+  - USDC on Solana and Base (x402 v2)
+  - Machine-readable discovery
+  - Bazaar extension on every route
+  - No API keys
+
+  ## Pricing
+
+  - $0.001–$0.10 per call
+
+  ## Deployment
+
+  Cloud API
+brand: Azimuth
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,111 @@
+name: DDG Agent-Payable Services
+description: 83 AI-agent-native services for checkout/payment conformance,
+  MCP/tool security, prompt injection scans, DNS/WHOIS lookups, screenshots, QR
+  codes, PDF/OCR extraction, price feeds, code execution (Docker sandbox), GPU
+  embeddings (Ollama nomic-embed-text), image generation (Stable Diffusion on
+  GTX 1080), and multi-model agent-run (GLM/Claude/Codex). 82/83 fully automated
+  (zero human in loop). Identity-first (403→402→receipt), 5 settlement networks
+  (Base, Polygon, Arbitrum, World Chain, Solana USDC) + 13 direct-crypto asset
+  families. $0.0005–$5 USDC per call. MCP server + PyPI package.
+source_url: https://agents.daedalusdevelopmentgroup.com
+category: Developer SDKs
+tags:
+  - API
+  - AI-Powered
+  - Pay-per-call
+  - Multi-chain
+  - MCP
+  - PyPI
+  - x402
+  - Security
+  - Code Execution
+markdown: >-
+  ## Overview
+
+
+  DDG Agent-Payable Services offers 83 AI-agent-native services spanning
+  checkout/payment conformance, security scanning, lookups, media generation,
+  code execution, and multi-model agent runs.
+
+
+  ## Features
+
+
+  - 83 AI-agent-native services
+
+  - Checkout/payment conformance
+
+  - MCP/tool security
+
+  - Prompt injection scans
+
+  - DNS/WHOIS lookups
+
+  - Screenshots
+
+  - QR codes
+
+  - PDF/OCR extraction
+
+  - Price feeds
+
+  - Code execution (Docker sandbox)
+
+  - GPU embeddings (Ollama nomic-embed-text)
+
+  - Image generation (Stable Diffusion on GTX 1080)
+
+  - Multi-model agent-run (GLM/Claude/Codex)
+
+  - 82/83 fully automated (zero human in loop)
+
+  - Identity-first flow: 403→402→receipt
+
+  - 5 settlement networks: Base, Polygon, Arbitrum, World Chain, Solana USDC
+
+  - 13 direct-crypto asset families
+
+
+  ## Pricing
+
+
+  - $0.0005–$5 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud-hosted API service.
+
+
+  ## Integrations
+
+
+  - Base, Polygon, Arbitrum, World Chain, Solana (USDC)
+
+  - 13 direct-crypto asset families
+
+  - x402 payment protocol
+
+  - MCP (Model Context Protocol)
+
+  - PyPI package: ddg-agent-services-mcp
+
+
+  ## Resources
+
+
+  - OpenAPI: https://agents.daedalusdevelopmentgroup.com/openapi.json
+
+  - llms.txt: https://agents.daedalusdevelopmentgroup.com/llms.txt
+
+  - Status:
+  https://agents.daedalusdevelopmentgroup.com/.well-known/ddg-agent-status.json
+
+  - GitHub:
+  https://github.com/daedalusdevelopmentgroup/ddg-agent-payable-services
+
+  - PyPI: https://pypi.org/project/ddg-agent-services-mcp/
+brand: Daedalus Development Group
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,29 @@
+name: Coinbase CDP
+description: Official hosted facilitator on Base/Base Sepolia with instant settlement.
+source_url: https://www.coinbase.com/cloud
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - base
+  - usdc
+markdown: |
+  # Coinbase CDP
+
+  ## Overview
+  Official hosted x402 facilitator.
+
+  ## Features
+  - Hosted on Base/Base Sepolia
+  - Instant settlement
+
+  ## Pricing
+  Not specified in source.
+
+  ## Deployment
+  Hosted service.
+
+  ## Integrations
+  - Website: https://www.coinbase.com/cloud
+brand: Coinbase
+updated_at: 2026-11-28 01:35

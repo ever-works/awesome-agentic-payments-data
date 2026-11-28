@@ -1,0 +1,50 @@
+name: Harvey Budget
+description: Harvey Budget is an x402-paid MCP server for agent spending
+  management with budget tracking, ROI analysis, and spend approval. It offers 6
+  tools at $0.001–0.005 USDC on Solana.
+source_url: https://budget.rugslayer.com
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - Solana
+  - USDC
+  - spending-management
+  - budget
+markdown: >-
+  ## Overview
+
+
+  Harvey Budget is an x402-paid MCP server for managing agent spending with
+  budget tracking and ROI analysis.
+
+
+  ## Features
+
+
+  - Agent spending management
+
+  - Budget tracking
+
+  - ROI analysis
+
+  - Spend approval
+
+  - 6 MCP tools
+
+  - Pricing: $0.001–0.005 USDC on Solana
+
+
+  ## Pricing
+
+
+  $0.001–0.005 USDC on Solana.
+
+
+  ## Deployment
+
+
+  Remote MCP at https://budget.rugslayer.com.
+brand: Harvey Budget
+images: []
+updated_at: 2026-11-28 01:35

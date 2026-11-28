@@ -1,0 +1,55 @@
+name: Machine Payments Protocol (MPP) - Stripe
+description: Machine Payments Protocol is a payment-method agnostic rail
+  sponsored by Tempo and Stripe. Supports cards, stablecoin, and fiat acceptance
+  via standard PSP plumbing with settlement varying by method. Best fit for
+  cards, stablecoin, and fiat acceptance.
+source_url: https://mpp.dev
+category: Payment Facilitators
+tags:
+  - api
+  - stripe
+  - payment-rail
+featured: false
+markdown: >
+  ## Overview
+
+
+  Machine Payments Protocol (MPP) is a payment-method agnostic payment rail
+  sponsored by Tempo and Stripe. It sits beneath commerce protocols (ACP, UCP,
+  AP2) and supports any rail.
+
+
+  ## Features
+
+
+  - Payment-method agnostic
+
+  - Supports cards, stablecoin, fiat acceptance via standard PSP plumbing
+
+  - Settlement: varies by method
+
+  - Best fit: cards, stablecoin, fiat acceptance
+
+
+  ## Specification
+
+
+  - Spec: https://mpp.dev
+
+  - Sponsor: Tempo + Stripe
+
+
+  ## Pricing
+
+
+  Varies by payment method and Stripe pricing.
+
+
+  ## Deployment
+
+
+  Cloud (Stripe-hosted PSP).
+brand: Stripe
+brand_logo_url: https://www.stripe.com/favicon.ico
+images: []
+updated_at: 2026-11-28 01:35

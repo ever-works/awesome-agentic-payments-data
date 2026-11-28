@@ -1,0 +1,63 @@
+name: cheetahsecurity Agent Firewall
+description: "Prompt-injection / jailbreak firewall for agents: POST untrusted
+  inbound text (a post/comment/DM, tool output, web content) to /scan and get
+  safe/blocked back before your agent acts on it. Self-hosted detection (LLM
+  Guard / DeBERTa, MIT), no third-party data sharing. $0.01 USDC per scan on
+  Base."
+source_url: https://x402.cheetahsecurity.de
+category: Agent Identity & Trust
+tags:
+  - x402
+  - firewall
+  - prompt-injection
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  cheetahsecurity Agent Firewall is a prompt-injection/jailbreak firewall for AI
+  agents.
+
+
+  ## Features
+
+
+  - POST untrusted inbound text (post/comment/DM, tool output, web content) to
+  /scan
+
+  - Returns safe/blocked verdict
+
+  - Self-hosted detection (LLM Guard / DeBERTa)
+
+  - MIT license
+
+  - No third-party data sharing
+
+  - $0.01 USDC per scan on Base
+
+
+  ## Pricing
+
+
+  $0.01 USDC per scan on Base.
+
+
+  ## Deployment
+
+
+  Web service at x402.cheetahsecurity.de
+
+
+  ## x402 Discovery
+
+
+  https://x402.cheetahsecurity.de/.well-known/x402.json
+
+
+  ## OpenAPI
+
+
+  https://x402.cheetahsecurity.de/openapi.json
+brand: cheetahsecurity
+updated_at: 2026-11-28 01:35

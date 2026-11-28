@@ -1,0 +1,79 @@
+name: AgentPay
+description: Pay-per-call crypto data tools for AI agents on x402/Stellar +
+  Base. Provides token prices, whale activity, DeFi TVL, Fear & Greed index,
+  Dune queries, token security, yield scanner, funding rates, and more. Priced
+  at $0.001–$0.005 USDC per call. Only Stellar x402 data provider with
+  budget-aware sessions. Includes MCP server for AI agent integration.
+source_url: https://gateway-production-2cc2.up.railway.app
+category: Developer SDKs
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+  - Pay-per-call
+  - Stellar
+  - Base
+  - USDC
+  - x402
+  - MCP
+markdown: >-
+  ## Overview
+
+
+  AgentPay provides pay-per-call crypto data tools for AI agents using x402
+  payments on Stellar and Base networks.
+
+
+  ## Features
+
+
+  - Token price data
+
+  - Whale activity tracking
+
+  - DeFi TVL metrics
+
+  - Fear & Greed index
+
+  - Dune query support
+
+  - Token security analysis
+
+  - Yield scanner
+
+  - Funding rates
+
+  - Budget-aware sessions
+
+  - MCP server integration via npx @romudille/agentpay-mcp
+
+
+  ## Pricing
+
+
+  - $0.001–$0.005 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud-hosted API service.
+
+
+  ## Integrations
+
+
+  - Stellar x402
+
+  - Base network
+
+  - USDC
+
+  - MCP (Model Context Protocol)
+
+  - GitHub: https://github.com/romudille-bit/agentpay
+
+  - MCP listing: https://glama.ai/mcp/servers/agentpay
+brand: AgentPay
+images: []
+updated_at: 2026-11-28 01:35

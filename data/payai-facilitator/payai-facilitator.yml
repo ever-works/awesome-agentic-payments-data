@@ -1,0 +1,46 @@
+name: PayAI Facilitator
+description: x402 facilitator service operated by PayAI Network. Provides
+  payment verification and settlement for x402 payment flows across supported
+  networks. Documentation includes quickstart guide for integrating the PayAI
+  facilitator with x402 payments.
+source_url: https://docs.payai.network/x402/quickstart#facilitator
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - api
+  - usdc
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PayAI Facilitator is an x402 facilitator service that provides payment
+  verification and settlement for x402 payment flows. It is documented as part
+  of the PayAI Network developer documentation.
+
+
+  ## Key Features
+
+
+  - x402 facilitator service for payment verification
+
+  - Settlement support across multiple networks
+
+  - Quickstart guide for developer integration
+
+  - Part of PayAI Network payment infrastructure
+
+
+  ## Deployment
+
+
+  Cloud-hosted facilitator service.
+
+
+  ## Pricing
+
+
+  Pricing details available in the PayAI Network documentation.
+brand: PayAI
+updated_at: 2026-11-28 01:35

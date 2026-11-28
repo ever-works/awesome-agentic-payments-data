@@ -1,0 +1,55 @@
+name: scrape402
+description: "16 pay-per-call utility APIs for AI agents: web scraping (clean
+  text, markdown, PDF-to-text, LLM structured extract), crypto market data (spot
+  with batch pairs, OHLC candles with backtest ranges, order book, gas oracle),
+  FX rates, weather (current + historical), RSS-to-JSON, and data utilities.
+  $0.002-$0.015 USDC on Base via the CDP facilitator."
+source_url: https://x402.shizu.me
+category: Payment Facilitators
+tags:
+  - x402
+  - scraping
+  - utility
+  - crypto
+featured: false
+markdown: >-
+  ## Overview
+
+
+  scrape402 provides 16 pay-per-call utility APIs for AI agents.
+
+
+  ## Features
+
+
+  - Web scraping (clean text, markdown, PDF-to-text, LLM structured extract)
+
+  - Crypto market data (spot with batch pairs, OHLC candles with backtest
+  ranges, order book, gas oracle)
+
+  - FX rates
+
+  - Weather (current + historical)
+
+  - RSS-to-JSON
+
+  - Data utilities
+
+  - $0.002-$0.015 USDC on Base via the CDP facilitator
+
+  - No API keys, no signup
+
+
+  ## Pricing
+
+
+  - $0.002–$0.015 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: scrape402
+images: []
+updated_at: 2026-11-28 01:35

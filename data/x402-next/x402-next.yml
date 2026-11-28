@@ -1,0 +1,24 @@
+name: x402-next
+description: App Router middleware for Next.js x402 integration.
+source_url: https://www.npmjs.com/package/x402-next
+category: Developer SDKs
+tags:
+  - x402
+  - nextjs
+  - middleware
+markdown: |
+  # x402-next
+
+  ## Overview
+  App Router middleware for Next.js x402 integration.
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Server-side middleware for Next.js.
+
+  ## Integrations
+  - npm package: `x402-next`
+brand: x402-next
+updated_at: 2026-11-28 01:35

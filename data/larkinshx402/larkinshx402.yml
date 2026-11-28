@@ -1,0 +1,55 @@
+name: "@larkinsh/x402"
+description: "Authorization middleware for x402 endpoints. One line:
+  `preflight(handler, { minScore: 40 })`. Gates by a 5-dimension trust score
+  (wallet age, tx history, counterparties, funding source, ERC-8004), returns
+  Ed25519-signed receipts verifiable with only the public key, supports block /
+  warn / surcharge modes. Hono / Express / Next adapters."
+source_url: https://github.com/larkin-dev/larkin
+category: Agent Identity & Trust
+tags:
+  - open-source
+  - x402
+  - authorization
+  - trust-score
+markdown: >
+  # @larkinsh/x402
+
+
+  ## Overview
+
+  Authorization middleware for x402 endpoints.
+
+
+  ## Features
+
+  - One line: `preflight(handler, { minScore: 40 })`
+
+  - Gates by 5-dimension trust score
+
+  - Trust dimensions: wallet age, tx history, counterparties, funding source,
+  ERC-8004
+
+  - Returns Ed25519-signed receipts verifiable with public key only
+
+  - Supports block / warn / surcharge modes
+
+  - Hono / Express / Next adapters
+
+
+  ## Pricing
+
+  Free and open source.
+
+
+  ## Deployment
+
+  Server-side middleware.
+
+
+  ## Integrations
+
+  - npm package: `@larkinsh/x402`
+
+  - GitHub: https://github.com/larkin-dev/larkin
+brand: larkin-dev
+updated_at: 2026-11-28 01:35

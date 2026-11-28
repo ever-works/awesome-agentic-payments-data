@@ -1,0 +1,24 @@
+name: alloy
+description: High-performance Ethereum library.
+source_url: https://github.com/alloy-rs/alloy
+category: Developer SDKs
+tags:
+  - rust
+  - ethereum
+  - library
+markdown: |
+  # alloy
+
+  ## Overview
+  High-performance Ethereum library.
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Client-side library.
+
+  ## Integrations
+  - GitHub: https://github.com/alloy-rs/alloy
+brand: alloy-rs
+updated_at: 2026-11-28 01:35

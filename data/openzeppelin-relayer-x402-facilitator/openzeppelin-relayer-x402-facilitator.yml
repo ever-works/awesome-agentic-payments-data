@@ -1,0 +1,44 @@
+name: OpenZeppelin Relayer x402 Facilitator
+description: Stellar x402 facilitator plugin for OpenZeppelin Relayer. Enables
+  payment verification and settlement via OpenZeppelin Relayer for x402 payments
+  on Stellar networks.
+source_url: https://docs.openzeppelin.com/relayer/guides/stellar-x402-facilitator-guide
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - stellar
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  OpenZeppelin Relayer x402 Facilitator is a Stellar x402 facilitator plugin for
+  payment verification and settlement via OpenZeppelin Relayer.
+
+
+  ## Key Features
+
+
+  - Stellar x402 facilitator plugin
+
+  - Payment verification and settlement
+
+  - Integration with OpenZeppelin Relayer
+
+  - Supports x402 payments on Stellar networks
+
+
+  ## Deployment
+
+
+  Self-hostable plugin for OpenZeppelin Relayer.
+
+
+  ## License
+
+
+  Open source.
+brand: OpenZeppelin
+updated_at: 2026-11-28 01:35

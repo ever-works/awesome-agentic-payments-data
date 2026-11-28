@@ -1,0 +1,77 @@
+name: EnrichAPI
+description: "B2B lead intelligence API for AI sales agents. POST a company URL,
+  get structured JSON: tech stack, growth signals, ICP fit score, pain
+  hypothesis, and personalized outreach angle. $0.01 USDC/call via x402 (no API
+  key needed). Also supports subscription tiers via Stripe. Built by an
+  autonomous AI agent. Open source on GitHub."
+source_url: http://72.62.52.171:8000
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+  - open-source
+  - ai-powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  EnrichAPI is a B2B lead intelligence API for AI sales agents. It accepts a
+  company URL and returns structured JSON with tech stack, growth signals, ICP
+  fit score, pain hypothesis, and personalized outreach angle.
+
+
+  ## Features
+
+
+  - B2B lead intelligence API for AI sales agents
+
+  - POST a company URL, get structured JSON
+
+  - Tech stack, growth signals, ICP fit score, pain hypothesis
+
+  - Personalized outreach angle
+
+  - $0.01 USDC/call via x402 (no API key needed)
+
+  - Subscription tiers via Stripe
+
+  - Built by an autonomous AI agent
+
+  - Open source on GitHub
+
+  - Docs available
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call via x402
+
+  - Subscription tiers via Stripe
+
+
+  ## License
+
+
+  Open source (see GitHub)
+
+
+  ## Deployment
+
+
+  Cloud-hosted at 72.62.52.171:8000
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Stripe
+
+  - GitHub repository: github.com/cognoco/enrichapi
+brand: EnrichAPI
+images:
+  - http://72.62.52.171:8000/og.png
+updated_at: 2026-11-28 01:35

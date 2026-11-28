@@ -1,0 +1,31 @@
+name: "@facilitator/eip7702"
+description: Support for all EVM blockchains (BNB, Polygon, etc.), all tokens
+  (USDT, DAI, WBTC, etc.), and all native coins (POL, AVAX, etc.).
+source_url: https://github.com/melonask/facilitator
+category: Payment Facilitators
+tags:
+  - open-source
+  - x402
+  - facilitator
+  - evm
+markdown: |
+  # @facilitator/eip7702
+
+  ## Overview
+  x402 facilitator with broad EVM blockchain support.
+
+  ## Features
+  - All EVM blockchains (BNB, Polygon, etc.)
+  - All tokens (USDT, DAI, WBTC, etc.)
+  - All native coins (POL, AVAX, etc.)
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Self-hosted facilitator.
+
+  ## Integrations
+  - GitHub: https://github.com/melonask/facilitator
+brand: melonask
+updated_at: 2026-11-28 01:35

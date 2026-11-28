@@ -1,0 +1,33 @@
+name: Satoshi Facilitator
+description: Independent x402 facilitator for Bitcoin-focused pay-per-call
+  services with Base, Base Sepolia, Solana Mainnet, and Solana Devnet support.
+source_url: https://bitcoinsapi.com/docs
+category: Payment Facilitators
+tags:
+  - x402
+  - facilitator
+  - bitcoin
+  - base
+  - solana
+markdown: |
+  # Satoshi Facilitator
+
+  ## Overview
+  Independent x402 facilitator for Bitcoin-focused pay-per-call services.
+
+  ## Features
+  - Base, Base Sepolia support
+  - Solana Mainnet support
+  - Solana Devnet support
+
+  ## Pricing
+  Not specified in source.
+
+  ## Deployment
+  Hosted service.
+
+  ## Integrations
+  - Supported networks: https://facilitator.bitcoinsapi.com/supported
+  - Website: https://bitcoinsapi.com/docs
+brand: Satoshi Facilitator
+updated_at: 2026-11-28 01:35

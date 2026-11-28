@@ -1,0 +1,68 @@
+name: ShieldAPI MCP
+description: A 9-tool security MCP server offering password breach, email
+  breach, domain reputation, IP reputation, URL safety, full security scan,
+  prompt injection detection, and skill security scanning. Supports x402 USDC
+  micropayments on Base or free demo mode. Installable via npx shieldapi-mcp.
+  Open source at GitHub.
+source_url: https://www.npmjs.com/package/shieldapi-mcp
+category: Developer SDKs
+tags:
+  - x402
+  - MCP
+  - Open Source
+  - Paid
+  - Freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ShieldAPI MCP is a 9-tool security MCP server that provides password breach,
+  email breach, domain reputation, IP reputation, URL safety, full security
+  scan, prompt injection detection, and skill security scanning capabilities.
+
+
+  ## Pricing
+
+
+  - x402 USDC micropayments on Base
+
+  - Free demo mode available
+
+
+  ## Features
+
+
+  - 9 security tools: password breach, email breach, domain reputation, IP
+  reputation, URL safety, full security scan, prompt injection detection, skill
+  security scanning
+
+  - x402 USDC micropayments on Base
+
+  - Free demo mode
+
+  - Installable via npx shieldapi-mcp
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+  - MCP protocol
+
+
+  ## License
+
+
+  Open source. Repository available on GitHub.
+
+
+  ## Repository
+
+
+  https://github.com/alberthild/shieldapi-mcp
+brand: alberthild
+updated_at: 2026-11-28 01:35

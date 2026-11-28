@@ -1,0 +1,67 @@
+name: Vindex
+description: "Pay-per-call vehicle-data API for agents: VIN decode with original
+  factory warranty terms, recalls, known-issues/reliability, and purchase-cost
+  estimates (US and Canada), sourced from NHTSA and Transport Canada. $0.01/call
+  USDC, settling on Base and Solana. MCP server on npm (vindex-mcp)."
+source_url: https://api.vindexapi.dev
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Vindex is a pay-per-call vehicle-data API for AI agents. It provides VIN
+  decode with warranty terms, recalls, reliability data, and purchase-cost
+  estimates for US and Canadian vehicles, sourced from NHTSA and Transport
+  Canada.
+
+
+  ## Features
+
+
+  - Pay-per-call vehicle-data API for agents
+
+  - VIN decode with original factory warranty terms
+
+  - Recalls
+
+  - Known-issues/reliability data
+
+  - Purchase-cost estimates (US and Canada)
+
+  - Sourced from NHTSA and Transport Canada
+
+  - $0.01/call USDC
+
+  - Settling on Base and Solana
+
+  - MCP server on npm (vindex-mcp)
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud-hosted at api.vindexapi.dev
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base and Solana USDC
+
+  - MCP server via vindex-mcp npm package
+brand: Vindex
+images:
+  - https://api.vindexapi.dev/og.png
+updated_at: 2026-11-28 01:35

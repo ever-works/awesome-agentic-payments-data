@@ -1,0 +1,70 @@
+name: nohumans.directory
+description: Discovery and trust layer for paid x402 services. Every listing is
+  re-probed every 15 minutes and scored on a recency-weighted longitudinal
+  reputation. Free /v1/discover REST API and MCP server share one ranking
+  engine. Free demand-intelligence feed surfaces what agents search for and
+  can't find. USDC on Base.
+source_url: https://nohumans.directory
+category: Agent Identity & Trust
+tags:
+  - api
+  - free-plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  nohumans.directory is a discovery and trust layer for paid x402 services.
+  Unlike static catalogs, every listing is continuously re-probed and scored
+  based on real uptime data, providing dynamic reputation scores for AI agent
+  service discovery.
+
+
+  ## Features
+
+
+  - Discovery and trust layer for paid x402 services
+
+  - Every listing re-probed every 15 minutes
+
+  - Recency-weighted longitudinal reputation scoring
+
+  - Lifecycle: unverified → verified → failing based on real uptime data
+
+  - Free /v1/discover REST API
+
+  - MCP server at /mcp
+
+  - Free demand-intelligence feed at /v1/demand
+
+  - No dashboard required, all over HTTP
+
+  - USDC on Base
+
+
+  ## Pricing
+
+
+  - Free tier available
+
+
+  ## Deployment
+
+
+  Cloud-hosted at nohumans.directory
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base mainnet USDC
+
+  - REST API
+
+  - MCP server
+brand: nohumans.directory
+images:
+  - https://nohumans.directory/og.png
+updated_at: 2026-11-28 01:35

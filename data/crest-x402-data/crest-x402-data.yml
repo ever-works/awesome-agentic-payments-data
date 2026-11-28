@@ -1,0 +1,72 @@
+name: Crest x402 Data
+description: x402 agent profiling plus crypto market data. Profiles any x402
+  buyer or EVM wallet (whale score, behavior cluster, x402 spend graph, risk),
+  plus prices, gas, DeFi, derivatives, NFTs, and DEX pairs. Priced at
+  $0.002-$0.90 USDC on Base via Coinbase CDP facilitator, no API keys required.
+source_url: https://data.crestsystems.ai
+category: Agent Identity & Trust
+tags:
+  - x402
+  - API
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Crest x402 Data provides x402 agent profiling plus crypto market data
+  services.
+
+
+  ## Features
+
+
+  - Profile any x402 buyer or EVM wallet
+
+  - Whale score
+
+  - Behavior cluster
+
+  - x402 spend graph
+
+  - Risk assessment
+
+  - Crypto prices
+
+  - Gas data
+
+  - DeFi data
+
+  - Derivatives data
+
+  - NFT data
+
+  - DEX pairs
+
+  - No API keys required
+
+
+  ## Pricing
+
+
+  $0.002-$0.90 USDC on Base via Coinbase CDP facilitator.
+
+
+  ## Deployment
+
+
+  Cloud-hosted.
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base network (USDC)
+
+  - Coinbase Developer Platform (CDP) facilitator
+brand: Crest Systems
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

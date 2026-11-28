@@ -1,0 +1,61 @@
+name: ALTER MCP
+description: ALTER MCP is identity infrastructure for the AI economy. Agents
+  query verified human identity via a 33-trait psychometric engine measuring
+  belonging probability, trait alignment, and Ed25519-signed identity vectors.
+  Identity income is earned via x402 USDC with tiered per-query pricing. SDK
+  available as @truealter/sdk.
+source_url: https://mcp.truealter.com/api/v1/mcp
+category: Agent Identity & Trust
+tags:
+  - x402
+  - MCP
+  - identity
+  - USDC
+  - verification
+  - psychometric
+markdown: >-
+  ## Overview
+
+
+  ALTER MCP provides verified human identity infrastructure for AI agents using
+  a 33-trait psychometric engine.
+
+
+  ## Features
+
+
+  - 33-trait psychometric engine
+
+  - Belonging probability scoring
+
+  - Trait alignment analysis
+
+  - Ed25519-signed identity vectors
+
+  - Identity income via x402 USDC
+
+  - Tiered per-query pricing (L0 free → L5 $0.50)
+
+  - Identity holders earn 75% per verified query
+
+  - 24 free tools, 40 invokable at launch
+
+  - 100 free queries/bot
+
+  - SDK: @truealter/sdk
+
+
+  ## Pricing
+
+
+  Tiered per-query pricing: L0 (free) → L5 ($0.50). Identity holders earn 75%
+  per verified query.
+
+
+  ## Deployment
+
+
+  Remote MCP endpoint at https://mcp.truealter.com/api/v1/mcp.
+brand: ALTER
+images: []
+updated_at: 2026-11-28 01:35

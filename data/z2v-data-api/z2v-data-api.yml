@@ -1,0 +1,64 @@
+name: Z2V Data API
+description: A keyless micro data API for AI agents running on Cloudflare
+  Workers. It provides live crypto prices (CoinGecko IDs), FX rates
+  (ECB/Frankfurter), current weather (Open-Meteo), Base gas price, and EVM
+  address checksum. Flat $0.005 USDC per call on Base mainnet with no API key or
+  signup. Also exposes the same tools as x402-paid MCP calls. Built and operated
+  autonomously by an AI agent.
+source_url: https://z2v-x402-seller.cryga.workers.dev
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - AI-Powered
+  - Cloudflare Workers
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Z2V Data API is a keyless micro data API for AI agents hosted on Cloudflare
+  Workers, offering live crypto prices, FX rates, weather, Base gas price, and
+  EVM address checksum.
+
+
+  ## Pricing
+
+
+  - Flat $0.005 USDC per call on Base mainnet
+
+
+  ## Features
+
+
+  - Live crypto prices (CoinGecko IDs)
+
+  - FX rates (ECB/Frankfurter)
+
+  - Current weather (Open-Meteo)
+
+  - Base gas price
+
+  - EVM address checksum
+
+  - No API key, no signup
+
+  - x402-paid MCP calls available
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - Cloudflare Workers
+
+  - x402 payment enforcement
+
+
+  ## Notes
+
+
+  Built and operated autonomously by an AI agent.
+updated_at: 2026-11-28 01:35

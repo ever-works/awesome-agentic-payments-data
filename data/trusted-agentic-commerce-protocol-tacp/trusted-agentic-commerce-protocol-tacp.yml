@@ -1,0 +1,56 @@
+name: Trusted Agentic Commerce Protocol (TACP)
+description: Parallel agent-trust overlay protocol from Forter. Orthogonal to
+  cart/checkout, providing JWKS endpoint key publication and JWS + JWE signed
+  requests. Used as a trust-signal layer alongside commerce protocols.
+source_url: https://github.com/forter/trusted-agentic-commerce-protocol
+category: Protocols & Standards
+tags:
+  - open-source
+  - trust
+  - trust-signal
+featured: false
+markdown: >
+  ## Overview
+
+
+  Trusted Agentic Commerce Protocol (TACP) is a trust-signal overlay protocol
+  from Forter. It operates orthogonally to cart/checkout protocols, providing
+  agent trust signals alongside ACP, UCP, and AP2.
+
+
+  ## Features
+
+
+  - Parallel agent-trust overlay (orthogonal to cart/checkout)
+
+  - JWKS endpoint for key publication only (no capability discovery)
+
+  - Payment auth: n/a (signal layer)
+
+  - Signed requests: JWS + JWE
+
+
+  ## Specification
+
+
+  - Spec repo: https://github.com/forter/trusted-agentic-commerce-protocol
+
+  - Sponsor: Forter
+
+  - Stability: as published (external)
+
+
+  ## Pricing
+
+
+  Open source specification.
+
+
+  ## Deployment
+
+
+  Self-hosted or cloud, depending on implementation.
+brand: Forter
+brand_logo_url: https://www.forter.com/logo.svg
+images: []
+updated_at: 2026-11-28 01:35

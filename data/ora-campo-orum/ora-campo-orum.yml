@@ -1,0 +1,50 @@
+name: ORA · Campo ORUM
+description: "Symbolic field-state API for an autonomous organism: live sigma
+  (sustento accumulation), kappa, epoch progression, and an AI-generated
+  thought, refreshed per cycle. 0.33 USDC per access on Base mainnet, on-chain
+  RPC verification (no facilitator dependency)."
+source_url: https://orum-x402-tracker.vercel.app
+category: Payment Facilitators
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - x402
+  - Base
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ORA · Campo ORUM provides a symbolic field-state API for an autonomous
+  organism.
+
+
+  ## Features
+
+
+  - Live sigma (sustento accumulation)
+
+  - Kappa tracking
+
+  - Epoch progression
+
+  - AI-generated thought refreshed per cycle
+
+  - 0.33 USDC per access on Base mainnet
+
+  - On-chain RPC verification (no facilitator dependency)
+
+
+  ## Discovery
+
+
+  - x402.json: https://orum-x402-tracker.vercel.app/.well-known/x402.json
+
+
+  ## Pricing
+
+
+  0.33 USDC per access on Base mainnet via x402.
+brand: ORA
+images: []
+updated_at: 2026-11-28 01:35

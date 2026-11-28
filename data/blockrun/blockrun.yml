@@ -1,0 +1,57 @@
+name: BlockRun
+description: AI Gateway + Service Directory with 600+ x402 services indexed,
+  trust scores, and 31+ AI models via pay-per-use USDC. Provides discovery and
+  routing for x402-enabled services.
+source_url: https://blockrun.ai
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+  - ai-powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BlockRun is an AI Gateway and Service Directory that indexes 600+ x402
+  services with trust scores. It provides access to 31+ AI models via
+  pay-per-use USDC payments, enabling AI agents to discover and pay for
+  services.
+
+
+  ## Features
+
+
+  - AI Gateway + Service Directory
+
+  - 600+ x402 services indexed
+
+  - Trust scores for services
+
+  - 31+ AI models via pay-per-use USDC
+
+  - Service discovery and routing
+
+
+  ## Pricing
+
+
+  - Pay-per-use via x402 USDC
+
+
+  ## Deployment
+
+
+  Cloud-hosted at blockrun.ai
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - USDC
+brand: BlockRun
+images:
+  - https://blockrun.ai/og.png
+updated_at: 2026-11-28 01:35

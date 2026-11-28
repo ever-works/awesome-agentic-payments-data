@@ -1,0 +1,39 @@
+name: Bermuda
+description: ZK-private HTTP payments for x402. Adds sender privacy via Noir
+  zero-knowledge proofs on Base, so AI agents and API consumers can pay without
+  exposing wallet balances or transaction history.
+source_url: https://www.bermudabay.xyz
+category: Protocols & Standards
+tags:
+  - Open Source
+  - API
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Bermuda provides ZK-private HTTP payments for x402, adding sender privacy via
+  Noir zero-knowledge proofs on Base so AI agents and API consumers can pay
+  without exposing wallet balances or transaction history.
+
+
+  ## Features
+
+
+  - ZK-private HTTP payments for x402
+
+  - Noir zero-knowledge proofs on Base
+
+  - Sender privacy
+
+  - Wallet balance and transaction history protection
+
+
+  ## Pricing
+
+
+  Not specified.
+brand: Bermuda
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,57 @@
+name: b0xM4
+description: Meridian-powered Solana DLMM screener. Real-time TVL, volume,
+  organic score, smart wallet tracking, token safety, and fee/TVL yield ranking.
+  5 endpoints, $0.0001–0.0005 USDC/call. Payout on Solana.
+source_url: https://b0xm4-solana-pulse.mulberry-boar.workers.dev
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - USDC
+  - Solana
+  - DLMM
+  - DeFi
+markdown: >-
+  ## Overview
+
+
+  b0xM4 is a Meridian-powered Solana DLMM (Dynamic Liquidity Market Maker)
+  screener that provides real-time DeFi analytics including TVL, volume, organic
+  scores, smart wallet tracking, token safety, and yield rankings.
+
+
+  ## Features
+
+
+  - Real-time TVL tracking
+
+  - Volume analytics
+
+  - Organic score
+
+  - Smart wallet tracking
+
+  - Token safety analysis
+
+  - Fee/TVL yield ranking
+
+  - 5 API endpoints
+
+  - Solana DLMM focus
+
+  - Meridian-powered
+
+
+  ## Pricing
+
+
+  - $0.0001–0.0005 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud-hosted (Cloudflare Workers); payout on Solana
+brand: b0xM4
+images:
+  - https://b0xm4-solana-pulse.mulberry-boar.workers.dev
+updated_at: 2026-11-28 01:35

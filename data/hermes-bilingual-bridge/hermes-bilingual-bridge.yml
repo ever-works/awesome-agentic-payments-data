@@ -1,0 +1,46 @@
+name: Hermes Bilingual Bridge
+description: Chinese/Japanese patent and regulatory document translation with
+  summary extraction. Priced at $0.03 USDC per call via x402.
+source_url: https://base-worker-01.j23726919.workers.dev/api/bilingual-bridge
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - AI-Powered
+  - API
+  - translation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hermes Bilingual Bridge provides Chinese/Japanese patent and regulatory
+  document translation plus summary extraction for cross-border research and
+  compliance.
+
+
+  ## Features
+
+
+  - Chinese/Japanese document translation
+
+  - Patent document translation
+
+  - Regulatory document translation
+
+  - Summary extraction
+
+  - x402 pay-per-call pricing
+
+
+  ## Pricing
+
+
+  $0.03 USDC per call via x402.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API (Cloudflare Workers).
+brand: Hermes
+updated_at: 2026-11-28 01:35

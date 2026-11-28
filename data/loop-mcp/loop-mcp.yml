@@ -1,0 +1,56 @@
+name: loop-mcp
+description: "loop-mcp is an L402-native Bitcoin/Lightning MCP server by Loop
+  XXI LLC. It offers 5 pay-per-call tools at 10–25 sats/call: BTC price, fee
+  send-decision (SEND_NOW/WAIT/URGENT_ONLY), Lightning Address → BOLT11, TX
+  decoder, and optimal send window. No API keys required."
+source_url: https://github.com/Loop-XXI/loop-mcp
+category: Payment Facilitators
+tags:
+  - MCP
+  - Lightning
+  - L402
+  - Bitcoin
+  - pay-per-call
+markdown: >-
+  ## Overview
+
+
+  loop-mcp is an L402-native Bitcoin/Lightning MCP server for AI agents,
+  providing pay-per-call Bitcoin and Lightning tools.
+
+
+  ## Features
+
+
+  - 5 pay-per-call MCP tools
+
+  - BTC price
+
+  - Fee send-decision (SEND_NOW/WAIT/URGENT_ONLY)
+
+  - Lightning Address → BOLT11
+
+  - TX decoder
+
+  - Optimal send window
+
+  - Pricing: 10–25 sats/call
+
+  - No API keys
+
+  - Live: https://mcp.loopxxi.com/mcp
+
+
+  ## Pricing
+
+
+  10–25 sats per call.
+
+
+  ## Deployment
+
+
+  Remote MCP at https://mcp.loopxxi.com/mcp.
+brand: Loop XXI
+images: []
+updated_at: 2026-11-28 01:35

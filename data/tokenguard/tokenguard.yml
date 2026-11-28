@@ -1,0 +1,48 @@
+name: tokenguard
+description: An ERC-20 rug/safety scanner that detects mint, blacklist,
+  pausable, transfer-tax, upgradeable-proxy, and ownership traps, returning a
+  risk score with ranked findings. It is part of an onchain-intelligence suite
+  that also includes /wallet, /price, /ens, and /gas endpoints. Priced at $0.005
+  USDC per call on Base; no signup required, wallet is auth.
+source_url: https://eltociear-tokenguard.hf.space/scan
+category: Payment Facilitators
+tags:
+  - x402
+  - API
+  - Paid
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  tokenguard is an ERC-20 rug and safety scanner that analyzes token contracts
+  for common risks and returns a risk score with ranked findings.
+
+
+  ## Pricing
+
+
+  - $0.005 USDC per call on Base
+
+
+  ## Features
+
+
+  - Detects mint, blacklist, pausable, transfer-tax, upgradeable-proxy, and
+  ownership traps
+
+  - Returns risk score with ranked findings
+
+  - Part of an onchain-intelligence suite (/wallet, /price, /ens, /gas)
+
+  - No signup required; wallet is auth
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+updated_at: 2026-11-28 01:35

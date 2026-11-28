@@ -1,0 +1,50 @@
+name: Kerdos Market Intelligence
+description: AI market intelligence API for agents and traders. Offers 8
+  endpoints covering live crypto sentiment scoring, BTC/ETH regime direction,
+  Hyperliquid funding rates, gold/oil trading signals, whale alerts, and
+  liquidation cascade risk. Priced at $0.01-$0.05 USDC per call on Base.
+source_url: https://nonvisceral-eloisa-mousily.ngrok-free.dev
+category: Payment Facilitators
+tags:
+  - API
+  - AI-Powered
+  - Paid
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Kerdos Market Intelligence is an AI market intelligence API for agents and
+  traders, accessible via x402 micropayments on Base.
+
+
+  ## Features
+
+
+  - Live crypto sentiment scoring
+
+  - BTC/ETH regime direction
+
+  - Hyperliquid funding rates
+
+  - Gold/oil trading signals
+
+  - Whale alerts
+
+  - Liquidation cascade risk
+
+  - 8 total endpoints
+
+
+  ## Pricing
+
+
+  $0.01-$0.05 USDC per call on Base.
+
+
+  ## Deployment
+
+
+  Cloud-hosted, pay-per-call via x402.
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,47 @@
+name: SmartFlow Observatory
+description: Public observatory for the x402 endpoint network on Base. Canary
+  probes, settlement tracing, weekly Atlas drill-downs. 22,251 endpoints
+  catalogued. Companion to the Mapper API and Weekly Intel.
+source_url: https://smartflowproai.com
+category: Monitoring
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - x402
+  - Base
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SmartFlow Observatory is a public observatory for the x402 endpoint network on
+  Base.
+
+
+  ## Features
+
+
+  - Canary probes
+
+  - Settlement tracing
+
+  - Weekly Atlas drill-downs
+
+  - 22,251 endpoints catalogued
+
+
+  ## Integrations
+
+
+  - Companion to the Mapper API (https://api.smartflowproai.com)
+
+  - Companion to Weekly Intel (https://smartflowproai.substack.com)
+
+
+  ## Pricing
+
+
+  Free public observatory.
+brand: SmartFlow
+images: []
+updated_at: 2026-11-28 01:35

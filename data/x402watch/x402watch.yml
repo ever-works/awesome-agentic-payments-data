@@ -1,0 +1,48 @@
+name: x402watch
+description: Wash-filtered intelligence layer for x402. 36k+ services indexed
+  across Base, Solana, Polygon, and Arbitrum, AI-classified into 33 categories
+  with 8-label buyer detection. 24h trends, anonymized case studies, daily CC0
+  datasets, x402-native paid API, and MCP server.
+source_url: https://x402.printmoneylab.com
+category: Monitoring
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - x402
+  - MCP
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402watch is a wash-filtered intelligence layer for x402 payments.
+
+
+  ## Features
+
+
+  - 36k+ services indexed across Base, Solana, Polygon, and Arbitrum
+
+  - AI-classified into 33 categories
+
+  - 8-label buyer detection (organic_user, suspected_wash, self_test, developer,
+  ai_agent, analytics_bot, exchange_user, verifier)
+
+  - 24h trends
+
+  - Anonymized case studies
+
+  - Daily CC0 datasets
+
+  - x402-native paid API
+
+  - MCP server
+
+
+  ## Pricing
+
+
+  Free daily CC0 datasets; paid API via x402.
+brand: x402watch
+images: []
+updated_at: 2026-11-28 01:35

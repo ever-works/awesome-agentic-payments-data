@@ -1,0 +1,35 @@
+name: PaySentry
+description: "Control plane for AI agent payments. Spending limits, circuit
+  breakers, anomaly detection, and audit trails for x402 integrations. npm:
+  @paysentry/x402."
+source_url: https://github.com/mkmkkkkk/paysentry
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+  - Open Source
+featured: false
+markdown: |-
+  ## Overview
+
+  PaySentry is a control plane for AI agent payments.
+
+  ## Features
+
+  - Spending limits
+  - Circuit breakers
+  - Anomaly detection
+  - Audit trails for x402 integrations
+
+  ## License
+
+  Open source.
+
+  ## Pricing
+
+  Open source, free to use. npm package: @paysentry/x402.
+brand: PaySentry
+images: []
+updated_at: 2026-11-28 01:35

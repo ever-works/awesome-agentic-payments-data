@@ -1,0 +1,34 @@
+name: Agentic Signal
+description: Paid BTC/ETH DCA signal API (x402 USDC on Base) + signed responses
+  + proof/backtests.
+source_url: https://signal.agenticsignal.dev/docs
+category: Payment Facilitators
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - x402
+  - Base
+  - USDC
+featured: false
+markdown: |-
+  ## Overview
+
+  Agentic Signal is a paid BTC/ETH DCA signal API using x402 USDC on Base.
+
+  ## Features
+
+  - Paid BTC/ETH DCA signal API
+  - x402 USDC on Base
+  - Signed responses
+  - Proof/backtests
+
+  ## Pricing
+
+  Pay-per-call via x402 USDC on Base.
+
+  ## Documentation
+
+  https://signal.agenticsignal.dev/docs
+brand: Agentic Signal
+images: []
+updated_at: 2026-11-28 01:35

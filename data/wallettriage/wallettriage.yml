@@ -1,0 +1,63 @@
+name: WalletTriage
+description: "Real-time wallet risk check for AI agents: one x402-paid GET
+  cross-references an address's active ERC20 approvals with a live exploit
+  threat feed and returns a risk score (0-100), risk level, and revoke-first
+  findings before the agent acts. $0.01 USDC on Base mainnet, stateless, no
+  signup or API key. Also available as an MCP server and an ElizaOS plugin."
+source_url: https://wallettriage.com
+category: Agent Identity & Trust
+tags:
+  - x402
+  - USDC
+  - wallet-risk
+  - MCP
+featured: false
+markdown: >-
+  ## Overview
+
+
+  WalletTriage is a real-time wallet risk check service for AI agents using x402
+  payments.
+
+
+  ## Features
+
+
+  - One x402-paid GET request
+
+  - Cross-references address's active ERC20 approvals with live exploit threat
+  feed
+
+  - Returns risk score (0-100)
+
+  - Returns risk level
+
+  - Returns revoke-first findings before agent acts
+
+  - $0.01 USDC on Base mainnet
+
+  - Stateless, no signup or API key
+
+  - MCP server available (npx wallettriage-mcp)
+
+  - ElizaOS plugin available (plugin-wallettriage)
+
+
+  ## Pricing
+
+
+  $0.01 USDC per check on Base mainnet.
+
+
+  ## Deployment
+
+
+  Web service at wallettriage.com
+
+
+  ## OpenAPI
+
+
+  https://api.wallettriage.com/openapi.yaml
+brand: WalletTriage
+updated_at: 2026-11-28 01:35

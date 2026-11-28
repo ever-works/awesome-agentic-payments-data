@@ -1,0 +1,45 @@
+name: Kronos x402 API
+description: Pay-per-call crypto derivatives, forecasting, and market-signal API
+  for AI agents. 20 tools priced $0.001–$0.04 USDC per call on Base mainnet,
+  with a free /api/v1/catalog for discovery and free sample data.
+source_url: https://kronossignals.com
+category: Payment Facilitators
+tags:
+  - x402
+  - crypto
+  - derivatives
+  - forecasting
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Kronos x402 API provides pay-per-call crypto derivatives, forecasting, and
+  market signals for AI agents.
+
+
+  ## Features
+
+
+  - 20 tools
+
+  - Crypto derivatives, forecasting, and market signals
+
+  - Free /api/v1/catalog for discovery
+
+  - Free sample data
+
+
+  ## Pricing
+
+
+  - $0.001–$0.04 USDC per call on Base mainnet
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Kronos
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,60 @@
+name: x402 Entity-ID Resolver
+description: 'Canonical cross-registry entity-ID resolver for AI agents.
+  Resolves one ambiguous company or crypto name/ticker ("Apple", "ETH",
+  "Stripe") to ranked candidates with verified IDs fused across registries: SEC
+  CIK + ticker, GLEIF LEI, Wikidata QID, CoinGecko slug, each tagged with the
+  sources that agreed so every ID is checkable. $0.005 USDC per call on Base
+  mainnet, gasless (EIP-3009), no API key. v2 with Bazaar discovery extension.'
+source_url: https://entityresolver.xyz
+category: Agent Identity & Trust
+tags:
+  - x402
+  - api
+  - ai-powered
+  - paid
+  - identity
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402 Entity-ID Resolver is a canonical cross-registry entity-ID resolver for
+  AI agents that fuses verified IDs across multiple registries.
+
+
+  ## Features
+
+
+  - Cross-registry entity-ID resolution for companies and crypto names/tickers
+
+  - Fused IDs from: SEC CIK + ticker, GLEIF LEI, Wikidata QID, CoinGecko slug
+
+  - Each ID tagged with sources that agreed for verifiability
+
+  - $0.005 USDC per call on Base mainnet
+
+  - Gasless (EIP-3009)
+
+  - No API key required
+
+  - v2 with Bazaar discovery extension
+
+  - OpenAPI specification
+
+  - llms.txt for agent discovery
+
+
+  ## Pricing
+
+
+  - $0.005 USDC per call on Base mainnet
+
+
+  ## Deployment
+
+
+  Cloud-hosted on Base mainnet via x402 payment rail.
+brand: x402 Entity-ID Resolver
+brand_logo_url: https://entityresolver.xyz/logo.svg
+images: []
+updated_at: 2026-11-28 01:35

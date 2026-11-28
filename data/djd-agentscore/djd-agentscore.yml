@@ -1,0 +1,70 @@
+name: DJD AgentScore
+description: On-chain reputation scoring API for AI agent wallets. Returns a
+  0–100 trust score across 5 dimensions (identity, behavior, reliability,
+  viability, capability) from x402 settlement history on Base. Free tier, no
+  signup. Open source on GitHub.
+source_url: https://github.com/djd-agent-score/djd-agent-score
+category: Agent Identity & Trust
+tags:
+  - api
+  - open-source
+  - free-plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DJD AgentScore is an on-chain reputation scoring API for AI agent wallets. It
+  returns a 0-100 trust score across 5 dimensions based on x402 settlement
+  history on Base.
+
+
+  ## Features
+
+
+  - On-chain reputation scoring API for AI agent wallets
+
+  - 0–100 trust score
+
+  - 5 dimensions: identity, behavior, reliability, viability, capability
+
+  - Based on x402 settlement history on Base
+
+  - Free tier
+
+  - No signup required
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  - Free tier available
+
+
+  ## License
+
+
+  Open source (see GitHub)
+
+
+  ## Deployment
+
+
+  Self-hostable or cloud-hosted
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base mainnet
+
+  - GitHub repository: github.com/djd-agent-score/djd-agent-score
+brand: DJD AgentScore
+brand_logo_url: https://github.com/djd-agent-score/djd-agent-score/raw/main/logo.png
+images:
+  - https://github.com/djd-agent-score/djd-agent-score/raw/main/og.png
+updated_at: 2026-11-28 01:35

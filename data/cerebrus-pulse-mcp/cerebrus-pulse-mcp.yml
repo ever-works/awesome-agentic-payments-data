@@ -1,0 +1,51 @@
+name: Cerebrus Pulse MCP
+description: Cerebrus Pulse MCP is a real-time crypto intelligence MCP server
+  with technical analysis (RSI, EMAs, Bollinger Bands), sentiment, and funding
+  rates for 30+ Hyperliquid perpetuals. Uses x402 USDC micropayments on Base.
+source_url: https://github.com/0xsl1m/cerebrus-pulse-mcp
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - crypto
+  - trading
+  - technical-analysis
+markdown: >-
+  ## Overview
+
+
+  Cerebrus Pulse MCP provides real-time crypto intelligence for AI agents via
+  the Model Context Protocol.
+
+
+  ## Features
+
+
+  - Real-time crypto intelligence
+
+  - Technical analysis (RSI, EMAs, Bollinger Bands)
+
+  - Sentiment analysis
+
+  - Funding rates
+
+  - 30+ Hyperliquid perpetuals
+
+  - x402 USDC micropayments on Base
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  MCP server (GitHub repository).
+brand: Cerebrus Pulse
+images: []
+updated_at: 2026-11-28 01:35

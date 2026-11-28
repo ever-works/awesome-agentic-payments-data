@@ -1,0 +1,52 @@
+name: Kraken Crypto Signals
+description: Pay-per-call crypto market-state signals (BUY/SELL/HOLD +
+  confidence) for AI agents, from a live multi-timeframe Kraken strategy. Every
+  response is ECDSA-signed with a tamper-evident hash-chain track-record. Free
+  preview endpoint available.
+source_url: https://signals.nsgoods.org
+category: Payment Facilitators
+tags:
+  - x402
+  - crypto
+  - signals
+  - kraken
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Kraken Crypto Signals provides pay-per-call crypto market-state signals for AI
+  agents.
+
+
+  ## Features
+
+
+  - Pay-per-call crypto market-state signals (BUY/SELL/HOLD + confidence)
+
+  - From a live multi-timeframe Kraken strategy
+
+  - Every response ECDSA-signed (verifiable authenticity)
+
+  - Tamper-evident hash-chain track-record
+
+  - Free preview endpoint
+
+  - No API keys
+
+
+  ## Pricing
+
+
+  - $0.01 single pair / $0.10 market scan on Base via CDP Facilitator
+
+  - x402 v2 with Bazaar discovery extension
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Kraken Crypto Signals
+images: []
+updated_at: 2026-11-28 01:35

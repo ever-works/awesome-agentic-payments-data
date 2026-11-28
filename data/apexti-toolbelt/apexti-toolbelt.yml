@@ -1,0 +1,51 @@
+name: Apexti Toolbelt
+description: 1,500+ Web3 APIs via x402 MCP servers. Provides Web3 data and
+  infrastructure access for AI agents through x402 payment rails.
+source_url: https://apexti.com
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Apexti Toolbelt provides access to 1,500+ Web3 APIs through x402 MCP servers,
+  enabling AI agents to access blockchain and Web3 data via micropayments.
+
+
+  ## Features
+
+
+  - 1,500+ Web3 APIs
+
+  - Access via x402 MCP servers
+
+  - Web3 data and infrastructure for AI agents
+
+  - x402 payment settlement
+
+
+  ## Pricing
+
+
+  - Pay-per-call via x402 USDC
+
+
+  ## Deployment
+
+
+  Cloud-hosted
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - MCP servers
+brand: Apexti Toolbelt
+images:
+  - https://apexti.com/og.png
+updated_at: 2026-11-28 01:35

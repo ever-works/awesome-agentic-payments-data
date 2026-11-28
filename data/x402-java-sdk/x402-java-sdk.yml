@@ -1,0 +1,46 @@
+name: x402 Java SDK
+description: Official Java implementation for the x402 protocol. Provides JVM
+  services with client, server, and facilitator integration for x402 payments.
+source_url: https://github.com/x402-foundation/x402/tree/main/java
+category: Developer SDKs
+tags:
+  - open-source
+  - java
+  - sdk
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Official Java SDK for the x402 protocol from the x402 Foundation. Provides
+  Java implementation for JVM services to integrate x402 payments.
+
+
+  ## Key Features
+
+
+  - Official Java client for x402 payments
+
+  - Server-side payment verification helpers
+
+  - Facilitator integration utilities
+
+  - JVM service integration
+
+  - Part of the x402 Foundation monorepo
+
+
+  ## Deployment
+
+
+  Published as Maven/Gradle dependency, can be self-hosted.
+
+
+  ## License
+
+
+  Open source.
+brand: x402 Foundation
+brand_logo_url: https://www.x402.org/logo.svg
+updated_at: 2026-11-28 01:35

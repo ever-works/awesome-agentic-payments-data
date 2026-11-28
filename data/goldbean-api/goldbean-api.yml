@@ -1,0 +1,68 @@
+name: GoldBean
+description: "x402 Micropaid API Marketplace with 7 paid crypto/DeFi endpoints:
+  BTC price, gas forecast, market sentiment, DeFi insights, network health, MEV
+  tracking, and token risk. Pricing ranges from $0.01-$0.05 USDC per call on
+  Base. No API keys needed. Bazaar manifest available at
+  /.well-known/x402-bazaar. Open source on GitHub."
+source_url: https://goldbean-api.xyz
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  GoldBean is an x402 Micropaid API Marketplace offering crypto and DeFi data
+  endpoints for AI agents. It provides real-time market data without requiring
+  API keys, with payments handled via x402 USDC micropayments on Base.
+
+
+  ## Features
+
+
+  - 7 paid crypto/DeFi endpoints: BTC price, gas forecast, market sentiment,
+  DeFi insights, network health, MEV tracking, token risk
+
+  - Pricing: $0.01-$0.05 USDC per call on Base
+
+  - No API keys needed
+
+  - x402 Bazaar manifest at /.well-known/x402-bazaar
+
+  - Open source repository on GitHub
+
+
+  ## Pricing
+
+
+  - $0.01-$0.05 USDC per call on Base
+
+
+  ## License
+
+
+  Open source (see GitHub repository)
+
+
+  ## Deployment
+
+
+  Cloud-hosted at goldbean-api.xyz
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base mainnet USDC
+
+  - x402 Bazaar discovery
+brand: GoldBean
+brand_logo_url: https://goldbean-api.xyz/logo.svg
+images:
+  - https://goldbean-api.xyz/og.png
+updated_at: 2026-11-28 01:35

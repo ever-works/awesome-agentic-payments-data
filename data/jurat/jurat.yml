@@ -1,0 +1,59 @@
+name: jurat
+description: "Evidence infrastructure for AI agents. Notarized snapshots of any
+  public URL (ed25519-signed attestations, archived bytes, daily merkle roots,
+  verification free forever), sports finals with proof attached across 24
+  leagues, change watchers and scheduled wakeups for ephemeral agents, and two
+  tools for the x402 ecosystem: pre-flight runs 18 conformance checks on any
+  endpoint before you pay it, and conformance sweeps a whole service returning a
+  graded, ed25519-signed report. 10 paid endpoints at $0.005–$0.50 USDC on Base
+  via the CDP facilitator, 14 free forever."
+source_url: https://jurat.dev
+category: Agent Identity & Trust
+tags:
+  - x402
+  - evidence
+  - notarization
+  - conformance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  jurat provides evidence infrastructure for AI agents.
+
+
+  ## Features
+
+
+  - Notarized snapshots of any public URL (ed25519-signed attestations, archived
+  bytes, daily merkle roots, verification free forever)
+
+  - Sports finals with proof attached across 24 leagues incl. rugby and cricket
+
+  - Change watchers and scheduled wakeups for ephemeral agents
+
+  - Pre-flight: 18 conformance checks on any endpoint before payment
+
+  - Conformance sweeps a whole service returning a graded, ed25519-signed report
+
+  - Invalid input rejected with free 400 (buyer never pays for malformed
+  request)
+
+
+  ## Pricing
+
+
+  - 10 paid endpoints at $0.005–$0.50 USDC on Base via CDP facilitator
+
+  - 14 free forever
+
+  - No API keys, no signup
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: jurat
+images: []
+updated_at: 2026-11-28 01:35

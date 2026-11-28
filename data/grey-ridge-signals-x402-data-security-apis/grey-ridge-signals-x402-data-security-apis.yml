@@ -1,0 +1,54 @@
+name: Grey Ridge Signals — x402 Data & Security APIs
+description: "17 agent-native pay-per-call endpoints: blockchain queries
+  (balance, gas, chain-id, code, receipts, token balances, token security,
+  wallet info), crypto funding rates & prices, DeFi yields, domain enrichment,
+  tech-risk scoring, prediction market data, MCP scanning. $0.001–$0.05 USDC on
+  Base."
+source_url: https://x402-data-api.sigrunner.workers.dev
+category: Payment Facilitators
+tags:
+  - x402
+  - blockchain
+  - data
+  - security
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Grey Ridge Signals provides 17 agent-native pay-per-call endpoints for data
+  and security.
+
+
+  ## Features
+
+
+  - Blockchain queries (balance, gas, chain-id, code, receipts, token balances,
+  token security, wallet info)
+
+  - Crypto funding rates & prices
+
+  - DeFi yields
+
+  - Domain enrichment
+
+  - Tech-risk scoring
+
+  - Prediction market data
+
+  - MCP scanning
+
+
+  ## Pricing
+
+
+  - $0.001–$0.05 USDC on Base
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Grey Ridge Signals
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,39 @@
+name: cipher-x402-client
+description: Lightweight TypeScript/JavaScript x402 v2 client with zero runtime
+  dependencies, native fetch, and ESM + CJS dual build. Includes 34 tests with
+  89% coverage. Supports Node 18+ and browsers, with optional `ethers` peer
+  dependency for signing.
+source_url: https://github.com/cryptomotifs/cipher-x402-client
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - typescript
+markdown: |
+  # cipher-x402-client
+
+  ## Overview
+  Lightweight TypeScript/JavaScript x402 v2 client library.
+
+  ## Features
+  - Zero runtime dependencies
+  - Native fetch
+  - ESM + CJS dual build
+  - 34 tests, 89% coverage
+  - Node 18+ / browsers support
+  - Optional `ethers` peer dep for signing
+
+  ## Pricing
+  Free and open source.
+
+  ## License
+  MIT (implied by open-source nature)
+
+  ## Deployment
+  Client-side library, no server deployment required.
+
+  ## Integrations
+  - npm package: `cipher-x402-client`
+  - GitHub: https://github.com/cryptomotifs/cipher-x402-client
+brand: cryptomotifs
+updated_at: 2026-11-28 01:35

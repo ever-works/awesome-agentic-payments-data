@@ -1,0 +1,48 @@
+name: Harvey Intel
+description: Harvey Intel is an x402-paid MCP server for Solana token rug pull
+  detection (DrainBrain ML ensemble), trading signals, and social intelligence.
+  It offers 8 tools at $0.005–0.05 USDC on Solana.
+source_url: https://agents.rugslayer.com
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - Solana
+  - USDC
+  - rug-detection
+  - trading-signals
+markdown: >-
+  ## Overview
+
+
+  Harvey Intel is an x402-paid MCP server providing Solana token safety and
+  trading intelligence.
+
+
+  ## Features
+
+
+  - Solana token rug pull detection (DrainBrain ML ensemble)
+
+  - Trading signals
+
+  - Social intelligence
+
+  - 8 MCP tools
+
+  - Pricing: $0.005–0.05 USDC on Solana
+
+
+  ## Pricing
+
+
+  $0.005–0.05 USDC on Solana.
+
+
+  ## Deployment
+
+
+  Remote MCP at https://agents.rugslayer.com.
+brand: Harvey Intel
+images: []
+updated_at: 2026-11-28 01:35

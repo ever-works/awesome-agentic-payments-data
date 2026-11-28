@@ -1,0 +1,64 @@
+name: img402
+description: "Image hosting for AI agents. Upload an image, pay via x402, get a
+  public CDN-backed URL. Three tiers: free (1MB, 7-day retention), $0.01 USDC
+  (5MB, 1-year), $1 (5MB, permanent). USDC on Base and Solana via the Coinbase
+  CDP facilitator; indexed in the CDP Bazaar. No API keys or signup required."
+source_url: https://img402.dev
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - api
+  - ai-powered
+  - paid
+  - free-plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  img402 is image hosting for AI agents, where users upload an image, pay via
+  x402, and receive a public CDN-backed URL.
+
+
+  ## Features
+
+
+  - Image upload with x402 payment
+
+  - Public CDN-backed URL
+
+  - Three tiers:
+    - Free: 1MB, 7-day retention
+    - $0.01 USDC: 5MB, 1-year retention
+    - $1: 5MB, permanent retention
+  - USDC on Base and Solana via Coinbase CDP facilitator
+
+  - Indexed in CDP Bazaar
+
+  - No API keys, no signup
+
+  - Claude/agent skills available
+
+  - OpenAPI specification
+
+  - llms.txt
+
+
+  ## Pricing
+
+
+  - Free tier: 1MB, 7-day retention
+
+  - $0.01 USDC: 5MB, 1-year retention
+
+  - $1: 5MB, permanent retention
+
+
+  ## Deployment
+
+
+  Cloud-hosted on Base and Solana via x402 payment rail.
+brand: img402
+brand_logo_url: https://img402.dev/logo.svg
+images: []
+updated_at: 2026-11-28 01:35

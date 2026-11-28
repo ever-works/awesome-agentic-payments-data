@@ -1,0 +1,61 @@
+name: mondello.dev
+description: "Romy Mondello's blog on agent-era patterns: x402 endpoint design,
+  agent-discoverable surfaces (llms.txt, OpenAPI 3.1 with x-x402-payment
+  extensions, MCP), and consulting funnels for agent-native sites. Posts ship
+  with worked examples — the site itself runs 9 paid x402 endpoints on Base
+  mainnet with a 16-tool MCP server."
+source_url: https://mondello.dev
+category: Developer SDKs
+tags:
+  - MCP
+  - AI Powered
+markdown: >-
+  ## Overview
+
+
+  mondello.dev is Romy Mondello's blog on agent-era patterns covering x402
+  endpoint design, agent-discoverable surfaces, and consulting funnels for
+  agent-native sites.
+
+
+  ## Features
+
+
+  - x402 endpoint design
+
+  - Agent-discoverable surfaces (llms.txt, OpenAPI 3.1 with x-x402-payment
+  extensions, MCP)
+
+  - Consulting funnels for agent-native sites
+
+  - Worked examples with posts
+
+  - Site runs 9 paid x402 endpoints on Base mainnet
+
+  - 16-tool MCP server
+
+
+  ## Pricing
+
+
+  Paid x402 endpoints on Base mainnet.
+
+
+  ## Deployment
+
+
+  Cloud-hosted at mondello.dev
+
+
+  ## Links
+
+
+  - [llms.txt](https://mondello.dev/llms.txt)
+
+  - [OpenAPI](https://mondello.dev/openapi.json)
+
+  - [MCP](https://mondello.dev/api/mcp)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

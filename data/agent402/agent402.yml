@@ -1,0 +1,73 @@
+name: Agent402
+description: "500+ pay-per-call web tools + 100 skill packs for AI agents: live
+  web search & answers with citations, headless-browser rendering & screenshots,
+  PDF extraction & OCR, URL-to-markdown, live financial/crypto/macro data
+  (Yahoo, CoinGecko, FRED, ECB, World Bank), SEC EDGAR filings, DNS/TLS/WHOIS,
+  wallet-keyed durable memory, and 200+ pure-CPU utilities. $0.001–$0.05/call —
+  USDC on Base, Solana, Polygon, Arbitrum, Monad, Celo, Avalanche, Stellar,
+  Algorand, or USDG on Robinhood Chain (10 chains); 200+ pure-CPU tools also
+  free via proof-of-work. Open source (MIT), self-hostable, MCP-native."
+source_url: https://agent402.tools
+category: Protocols & Standards
+tags:
+  - open-source
+  - self-hosted
+  - x402
+  - mcp
+  - multi-chain
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Agent402 provides 500+ pay-per-call web tools + 100 skill packs for AI agents.
+
+
+  ## Features
+
+
+  - 500+ pay-per-call web tools
+
+  - 100 skill packs
+
+  - Live web search & answers with citations
+
+  - Headless-browser rendering & screenshots
+
+  - PDF extraction & OCR
+
+  - URL-to-markdown
+
+  - Live financial/crypto/macro data (Yahoo, CoinGecko, FRED, ECB, World Bank)
+
+  - SEC EDGAR filings
+
+  - DNS/TLS/WHOIS
+
+  - Wallet-keyed durable memory
+
+  - 200+ pure-CPU utilities
+
+
+  ## Pricing
+
+
+  - $0.001–$0.05 per call
+
+  - USDC on Base, Solana, Polygon, Arbitrum, Monad, Celo, Avalanche, Stellar,
+  Algorand, or USDG on Robinhood Chain (10 chains)
+
+  - 200+ pure-CPU tools free via proof-of-work
+
+  - Open source (MIT), self-hostable, MCP-native
+
+  - Runs an x402 Index + Smart Order Router
+
+
+  ## Deployment
+
+
+  Self-hostable, Cloud API
+brand: Agent402
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,30 @@
+name: Azeth Provider
+description: Hono middleware for gating endpoints behind x402 payments with
+  payment-agreement support for recurring agent-to-agent billing.
+source_url: https://github.com/azeth-protocol/provider
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - hono
+  - middleware
+markdown: |
+  # Azeth Provider
+
+  ## Overview
+  Hono middleware for gating endpoints behind x402 payments.
+
+  ## Features
+  - Payment-agreement support for recurring agent-to-agent billing
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Server-side Hono middleware.
+
+  ## Integrations
+  - npm package: `@azeth/provider`
+  - GitHub: https://github.com/azeth-protocol/provider
+brand: Azeth Protocol
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,48 @@
+name: gold-402
+description: Curated x402 directory by 24K Labs with 300+ handpicked entries
+  across facilitators, SDKs, MCP servers, APIs, and tools. Includes editorial
+  writeups and verified badges for production-confirmed services. Backed by a
+  29,000+ entry full catalog sourced from CDP Bazaar and Agentic.market.
+source_url: https://github.com/Haustorium12/gold-402
+category: Developer SDKs
+tags:
+  - open-source
+  - directory
+  - x402
+  - curated
+featured: false
+markdown: >-
+  ## Overview
+
+
+  gold-402 is a curated x402 directory by 24K Labs. It features 300+ handpicked
+  entries across facilitators, SDKs, MCP servers, APIs, and tools, with
+  editorial writeups and verified badges for production-confirmed services.
+
+
+  ## Key Features
+
+
+  - 300+ handpicked x402 entries across facilitators, SDKs, MCP servers, APIs,
+  and tools
+
+  - Editorial writeups for each entry
+
+  - Verified badges for production-confirmed services
+
+  - Backed by a 29,000+ entry full catalog sourced from CDP Bazaar and
+  Agentic.market
+
+
+  ## Deployment
+
+
+  GitHub repository, self-hostable.
+
+
+  ## License
+
+
+  Open source.
+brand: 24K Labs
+updated_at: 2026-11-28 01:35

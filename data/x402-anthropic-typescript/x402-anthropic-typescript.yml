@@ -1,0 +1,47 @@
+name: x402-anthropic-typescript
+description: TypeScript equivalent of x402-anthropic-python. Custom fetch
+  wrapper passed to @anthropic-ai/sdk for transparent x402 HTTP 402
+  pay-and-retry; ESM, fully typed, streaming-compatible.
+source_url: https://github.com/kinance/x402-anthropic-typescript
+category: Developer SDKs
+tags:
+  - open-source
+  - anthropic
+  - typescript
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402-anthropic-typescript is a TypeScript wrapper for transparent x402 HTTP
+  402 pay-and-retry with the Anthropic SDK. It uses a custom fetch wrapper
+  passed to @anthropic-ai/sdk.
+
+
+  ## Key Features
+
+
+  - TypeScript wrapper for Anthropic SDK
+
+  - Custom fetch wrapper passed to @anthropic-ai/sdk
+
+  - Transparent x402 HTTP 402 pay-and-retry
+
+  - ESM, fully typed
+
+  - Streaming-compatible
+
+
+  ## Deployment
+
+
+  Self-hostable from GitHub repository.
+
+
+  ## License
+
+
+  Open source.
+brand: kinance
+updated_at: 2026-11-28 01:35

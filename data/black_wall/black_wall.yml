@@ -1,0 +1,44 @@
+name: BLACK_WALL
+description: "Pre-signature payment-risk oracle for x402 agents: one call
+  returns GO / HOLD / STOP for paying a counterparty — from OFAC sanctions
+  screening, counterparty reputation, and price-anomaly — plus an
+  independently-verifiable Ed25519 signed receipt. Verdict only, never custody;
+  free under $10 at risk, x402-payable above."
+source_url: https://x402.blackwalltier.com
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+  - MCP
+featured: false
+markdown: |-
+  ## Overview
+
+  BLACK_WALL is a pre-signature payment-risk oracle for x402 agents.
+
+  ## Features
+
+  - One call returns GO / HOLD / STOP verdict for paying a counterparty
+  - OFAC sanctions screening
+  - Counterparty reputation check
+  - Price-anomaly detection
+  - Independently-verifiable Ed25519 signed receipt
+  - Verdict only, never custody
+  - Free under $10 at risk, x402-payable above
+
+  ## Integrations
+
+  - Remote MCP tool (`forecast_payment`)
+  - npm package (`blackwall-mcp`)
+  - MCP endpoint: https://mcp.blackwalltier.com
+  - Demo: https://check.blackwalltier.com/demo
+  - GitHub: https://github.com/bluetieroperations-create/blackwall-mcp
+
+  ## Pricing
+
+  Free under $10 at risk; x402-payable above that threshold.
+brand: BLACK_WALL
+images: []
+updated_at: 2026-11-28 01:35

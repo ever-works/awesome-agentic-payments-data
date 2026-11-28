@@ -1,0 +1,54 @@
+name: panevin-x402-api
+description: Payment-gated web content extraction and AI processing API on Base
+  mainnet with 8 endpoints for text extraction, link extraction, metadata,
+  markdown conversion, AI summarization, translation, and structured data
+  extraction. Charges $0.001–$0.008 USDC per call.
+source_url: https://api.panevin.net
+category: Developer SDKs
+tags:
+  - API
+  - AI-Powered
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  panevin-x402-api is a payment-gated web content extraction and AI processing
+  API on Base mainnet. It offers 8 endpoints for various web processing tasks
+  with x402 micropayments.
+
+
+  ## Features
+
+
+  - Text extraction
+
+  - Link extraction
+
+  - Metadata extraction
+
+  - Markdown conversion
+
+  - AI summarization
+
+  - Translation
+
+  - Structured data extraction
+
+  - x402 payment gate on Base mainnet
+
+
+  ## Pricing
+
+
+  $0.001–$0.008 USDC per call.
+
+
+  ## Discovery
+
+
+  https://api.panevin.net/.well-known/x402
+brand: panevin
+images: []
+updated_at: 2026-11-28 01:35

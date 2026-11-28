@@ -1,0 +1,39 @@
+name: Warden
+description: Pre-execution security for agents on Base. Guards a token,
+  transaction or address (honeypots, unlimited approvals, sanctions, rug
+  liquidity) → block/review/clear before an agent signs. Free MCP available via
+  `npx -y warden402-mcp`.
+source_url: https://warden402.xyz
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+  - MCP
+featured: false
+markdown: |-
+  ## Overview
+
+  Warden provides pre-execution security for agents on Base.
+
+  ## Features
+
+  - Guards tokens, transactions, and addresses
+  - Honeypot detection
+  - Unlimited approvals detection
+  - Sanctions screening
+  - Rug liquidity detection
+  - Block/review/clear actions before agent signs
+
+  ## Integrations
+
+  - Free MCP: `npx -y warden402-mcp`
+  - GitHub: https://github.com/sukrutkrdg/warden402.xyz
+
+  ## Pricing
+
+  Free MCP tool.
+brand: Warden
+images: []
+updated_at: 2026-11-28 01:35

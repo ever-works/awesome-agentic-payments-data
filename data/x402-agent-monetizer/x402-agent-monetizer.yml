@@ -1,0 +1,37 @@
+name: x402-agent-monetizer
+description: Drop-in `@paywall` decorator for FastAPI. One decorator gates any
+  endpoint behind USDC on Base. Includes a companion `Client` class (auto-pay +
+  retry), sync/async support, preserves FastAPI dependency injection via
+  `inspect.signature.replace()`. MIT, Python 3.10+, 3 passing tests.
+source_url: https://github.com/minhthai1995/x402-agent-monetizer
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - fastapi
+  - decorator
+markdown: |
+  # x402-agent-monetizer
+
+  ## Overview
+  Drop-in `@paywall` decorator for FastAPI.
+
+  ## Features
+  - `@paywall` decorator gates any endpoint behind USDC on Base
+  - Companion `Client` class (auto-pay + retry)
+  - Sync/async support
+  - Preserves FastAPI dependency injection via `inspect.signature.replace()`
+  - MIT license
+  - Python 3.10+
+  - 3 passing tests
+
+  ## Pricing
+  Free and open source (MIT).
+
+  ## Deployment
+  Server-side Python library.
+
+  ## Integrations
+  - GitHub: https://github.com/minhthai1995/x402-agent-monetizer
+brand: x402-agent-monetizer
+updated_at: 2026-11-28 01:35

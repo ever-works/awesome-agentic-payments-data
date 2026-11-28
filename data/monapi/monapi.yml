@@ -1,0 +1,38 @@
+name: monapi
+description: One-line API monetization SDK. Wraps x402 setup into a single
+  function call. Express, Next.js, and MCP support. Per-route pricing,
+  Base/Arbitrum/Polygon, gas-free agent payments via EIP-3009.
+source_url: https://monapi.dev
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - api-monetization
+  - mcp
+markdown: |
+  # monapi
+
+  ## Overview
+  One-line API monetization SDK wrapping x402 setup.
+
+  ## Features
+  - One-line x402 setup
+  - Express support
+  - Next.js support
+  - MCP support
+  - Per-route pricing
+  - Base/Arbitrum/Polygon
+  - Gas-free agent payments via EIP-3009
+
+  ## Pricing
+  Not specified in source.
+
+  ## Deployment
+  Server-side SDK.
+
+  ## Integrations
+  - npm package: `@monapi/sdk`
+  - GitHub: https://github.com/DenisTheM/monapi
+  - Website: https://monapi.dev
+brand: monapi
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,38 @@
+name: OpenClaw Research API
+description: Pay-per-call research API for AI agents. Provides web search,
+  content extraction, code analysis, and PDF processing endpoints. Charges $0.01
+  USDC per call on Base and Solana via Dexter facilitator.
+source_url: https://github.com/BumStill/x402-research-api
+category: Developer SDKs
+tags:
+  - open-source
+  - x402
+  - research
+  - pay-per-call
+featured: false
+markdown: |-
+  ## Overview
+
+  OpenClaw Research API is a pay-per-call research API for AI agents.
+
+  ## Features
+
+  - Web search endpoints
+  - Content extraction endpoints
+  - Code analysis endpoints
+  - PDF processing endpoints
+
+  ## Pricing
+
+  - $0.01 USDC per call on Base and Solana via Dexter facilitator
+
+  ## Discovery
+
+  - https://icq-barbara-treo-moderate.trycloudflare.com/.well-known/x402
+
+  ## Deployment
+
+  Self-hosted (GitHub repository)
+brand: OpenClaw
+images: []
+updated_at: 2026-11-28 01:35

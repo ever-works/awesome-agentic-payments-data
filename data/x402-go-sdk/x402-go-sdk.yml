@@ -1,0 +1,48 @@
+name: x402 Go SDK
+description: Official Go client/server, facilitator, and MCP package for the
+  x402 protocol. Provides Go implementation for integrating x402 payments into
+  Go applications.
+source_url: https://github.com/x402-foundation/x402/tree/main/go
+category: Developer SDKs
+tags:
+  - open-source
+  - go
+  - sdk
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Official Go SDK for the x402 protocol from the x402 Foundation. Provides
+  client, server, facilitator, and MCP package for integrating x402 payments
+  into Go applications.
+
+
+  ## Key Features
+
+
+  - Official Go client for x402 payments
+
+  - Server-side payment verification helpers
+
+  - Facilitator integration utilities
+
+  - MCP (Model Context Protocol) package
+
+  - Part of the x402 Foundation monorepo
+
+
+  ## Deployment
+
+
+  Published as Go module, can be self-hosted.
+
+
+  ## License
+
+
+  Open source.
+brand: x402 Foundation
+brand_logo_url: https://www.x402.org/logo.svg
+updated_at: 2026-11-28 01:35

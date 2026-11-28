@@ -1,0 +1,47 @@
+name: PROWL
+description: 47 real-world data feeds (prediction markets, economics, weather,
+  geopolitics, narrative, crypto) for AI agents, paid per-call via x402.
+  Includes MCP server for Claude and compatible agents.
+source_url: https://prowldata.dev
+category: Developer SDKs
+tags:
+  - API
+  - AI-Powered
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PROWL provides 47 real-world data feeds for AI agents covering prediction
+  markets, economics, weather, geopolitics, narrative, and crypto. Data is paid
+  per-call via x402 micropayments.
+
+
+  ## Features
+
+
+  - 47 real-world data feeds
+
+  - Prediction markets, economics, weather, geopolitics, narrative, crypto
+
+  - Paid per-call via x402
+
+  - MCP server for Claude and compatible agents
+
+
+  ## Pricing
+
+
+  Pay-per-call via x402 micropayments.
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - MCP server
+brand: PROWL
+images: []
+updated_at: 2026-11-28 01:35

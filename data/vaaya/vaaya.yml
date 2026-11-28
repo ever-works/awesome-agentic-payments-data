@@ -1,0 +1,60 @@
+name: Vaaya
+description: "Agent payment system as an MCP server: agents buy media/video
+  generation, product demo rendering, web search & scraping, deep research, lead
+  enrichment, code sandboxes, and browser automation pay-per-call over x402
+  (USDC on Base) or MPP — the payment is the auth, no API keys. Remote MCP at
+  https://vaaya.ai/mcp."
+source_url: https://vaaya.ai
+category: Payment Facilitators
+tags:
+  - x402
+  - MCP
+  - USDC
+  - pay-per-call
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Vaaya is an agent payment system delivered as an MCP server that enables
+  agents to purchase various services pay-per-call over x402.
+
+
+  ## Features
+
+
+  - Media/video generation
+
+  - Product demo rendering
+
+  - Web search & scraping
+
+  - Deep research
+
+  - Lead enrichment
+
+  - Code sandboxes
+
+  - Browser automation
+
+  - Pay-per-call over x402 (USDC on Base) or MPP
+
+  - Payment is the auth, no API keys
+
+  - Remote MCP at https://vaaya.ai/mcp
+
+  - npx -y @vaaya/mcp for stdio
+
+
+  ## Pricing
+
+
+  Pay-per-call via x402 on Base USDC; pricing varies by service.
+
+
+  ## Deployment
+
+
+  Remote MCP server and stdio installation via npm.
+brand: Vaaya
+updated_at: 2026-11-28 01:35

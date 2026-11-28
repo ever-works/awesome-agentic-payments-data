@@ -1,0 +1,48 @@
+name: x402 TypeScript SDKs
+description: Official TypeScript SDKs for the x402 protocol. Provides client,
+  server, facilitator, and MCP helpers for integrating x402 payments into
+  JavaScript/TypeScript applications.
+source_url: https://github.com/x402-foundation/x402/tree/main/typescript
+category: Developer SDKs
+tags:
+  - open-source
+  - typescript
+  - sdk
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Official TypeScript SDKs for the x402 protocol from the x402 Foundation. These
+  SDKs provide client, server, facilitator, and MCP helpers for integrating x402
+  payments into JavaScript and TypeScript applications.
+
+
+  ## Key Features
+
+
+  - Official TypeScript client for x402 payments
+
+  - Server-side payment verification helpers
+
+  - Facilitator integration utilities
+
+  - MCP (Model Context Protocol) helpers
+
+  - Part of the x402 Foundation monorepo
+
+
+  ## Deployment
+
+
+  Published as npm packages, can be self-hosted.
+
+
+  ## License
+
+
+  Open source.
+brand: x402 Foundation
+brand_logo_url: https://www.x402.org/logo.svg
+updated_at: 2026-11-28 01:35

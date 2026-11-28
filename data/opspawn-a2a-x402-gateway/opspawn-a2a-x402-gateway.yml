@@ -1,0 +1,53 @@
+name: OpSpawn A2A x402 Gateway
+description: Multi-chain Agent-to-Agent (A2A) gateway with x402 payments.
+  Supports Google A2A protocol with x402 payment integration across Base, SKALE,
+  and Arbitrum chains.
+source_url: https://github.com/opspawn/a2a-x402-gateway
+category: Protocols & Standards
+tags:
+  - open-source
+  - x402
+  - A2A
+  - multi-chain
+featured: false
+markdown: >-
+  ## Overview
+
+
+  OpSpawn A2A x402 Gateway is a multi-chain Agent-to-Agent gateway that
+  integrates x402 payments with the Google A2A protocol, supporting Base, SKALE,
+  and Arbitrum blockchains.
+
+
+  ## Features
+
+
+  - Multi-chain A2A gateway
+
+  - x402 payment integration
+
+  - Google A2A protocol support
+
+  - Base, SKALE, Arbitrum chain support
+
+  - Multi-chain agent commerce
+
+
+  ## Pricing
+
+
+  Pricing details not specified.
+
+
+  ## Deployment
+
+
+  Self-hosted.
+
+
+  ## Repository
+
+
+  https://github.com/opspawn/a2a-x402-gateway
+brand: OpSpawn
+updated_at: 2026-11-28 01:35

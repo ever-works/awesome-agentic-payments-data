@@ -1,0 +1,50 @@
+name: unlock-api
+description: Pay-per-unlock website fetcher. POST /unlock returns the rendered
+  body, screenshot, or full XHR capture through a stealth browser + residential
+  proxy. Worker only settles payment when the page passes the caller's
+  expect_status / expect_contains check; failed unlocks return 502 and are not
+  charged. $0.02 USDC per call on Base. No API key.
+source_url: https://unlock-api.lewis-6d8.workers.dev
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  unlock-api is a pay-per-unlock website fetcher that returns rendered body,
+  screenshots, or full XHR captures through a stealth browser and residential
+  proxy.
+
+
+  ## Features
+
+
+  - POST /unlock endpoint
+
+  - Rendered body, screenshot, or full XHR capture
+
+  - Stealth browser + residential proxy
+
+  - Conditional settlement: payment only when expect_status / expect_contains
+  checks pass
+
+  - Failed unlocks return 502 and are not charged
+
+  - No API key required
+
+
+  ## Pricing
+
+
+  $0.02 USDC per call on Base.
+
+
+  ## Deployment
+
+
+  Cloud-hosted on Cloudflare Workers.
+updated_at: 2026-11-28 01:35

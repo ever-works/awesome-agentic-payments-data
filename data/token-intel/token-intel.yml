@@ -1,0 +1,56 @@
+name: Token Intel
+description: "Solana token due-diligence for AI agents: one call fuses on-chain
+  safety signals (mint/freeze authorities, holder concentration, dev holdings)
+  with market data and rug indicators from three independent sources (Jupiter,
+  DexScreener, RugCheck incl. LP-lock depth), cross-checks the sources for
+  disagreement red flags, and returns a synthesized 0–100 risk verdict. $0.01
+  USDC per call on Base or Solana via the keyless PayAI facilitator."
+source_url: https://token-intel-x402.echolonius.deno.net
+category: Payment Facilitators
+tags:
+  - x402
+  - solana
+  - due-diligence
+  - rug-risk
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Token Intel provides Solana token due-diligence for AI agents.
+
+
+  ## Features
+
+
+  - One call fuses on-chain safety signals (mint/freeze authorities, holder
+  concentration, dev holdings)
+
+  - Market data and rug indicators from three independent sources (Jupiter,
+  DexScreener, RugCheck incl. LP-lock depth)
+
+  - Cross-checks sources for disagreement red flags
+
+  - Synthesized 0–100 risk verdict
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Base or Solana via the keyless PayAI facilitator
+
+  - No API keys, no signup
+
+  - Free demo route + free MCP demo tool
+
+  - MCP server is stateless (no session header) with in-band x402 payment
+  support
+
+
+  ## Deployment
+
+
+  Cloud API
+brand: Token Intel
+images: []
+updated_at: 2026-11-28 01:35

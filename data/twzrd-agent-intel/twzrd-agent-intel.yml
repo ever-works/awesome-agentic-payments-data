@@ -1,0 +1,56 @@
+name: TWZRD Agent Intel
+description: TWZRD Agent Intel is a Solana-native agent trust scoring service
+  over x402. It offers free preflight scores for any seller wallet (wash-trade +
+  sybil flags from x402 settlement history) and paid calls ($0.05 USDC, gas-less
+  co-sign) that return signed twzrd.receipt.v5 trust receipts verifiable
+  offline. It provides an MCP server with 17 tools.
+source_url: https://intel.twzrd.xyz
+category: Agent Identity & Trust
+tags:
+  - MCP
+  - x402
+  - Solana
+  - USDC
+  - trust-scoring
+  - reputation
+markdown: >-
+  ## Overview
+
+
+  TWZRD Agent Intel provides Solana-native agent trust scoring over x402
+  payments.
+
+
+  ## Features
+
+
+  - Solana-native agent trust scoring
+
+  - x402 payments
+
+  - Free preflight scores any seller wallet
+
+  - Wash-trade + sybil flags from x402 settlement history
+
+  - Paid calls: $0.05 USDC, gas-less co-sign
+
+  - Returns signed twzrd.receipt.v5 trust receipts verifiable offline
+
+  - MCP server with 17 tools
+
+  - Registry: xyz.twzrd.intel/twzrd-agent-intel
+
+
+  ## Pricing
+
+
+  Free preflight scores; paid calls $0.05 USDC on Solana.
+
+
+  ## Deployment
+
+
+  MCP server at https://intel.twzrd.xyz/mcp.
+brand: TWZRD
+images: []
+updated_at: 2026-11-28 01:35

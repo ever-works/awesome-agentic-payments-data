@@ -1,0 +1,55 @@
+name: Sentinel (Valeo)
+description: Enterprise audit & compliance layer for x402 payments. Provides
+  budget enforcement (per-call, hourly, daily), structured audit trails,
+  real-time dashboard, and public payment explorer. SDK available as
+  @x402sentinel/x402. Built by Valeo.
+source_url: https://sentinel.valeocash.com
+category: Monitoring
+tags:
+  - Enterprise
+  - API
+  - AI Powered
+markdown: >-
+  ## Overview
+
+
+  Sentinel is an enterprise audit & compliance layer for x402 payments built by
+  Valeo.
+
+
+  ## Features
+
+
+  - Budget enforcement (per-call, hourly, daily)
+
+  - Structured audit trails
+
+  - Real-time dashboard
+
+  - Public payment explorer
+
+  - SDK: @x402sentinel/x402
+
+
+  ## Pricing
+
+
+  Paid enterprise solution.
+
+
+  ## Deployment
+
+
+  Cloud-hosted at sentinel.valeocash.com
+
+
+  ## Links
+
+
+  - [SDK](https://npmjs.com/package/@x402sentinel/x402)
+
+  - [Valeo](https://valeocash.com)
+brand: Valeo
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

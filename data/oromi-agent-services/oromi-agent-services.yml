@@ -1,0 +1,47 @@
+name: Oromi Agent Services
+description: "25 pay-per-call endpoints for AI agents: Companies House lookups &
+  business-name availability checks, HM Land Registry property price trends &
+  sold prices by postcode, EPC ratings, current UK statutory rates (Bank Rate,
+  tax/NI/VAT thresholds, minimum wage), PDF & page text extraction, JSON Schema
+  validation, URL liveness, street-level crime context, food hygiene ratings,
+  email/domain/EU-VAT/IBAN verification, web extract & robots.txt checks, and
+  crypto market context. $0.002–$0.05 USDC on Base via CDP facilitator."
+source_url: https://agents.oromi.co.uk
+category: Payment Facilitators
+tags:
+  - x402
+  - uk
+  - companies-house
+  - land-registry
+featured: false
+markdown: |-
+  ## Overview
+
+  Oromi Agent Services provides 25 pay-per-call endpoints for AI agents.
+
+  ## Features
+
+  - Companies House lookups & business-name availability checks
+  - HM Land Registry property price trends & sold prices by postcode
+  - EPC ratings
+  - Current UK statutory rates (Bank Rate, tax/NI/VAT thresholds, minimum wage)
+  - PDF & page text extraction
+  - JSON Schema validation
+  - URL liveness
+  - Street-level crime context
+  - Food hygiene ratings
+  - Email/domain/EU-VAT/IBAN verification
+  - Web extract & robots.txt checks
+  - Crypto market context
+
+  ## Pricing
+
+  - $0.002–$0.05 USDC on Base via CDP facilitator
+  - No API keys, no signup
+
+  ## Deployment
+
+  Cloud API
+brand: Oromi
+images: []
+updated_at: 2026-11-28 01:35

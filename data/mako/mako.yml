@@ -1,0 +1,30 @@
+name: MAKO
+description: x402 trust layer (Verifier $0.25 + Pulse $0.02 + Pricing Index
+  $0.02 + Reputation Score $0.03) on Base. Live at mako.pollinateresearch.com.
+source_url: https://mako.pollinateresearch.com
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Trust
+  - x402
+  - Base
+featured: false
+markdown: |-
+  ## Overview
+
+  MAKO is an x402 trust layer on Base.
+
+  ## Features
+
+  - Verifier: $0.25
+  - Pulse: $0.02
+  - Pricing Index: $0.02
+  - Reputation Score: $0.03
+
+  ## Pricing
+
+  Pay-per-call via x402 USDC on Base.
+brand: MAKO
+images: []
+updated_at: 2026-11-28 01:35

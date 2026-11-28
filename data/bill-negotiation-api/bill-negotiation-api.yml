@@ -1,0 +1,49 @@
+name: bill-negotiation-api
+description: Voice-agent that dials ISP / cell / insurance retention lines and
+  negotiates a lower bill. POST /negotiate returns the call transcript and the
+  booked saving. Flat $20 USDC per attempt on Base. No subscription.
+source_url: https://bill-negotiation-api.lewis-6d8.workers.dev
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  bill-negotiation-api is a voice-agent service that dials ISP, cell, and
+  insurance retention lines to negotiate lower bills on behalf of users.
+
+
+  ## Features
+
+
+  - POST /negotiate endpoint
+
+  - Voice-agent dials retention lines
+
+  - Returns call transcript
+
+  - Returns booked saving amount
+
+  - ISP / cell / insurance support
+
+  - Flat fee per attempt
+
+  - No subscription
+
+
+  ## Pricing
+
+
+  Flat $20 USDC per attempt on Base.
+
+
+  ## Deployment
+
+
+  Cloud-hosted on Cloudflare Workers.
+updated_at: 2026-11-28 01:35

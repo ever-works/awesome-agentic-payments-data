@@ -1,0 +1,45 @@
+name: Sanctions Screening API
+description: An OFAC, EU, and UN Security Council sanctions screening API for AI
+  agents with 26,800+ sanctioned entities, fuzzy name matching, and
+  word-boundary filtering. Supports name screening or search with source
+  filtering. Priced at $0.01 USDC per call on Base.
+source_url: https://sanctions.hugen.tokyo
+category: Agent Identity & Trust
+tags:
+  - x402
+  - API
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Sanctions Screening API provides OFAC, EU, and UN Security Council sanctions
+  screening for AI agents, covering over 26,800 sanctioned entities.
+
+
+  ## Pricing
+
+
+  - $0.01 USDC per call on Base
+
+
+  ## Features
+
+
+  - 26,800+ sanctioned entities
+
+  - Fuzzy name matching
+
+  - Word-boundary filtering
+
+  - Screen names or search with source filtering
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+updated_at: 2026-11-28 01:35

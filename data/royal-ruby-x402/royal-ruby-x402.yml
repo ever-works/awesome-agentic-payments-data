@@ -1,0 +1,52 @@
+name: Royal Ruby x402
+description: US consumer-rights law citation lookup (FCRA, FDCPA, TILA, state
+  UDAP statutes, debt-collection rules, credit-reporting timelines).
+  Information-only, no legal advice. Useful for paralegals, journalists,
+  dispute-letter drafting bots, and consumer-rights AI agents. $0.05 USDC per
+  call on Base mainnet.
+source_url: https://royal-ruby-x402.fly.dev
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - legal
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Royal Ruby x402 is a US consumer-rights law citation lookup API covering FCRA,
+  FDCPA, TILA, state UDAP statutes, debt-collection rules, and credit-reporting
+  timelines.
+
+
+  ## Features
+
+
+  - FCRA citations
+
+  - FDCPA citations
+
+  - TILA citations
+
+  - State UDAP statutes
+
+  - Debt-collection rules
+
+  - Credit-reporting timelines
+
+  - Information-only, no legal advice
+
+
+  ## Pricing
+
+
+  $0.05 USDC per call on Base mainnet.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API. Source: https://github.com/bshelby88/royal-ruby-x402
+updated_at: 2026-11-28 01:35

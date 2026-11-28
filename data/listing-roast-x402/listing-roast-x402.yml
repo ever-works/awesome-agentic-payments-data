@@ -1,0 +1,44 @@
+name: Listing Roast x402
+description: "Paid x402 API for builders launching agent-facing services:
+  listing scores, full roasts, and Bazaar discovery audits for stale pricing,
+  direct 402 metadata, and search visibility on Base USDC."
+source_url: https://listing-roast-x402-service-production.up.railway.app
+category: Payment Facilitators
+tags:
+  - Paid
+  - API
+  - AI-Powered
+markdown: >-
+  ## Overview
+
+
+  Listing Roast x402 is a paid x402 API service for builders launching
+  agent-facing services on Base USDC.
+
+
+  ## Features
+
+
+  - Listing scores
+
+  - Full roasts
+
+  - Bazaar discovery audit for stale pricing
+
+  - Direct 402 metadata
+
+  - Search visibility analysis
+
+
+  ## Pricing
+
+
+  - $0.001 per listing score
+
+  - $0.01 per full roast
+
+  - $0.01 per Bazaar discovery audit
+
+  - All payments in USDC on Base mainnet
+brand: Listing Roast x402
+updated_at: 2026-11-28 01:35

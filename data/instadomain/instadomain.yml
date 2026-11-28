@@ -1,0 +1,47 @@
+name: InstaDomain
+description: InstaDomain is an MCP server for domain registration that accepts
+  x402 payments (USDC on Base). AI agents can search, check availability, and
+  buy domains autonomously without human payment intervention.
+source_url: https://instadomain.fly.dev
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - domain-registration
+markdown: >-
+  ## Overview
+
+
+  InstaDomain is an MCP server for autonomous domain registration with x402
+  payment support.
+
+
+  ## Features
+
+
+  - Domain registration via MCP
+
+  - x402 payments (USDC on Base)
+
+  - Domain search
+
+  - Availability check
+
+  - Autonomous purchase without human intervention
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  MCP server (GitHub repository).
+brand: InstaDomain
+images: []
+updated_at: 2026-11-28 01:35

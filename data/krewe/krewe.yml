@@ -1,0 +1,68 @@
+name: krewe
+description: "Decentralized AI inference network on Base where each /v2/predict
+  call is fanned out to 3 independent miner nodes and 2-of-3 byte-equal
+  consensus is required before the result settles. Offers 4 pay-per-call
+  endpoints: text.structure, text.embed, web.scrape, and text.complete.
+  Settlement via EIP-3009 transferWithAuthorization, gas paid by the
+  orchestrator and recovered from the payment. No API keys or signup required."
+source_url: https://www.krewe.world
+category: Developer SDKs
+tags:
+  - x402
+  - api
+  - ai-powered
+  - paid
+  - blockchain
+featured: false
+markdown: >-
+  ## Overview
+
+
+  krewe is a decentralized AI inference network on Base that uses 2-of-3
+  byte-equal consensus across 3 independent miner nodes before results settle.
+
+
+  ## Features
+
+
+  - /v2/predict endpoint fanned out to 3 independent miner nodes
+
+  - 2-of-3 byte-equal consensus required before settlement
+
+  - 4 pay-per-call endpoints:
+    - text.structure ($0.005): entity/email/date extraction
+    - text.embed ($0.01): sentence embeddings
+    - web.scrape ($0.02): fetch + clean URL payload
+    - text.complete ($0.05): quantized SLM completion via Qwen2.5-0.5B-Instruct
+  - Settlement via EIP-3009 transferWithAuthorization
+
+  - Gas paid by the orchestrator (~$0.001 on Base) and recovered from the
+  payment
+
+  - No API keys, no signup
+
+  - Live consensus events stream at /v2/live WebSocket
+
+
+  ## Pricing
+
+
+  - text.structure: $0.005 per call
+
+  - text.embed: $0.01 per call
+
+  - web.scrape: $0.02 per call
+
+  - text.complete: $0.05 per call
+
+
+  ## Deployment
+
+
+  Cloud-hosted on Base mainnet via x402 payment rail. SDK, orchestrator, and
+  miner repositories available on GitHub.
+brand: krewe
+brand_logo_url: https://www.krewe.world/logo.svg
+images:
+  - https://www.krewe.world/dashboard.png
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,24 @@
+name: viem
+description: TypeScript library used for signing payments.
+source_url: https://viem.sh/
+category: Developer SDKs
+tags:
+  - typescript
+  - ethereum
+  - signing
+markdown: |
+  # viem
+
+  ## Overview
+  TypeScript library used for signing payments in x402 integrations.
+
+  ## Pricing
+  Free and open source.
+
+  ## Deployment
+  Client-side library.
+
+  ## Integrations
+  - Website: https://viem.sh/
+brand: viem
+updated_at: 2026-11-28 01:35

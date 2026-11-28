@@ -1,0 +1,50 @@
+name: EntRoute MCP
+description: EntRoute MCP discovers and calls 350+ verified x402 API endpoints
+  across 110+ capabilities. It provides natural language intent discovery,
+  quality ranking (success rate, latency, price), and automatic x402 payments.
+  Accessible via npx @entroute/mcp-server.
+source_url: https://www.npmjs.com/package/@entroute/mcp-server
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - discovery
+  - payments
+  - USDC
+markdown: >-
+  ## Overview
+
+
+  EntRoute MCP is an MCP server for discovering and calling verified x402 API
+  endpoints.
+
+
+  ## Features
+
+
+  - 350+ verified x402 API endpoints
+
+  - 110+ capabilities
+
+  - Natural language intent discovery
+
+  - Quality ranking (success rate, latency, price)
+
+  - Automatic x402 payments
+
+  - Usage: `npx @entroute/mcp-server`
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  npm package (MCP server).
+brand: EntRoute
+images: []
+updated_at: 2026-11-28 01:35

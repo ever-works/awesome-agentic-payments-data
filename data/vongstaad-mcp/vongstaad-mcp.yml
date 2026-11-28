@@ -1,0 +1,43 @@
+name: Vongstaad MCP
+description: Vongstaad MCP is quant signal infrastructure for AI agents.
+  Discovery is available at vongstaad.com/.well-known/x402.json, indicating
+  x402-payable access to quantitative trading signals.
+source_url: https://github.com/VGSTAAD/vongstaad-mcp
+category: Developer SDKs
+tags:
+  - x402
+  - MCP
+  - quant
+  - trading-signals
+  - crypto
+markdown: >-
+  ## Overview
+
+
+  Vongstaad MCP provides quant signal infrastructure accessible via x402
+  payments.
+
+
+  ## Features
+
+
+  - Quant signal infrastructure
+
+  - x402 discovery at vongstaad.com/.well-known/x402.json
+
+  - MCP server interface
+
+
+  ## Pricing
+
+
+  Not specified.
+
+
+  ## Deployment
+
+
+  MCP server (deployment details not specified).
+brand: Vongstaad
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,47 @@
+name: Zyte
+description: Web scraping with x402 payments. Provides scraping infrastructure
+  for AI agents with x402 micropayment settlement.
+source_url: https://www.zyte.com
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Zyte is a web scraping platform that supports x402 payments, enabling AI
+  agents to pay for web scraping services via micropayments.
+
+
+  ## Features
+
+
+  - Web scraping with x402 payments
+
+  - Scraping infrastructure for AI agents
+
+  - x402 micropayment settlement
+
+
+  ## Pricing
+
+
+  - Pay-per-use via x402
+
+
+  ## Deployment
+
+
+  Cloud-hosted at zyte.com
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+brand: Zyte
+images:
+  - https://www.zyte.com/og.png
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,41 @@
+name: PolicyLayer
+description: Non-custodial spending controls for AI agents with crypto wallets.
+  Enforces daily spending limits, per-transaction caps, recipient whitelists,
+  and rate limiting without holding private keys.
+source_url: https://policylayer.com
+category: Agent Identity & Trust
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - Security
+  - x402
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PolicyLayer provides non-custodial spending controls for AI agents with crypto
+  wallets.
+
+
+  ## Features
+
+
+  - Daily spending limits
+
+  - Per-transaction caps
+
+  - Recipient whitelists
+
+  - Rate limiting
+
+  - Non-custodial (does not hold private keys)
+
+
+  ## Pricing
+
+
+  Pay-per-call via x402.
+brand: PolicyLayer
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,58 @@
+name: Base Token Safety Scanner
+description: Free API that analyzes Base chain ERC-20 tokens for rug pull risks,
+  honeypots, ownership issues, and security flags. Returns risk score with
+  detailed flag breakdown. Built for AI agents and DeFi traders.
+source_url: https://base-token-scanner.onrender.com
+category: Agent Identity & Trust
+tags:
+  - Open Source
+  - AI Powered
+  - Free Plan
+markdown: >-
+  ## Overview
+
+
+  Base Token Safety Scanner is a free API that analyzes Base chain ERC-20 tokens
+  for security risks.
+
+
+  ## Features
+
+
+  - Analyzes Base chain ERC-20 tokens
+
+  - Rug pull risk detection
+
+  - Honeypot detection
+
+  - Ownership issue detection
+
+  - Security flag analysis
+
+  - Risk score with detailed flag breakdown
+
+  - Built for AI agents and DeFi traders
+
+
+  ## Pricing
+
+
+  Free API.
+
+
+  ## Deployment
+
+
+  Cloud-hosted at base-token-scanner.onrender.com
+
+
+  ## Links
+
+
+  - [GitHub](https://github.com/0xVarius/base-token-scanner)
+
+  - [Guide](https://base-token-scanner.onrender.com/guide)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 01:35

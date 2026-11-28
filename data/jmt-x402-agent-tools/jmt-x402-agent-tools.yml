@@ -1,0 +1,38 @@
+name: JMT x402 Agent Tools
+description: "25 paid x402 endpoints on Base mainnet: web search, AI
+  summarization, deep analysis, research reports, crypto/stock data, SEC filing
+  analysis, company intelligence, news briefing, sentiment analysis, macro
+  dashboard. $0.001-$0.15/call USDC. Local LLM-powered (zero cloud tokens)."
+source_url: https://jmt-x402-proxy.jmthomasofficial.workers.dev
+category: Payment Facilitators
+tags:
+  - AI-Powered
+  - Pay Per Call
+  - x402
+  - Base
+featured: false
+markdown: |-
+  ## Overview
+
+  JMT x402 Agent Tools provides 25 paid x402 endpoints on Base mainnet.
+
+  ## Features
+
+  - Web search
+  - AI summarization
+  - Deep analysis
+  - Research reports
+  - Crypto/stock data
+  - SEC filing analysis
+  - Company intelligence
+  - News briefing
+  - Sentiment analysis
+  - Macro dashboard
+  - Local LLM-powered (zero cloud tokens)
+
+  ## Pricing
+
+  $0.001-$0.15/call USDC via x402 on Base mainnet.
+brand: JMT
+images: []
+updated_at: 2026-11-28 01:35

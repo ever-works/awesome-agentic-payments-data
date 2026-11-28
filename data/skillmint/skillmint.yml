@@ -1,0 +1,49 @@
+name: SkillMint
+description: Pay-per-call AI skills marketplace with 51 skills across 7
+  categories (dev tools, creative design, research, writing, docs). Charges
+  $0.01–$0.50 USDC per call on Base with no API keys or subscriptions.
+source_url: https://skillmint.sagasu.art
+category: Developer SDKs
+tags:
+  - API
+  - AI-Powered
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SkillMint is a pay-per-call AI skills marketplace with 51 skills across 7
+  categories including dev tools, creative design, research, writing, and docs.
+  No API keys or subscriptions are required.
+
+
+  ## Features
+
+
+  - 51 skills across 7 categories
+
+  - Dev tools, creative design, research, writing, docs
+
+  - Pay-per-call pricing
+
+  - No API keys
+
+  - No subscriptions
+
+  - x402 micropayments on Base
+
+
+  ## Pricing
+
+
+  $0.01–$0.50 USDC per call on Base.
+
+
+  ## Repository
+
+
+  https://github.com/s87343472/skillmint
+brand: SkillMint
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,59 @@
+name: Obol
+description: An AI code generation service via x402 where users pay $5 USDC on
+  Base per call. Obol forks a GitHub repo, generates production-ready code, and
+  opens a PR. It offers 7 endpoints for Next.js site cloning, Farcaster mini
+  apps, OpenAPI + Hono servers, Vitest tests, MDX docs, GitHub Actions CI/CD,
+  and TypeScript refactoring. Includes A2A agent card and OpenAPI discovery
+  built-in.
+source_url: https://obol.sh
+category: Developer SDKs
+tags:
+  - x402
+  - API
+  - Paid
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Obol is an AI code generation service that operates via x402 micropayments on
+  Base. It forks a user's GitHub repository, generates production-ready code,
+  and opens a pull request.
+
+
+  ## Pricing
+
+
+  - $5 USDC per call on Base
+
+
+  ## Features
+
+
+  - AI code generation via x402
+
+  - Forks GitHub repo and opens PR
+
+  - 7 endpoints: Next.js site cloning, Farcaster mini apps, OpenAPI + Hono
+  servers, Vitest tests, MDX docs, GitHub Actions CI/CD, TypeScript refactoring
+
+  - A2A agent card + OpenAPI discovery built-in
+
+
+  ## Integrations
+
+
+  - USDC on Base for micropayments
+
+  - x402 payment enforcement
+
+  - GitHub
+
+
+  ## API Endpoint
+
+
+  https://api.obol.sh
+brand: Obol
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,64 @@
+name: x402agent.no
+description: Norway's AI agent API gateway — 7 live services, 23 endpoints
+  covering Norwegian company registers (500K+ companies from
+  Brønnøysundregistrene), SEO backlinks with Domain Rating, weather forecasts
+  (MET Norway), 3,785 statistical tables (SSB), property/address data
+  (Kartverket), IP search (Patentstyret), and public transport (Entur).
+  $0.005–$0.10 USDC per query on Base via Coinbase CDP facilitator. No API keys
+  or accounts required.
+source_url: https://x402agent.no
+category: Agentic Checkout APIs
+tags:
+  - x402
+  - api
+  - ai-powered
+  - paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  x402agent.no is Norway's AI agent API gateway with 7 live services and 23
+  endpoints covering Norwegian public data sources.
+
+
+  ## Features
+
+
+  - Norwegian company registers: 500K+ companies from Brønnøysundregistrene
+
+  - SEO backlinks with Domain Rating
+
+  - Weather forecasts from MET Norway
+
+  - 3,785 statistical tables from SSB
+
+  - Property/address data from Kartverket
+
+  - IP search from Patentstyret
+
+  - Public transport data from Entur
+
+  - $0.005–$0.10 USDC per query on Base via Coinbase CDP facilitator
+
+  - No API keys, no accounts
+
+  - services.json catalog
+
+  - llms.txt for agent discovery
+
+
+  ## Pricing
+
+
+  - $0.005–$0.10 USDC per query on Base
+
+
+  ## Deployment
+
+
+  Cloud-hosted on Base mainnet via x402 payment rail.
+brand: x402agent.no
+brand_logo_url: https://x402agent.no/logo.svg
+images: []
+updated_at: 2026-11-28 01:35

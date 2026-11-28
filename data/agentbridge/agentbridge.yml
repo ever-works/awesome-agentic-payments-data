@@ -1,0 +1,44 @@
+name: AgentBridge
+description: Pay-per-fetch gateway for Chinese web content (Xiaohongshu, Zhihu,
+  etc.). Returns clean markdown, settled in USDC on Base via x402.
+source_url: https://github.com/tianzizhiming-svg/agentbridge
+category: Agentic Checkout APIs
+tags:
+  - open-source
+  - x402
+  - gateway
+  - github
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AgentBridge is a pay-per-fetch gateway for Chinese web content (Xiaohongshu,
+  Zhihu, etc.). It returns clean markdown content, settled in USDC on Base via
+  x402.
+
+
+  ## Key Features
+
+
+  - Pay-per-fetch gateway for Chinese web content
+
+  - Supports Xiaohongshu, Zhihu, and other Chinese platforms
+
+  - Returns clean markdown
+
+  - Settled in USDC on Base via x402
+
+
+  ## Deployment
+
+
+  Self-hostable from GitHub repository.
+
+
+  ## License
+
+
+  Open source.
+brand: AgentBridge
+updated_at: 2026-11-28 01:35

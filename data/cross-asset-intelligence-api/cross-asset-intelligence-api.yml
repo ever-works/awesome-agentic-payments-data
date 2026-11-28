@@ -1,0 +1,65 @@
+name: Cross-Asset Intelligence API
+description: "AI-powered cross-market financial analysis (crypto × traditional
+  finance). 10 x402-paid endpoints on Base covering BTC-equity correlation, risk
+  scores, token safety, macro reports, crypto news, and daily briefings. Two
+  tiers: quick ($0.001-$0.002) and insight ($0.03-$0.06) USDC. Powered by Claude
+  Haiku."
+source_url: https://x402.bankr.bot/0x98ee945dfa6bb8e9ed9f9b6ae56eb82bcc82f0aa/
+category: Agentic Checkout APIs
+tags:
+  - api
+  - paid
+  - ai-powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cross-Asset Intelligence API provides AI-powered financial analysis bridging
+  crypto and traditional markets. It offers 10 x402-paid endpoints on Base with
+  two pricing tiers, powered by Claude Haiku.
+
+
+  ## Features
+
+
+  - AI-powered cross-market financial analysis (crypto × traditional finance)
+
+  - 10 x402-paid endpoints on Base
+
+  - BTC-equity correlation, risk scores, token safety
+
+  - Macro reports, crypto news, daily briefings
+
+  - Two tiers: quick ($0.001-$0.002) and insight ($0.03-$0.06) USDC
+
+  - Powered by Claude Haiku
+
+
+  ## Pricing
+
+
+  - Quick tier: $0.001-$0.002 USDC per call
+
+  - Insight tier: $0.03-$0.06 USDC per call
+
+
+  ## Deployment
+
+
+  Cloud-hosted at x402.bankr.bot
+
+
+  ## Integrations
+
+
+  - x402 payment protocol
+
+  - Base mainnet USDC
+
+  - Claude Haiku
+brand: Cross-Asset Intelligence API
+brand_logo_url: https://x402.bankr.bot/logo.svg
+images:
+  - https://x402.bankr.bot/og.png
+updated_at: 2026-11-28 01:35

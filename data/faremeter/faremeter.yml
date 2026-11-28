@@ -1,0 +1,45 @@
+name: Faremeter
+description: TypeScript facilitator, middleware, and examples for x402 payments.
+  Community project providing facilitator implementation and middleware for x402
+  payment flows.
+source_url: https://github.com/faremeter/faremeter
+category: Payment Facilitators
+tags:
+  - open-source
+  - typescript
+  - x402
+  - facilitator
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Faremeter is a TypeScript facilitator, middleware, and examples project for
+  x402 payments. It provides facilitator implementation and middleware for x402
+  payment flows.
+
+
+  ## Key Features
+
+
+  - TypeScript facilitator for x402 payments
+
+  - Middleware for x402 payment flows
+
+  - Example implementations
+
+  - Community-driven open source project
+
+
+  ## Deployment
+
+
+  Self-hostable from GitHub repository.
+
+
+  ## License
+
+
+  Open source.
+brand: Faremeter
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,65 @@
+name: TensorFeed MCP
+description: TensorFeed MCP is an MCP server for real-time AI industry
+  intelligence. It offers 6 free tools (AI news from 15+ sources, service
+  status, model pricing, today summary, agent activity) plus 13 paid premium
+  tools (routing recommendations, news search, history series, cost projection,
+  provider deep-dive, model comparison, agents directory, what's new brief,
+  webhook watches). Welcome bonus of 50 free credits on first wallet payment.
+  Pay-per-call in USDC on Base mainnet, no accounts. Already in the official MCP
+  registry as ai.tensorfeed/mcp-server (DNS-verified tensorfeed.ai).
+source_url: https://www.npmjs.com/package/@tensorfeed/mcp-server
+category: Developer SDKs
+tags:
+  - MCP
+  - x402
+  - USDC
+  - Base
+  - AI-intelligence
+  - pay-per-call
+markdown: >-
+  ## Overview
+
+
+  TensorFeed MCP is an MCP server providing real-time AI industry intelligence
+  for AI agents.
+
+
+  ## Features
+
+
+  - 6 free tools: AI news from 15+ sources, service status, model pricing, today
+  summary, agent activity
+
+  - 13 paid premium tools: routing recommendations, news search, history series,
+  cost projection, provider deep-dive, model comparison, agents directory,
+  what's new brief, webhook watches
+
+  - Daily/weekly digest tier
+
+  - Welcome bonus: 50 free credits on first wallet payment
+
+  - Pay-per-call in USDC on Base mainnet
+
+  - No accounts required
+
+  - Official MCP registry: ai.tensorfeed/mcp-server (DNS-verified tensorfeed.ai)
+
+  - Usage: `npx -y @tensorfeed/mcp-server`
+
+  - x402 V2 discovery at /.well-known/x402
+
+
+  ## Pricing
+
+
+  $0.02 USDC per credit on Base, volume discounts at $5/$30/$200.
+
+
+  ## Deployment
+
+
+  npm package (MCP server); docs at
+  https://tensorfeed.ai/developers/agent-payments.
+brand: TensorFeed
+images: []
+updated_at: 2026-11-28 01:35

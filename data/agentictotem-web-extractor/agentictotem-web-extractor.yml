@@ -1,0 +1,43 @@
+name: AgenticTotem Web Extractor
+description: Web content extraction API that sends URLs plus a JSON Schema and
+  returns clean, structured data. Powered by AI, paid per use with no keys or
+  accounts required.
+source_url: https://agentictotem.com/docs/web-extractor
+category: Developer SDKs
+tags:
+  - API
+  - AI-Powered
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AgenticTotem Web Extractor sends URLs plus a JSON Schema and returns clean,
+  structured data back. It is powered by AI and paid per use — no keys, no
+  accounts required.
+
+
+  ## Features
+
+
+  - Send URLs + JSON Schema
+
+  - Returns clean, structured data
+
+  - AI-powered extraction
+
+  - Paid per use
+
+  - No keys, no accounts
+
+  - x402 payment integration
+
+
+  ## Integration
+
+
+  MCP server at https://agentictotem.com/mcp
+brand: AgenticTotem
+images: []
+updated_at: 2026-11-28 01:35

@@ -1,0 +1,57 @@
+name: Vercel acp-handler
+description: Official ACP handler for Vercel, written in TypeScript. Implements
+  the Agentic Commerce Protocol for serverless deployment on Vercel's platform.
+source_url: https://github.com/vercel/acp-handler
+category: Developer SDKs
+tags:
+  - open-source
+  - typescript
+  - vercel
+featured: false
+markdown: >
+  ## Overview
+
+
+  Vercel acp-handler is an official ACP handler from Vercel. It implements the
+  Agentic Commerce Protocol in TypeScript for deployment on Vercel's serverless
+  platform.
+
+
+  ## Features
+
+
+  - ACP protocol handler
+
+  - TypeScript implementation
+
+  - Official Vercel project
+
+  - Serverless deployment
+
+
+  ## Specification
+
+
+  - Type: Handler
+
+  - Protocols: ACP
+
+  - Language: TypeScript
+
+  - Maintainer: Vercel (official)
+
+
+  ## Pricing
+
+
+  Open source (MIT license). Vercel platform pricing applies for hosting.
+
+
+  ## Deployment
+
+
+  Cloud (Vercel) or self-hosted.
+brand: Vercel
+brand_logo_url: https://vercel.com/favicon.ico
+images: []
+updated_at: 2026-11-28 01:35

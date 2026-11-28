@@ -1,0 +1,52 @@
+name: Vault Pro x402
+description: "Obsidian project/agent scaffolder. Returns a complete markdown
+  document (frontmatter + Goal + Success criteria + Decomposition table + Hermes
+  coordination notes) fitted to the Vault Pro template structure. Two routes:
+  scaffold-project and scaffold-agent. $0.05 USDC per call on Base mainnet."
+source_url: https://vault-pro-x402.fly.dev
+category: Payment Facilitators
+tags:
+  - API
+  - Paid
+  - x402
+  - AI-Powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Vault Pro x402 is an Obsidian project and agent scaffolder that returns a
+  complete markdown document fitted to the Vault Pro template structure.
+
+
+  ## Features
+
+
+  - Complete markdown document output
+
+  - Frontmatter
+
+  - Goal definition
+
+  - Success criteria
+
+  - Decomposition table
+
+  - Hermes coordination notes
+
+  - Two routes: scaffold-project and scaffold-agent
+
+  - Useful for AI orchestrators registering new specialized agents
+
+
+  ## Pricing
+
+
+  $0.05 USDC per call on Base mainnet.
+
+
+  ## Deployment
+
+
+  Cloud-hosted API. Source: https://github.com/bshelby88/vault-pro-x402
+updated_at: 2026-11-28 01:35
