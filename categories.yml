@@ -1,12 +1,68 @@
 - id: protocols-and-standards
-  name: "Protocols & Standards"
+  name: Protocols & Standards
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="6"
+    y1="10" x2="18" y2="10"/><line x1="8" y1="14" x2="16" y2="14"/><line x1="10"
+    y1="18" x2="14" y2="18"/></svg>
 - id: agent-wallets
-  name: "Agent Wallets"
+  name: Agent Wallets
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><rect x="7" y="9" width="10" height="8"
+    rx="1"/><line x1="9" y1="13" x2="15" y2="13"/><circle cx="12" cy="6"
+    r="1.5"/><path d="M11 5 L12 4 L13 5"/></svg>
 - id: payment-facilitators
-  name: "Payment Facilitators"
+  name: Payment Facilitators
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17
+    5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
 - id: agentic-checkout-apis
-  name: "Agentic Checkout APIs"
+  name: Agentic Checkout APIs
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0
+    0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42
+    0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5"
+    fill="currentColor"/></svg>
 - id: agent-identity-and-trust
-  name: "Agent Identity & Trust"
+  name: Agent Identity & Trust
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><path d="M12 1 L3 5 L3 13 L12 20 L21 13 L21 5
+    Z"/><polyline points="9 12 12 15 16 10"/></svg>
 - id: developer-sdks
-  name: "Developer SDKs"
+  name: Developer SDKs
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><rect x="4" y="4" width="16" height="16"
+    rx="2"/><path d="M9 8l-2 2 2 2M15 8l2 2-2 2"/></svg>
+- id: agent-identity-trust
+  name: Agent Identity & Trust
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><path d="M12 2L2 7L12 14L22 7Z"/><polyline points="8
+    12 11 15 16 10"/></svg>
+- id: monitoring
+  name: Monitoring
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35
+    8.36a.5.5 0 0 1-.96 0L9.68 3.18a.5.5 0 0 0-.96 0l-2.35 8.36A2 2 0 0 1 4.44
+    13H2"/></svg>
+- id: protocols-standards
+  name: Protocols & Standards
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="6"
+    y1="10" x2="18" y2="10"/><line x1="8" y1="14" x2="16" y2="14"/><line x1="10"
+    y1="18" x2="14" y2="18"/></svg>
+- id: multi-agent-orchestration
+  name: Multi Agent Orchestration
+  icon_svg: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+    stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21
+    16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1
+    1.73z"/><path d="M12 22V12"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="m7.5
+    4.27 9 5.15"/></svg>

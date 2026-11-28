@@ -1,14 +1,73 @@
-- url: "https://raw.githubusercontent.com/xpaysh/awesome-x402/HEAD/README.md"
-  title: "GitHub list — xpaysh/awesome-x402 (305★)"
-- url: "https://raw.githubusercontent.com/Merit-Systems/awesome-agentic-commerce/HEAD/README.md"
-  title: "GitHub list — Merit-Systems/awesome-agentic-commerce (153★)"
-- url: "https://raw.githubusercontent.com/xpaysh/awesome-agentic-commerce/HEAD/README.md"
-  title: "GitHub list — xpaysh/awesome-agentic-commerce (85★)"
-- url: "https://www.x402.org/"
-  title: "x402.org — x402"
-- url: "https://ap2-protocol.org/"
-  title: "ap2-protocol.org — AP2 - Agent Payments Protocol Documentation"
-- url: "https://www.agenticcommerce.dev/"
-  title: "agenticcommerce.dev — Agentic Commerce Protocol"
-- url: "https://github.com/topics/x402"
-  title: "GitHub topic — `x402` (4,738 repos)"
+- url: https://ap2-protocol.org/
+  normalized_url: https://ap2-protocol.org/
+  first_seen_at: 2026-11-28T01:31:27.091Z
+  last_attempted_at: 2026-11-28T01:31:27.091Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://ap2-protocol.org/"
+- url: https://github.com/topics/x402
+  title: GitHub topic — `x402` (4,738 repos)
+  normalized_url: https://github.com/topics/x402
+- url: https://raw.githubusercontent.com/Merit-Systems/awesome-agentic-commerce/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/Merit-Systems/awesome-agentic-commerce/HEAD/README.md
+  first_seen_at: 2026-11-28T01:28:14.374Z
+  last_attempted_at: 2026-11-28T01:28:14.374Z
+  last_success_at: 2026-11-28T01:28:14.374Z
+  status: success
+  items_created: 28
+  pipeline: agent-pipeline
+- url: https://raw.githubusercontent.com/xpaysh/awesome-agentic-commerce/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/xpaysh/awesome-agentic-commerce/HEAD/README.md
+  first_seen_at: 2026-11-28T01:30:38.104Z
+  last_attempted_at: 2026-11-28T01:30:38.104Z
+  last_success_at: 2026-11-28T01:30:38.104Z
+  status: success
+  items_created: 18
+  pipeline: agent-pipeline
+- url: https://raw.githubusercontent.com/xpaysh/awesome-x402/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/xpaysh/awesome-x402/HEAD/README.md
+  first_seen_at: 2026-11-28T01:21:05.392Z
+  last_attempted_at: 2026-11-28T01:21:05.392Z
+  last_success_at: 2026-11-28T01:21:05.392Z
+  status: success
+  items_created: 633
+  pipeline: agent-pipeline
+- url: https://skyfire.xyz/getting-started-with-skyfire
+  normalized_url: https://skyfire.xyz/getting-started-with-skyfire
+  first_seen_at: 2026-11-28T01:32:18.819Z
+  last_attempted_at: 2026-11-28T01:32:18.819Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://skyfire.xyz/getting-started-with-skyfire"
+- url: https://www.agenticcommerce.dev/
+  normalized_url: https://www.agenticcommerce.dev/
+  first_seen_at: 2026-11-28T01:31:49.808Z
+  last_attempted_at: 2026-11-28T01:31:49.808Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.agenticcommerce.dev/"
+- url: https://www.skyfireai.com
+  normalized_url: https://www.skyfireai.com/
+  first_seen_at: 2026-11-28T01:32:55.436Z
+  last_attempted_at: 2026-11-28T01:32:55.436Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.skyfireai.com"
+- url: https://www.x402.org/
+  normalized_url: https://www.x402.org/
+  first_seen_at: 2026-11-28T01:30:52.467Z
+  last_attempted_at: 2026-11-28T01:30:52.467Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.x402.org/"

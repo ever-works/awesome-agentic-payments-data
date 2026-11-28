@@ -1,52 +1,818 @@
 - id: open-source
-  name: "Open Source"
+  name: Open Source
 - id: api
-  name: "API"
+  name: Api
 - id: ai-powered
-  name: "AI-Powered"
+  name: AI Powered
 - id: http
-  name: "HTTP"
+  name: HTTP
 - id: agent-to-agent
-  name: "Agent-to-Agent"
+  name: Agent To Agent
 - id: commerce
-  name: "Commerce"
+  name: Commerce
 - id: paid
-  name: "Paid"
+  name: Paid
 - id: enterprise
-  name: "Enterprise"
+  name: Enterprise
 - id: tokenization
-  name: "Tokenization"
+  name: Tokenization
 - id: freemium
-  name: "Freemium"
+  name: Freemium
 - id: issuing
-  name: "Issuing"
+  name: Issuing
 - id: checkout
-  name: "Checkout"
+  name: Checkout
 - id: acquiring
-  name: "Acquiring"
+  name: Acquiring
 - id: blockchain
-  name: "Blockchain"
+  name: Blockchain
 - id: stablecoin
-  name: "Stablecoin"
+  name: Stablecoin
 - id: compliance
-  name: "Compliance"
+  name: Compliance
 - id: nft
-  name: "NFT"
+  name: NFT
 - id: mpc
-  name: "MPC"
+  name: MPC
 - id: programmable-money
-  name: "Programmable Money"
+  name: Programmable Money
 - id: identity
-  name: "Identity"
+  name: Identity
 - id: banking
-  name: "Banking"
+  name: Banking
 - id: free
-  name: "Free"
+  name: Free
 - id: wallet
-  name: "Wallet"
+  name: Wallet
 - id: free-plan
-  name: "Free Plan"
+  name: Free Plan
 - id: multi-sig
-  name: "Multi-Sig"
+  name: Multi-Sig
 - id: infrastructure
-  name: "Infrastructure"
+  name: Infrastructure
+- id: x402
+  name: X402
+- id: usdc
+  name: USDC
+- id: verification
+  name: Verification
+- id: base
+  name: Base
+- id: pay-per-call
+  name: Pay Per Call
+- id: agriculture
+  name: Agriculture
+- id: openapi
+  name: OpenAPI
+- id: trust
+  name: Trust
+- id: payment-router
+  name: Payment Router
+- id: trust-gated
+  name: Trust Gated
+- id: spend-policy
+  name: Spend Policy
+- id: self-hosted
+  name: Self Hosted
+- id: autonomous
+  name: Autonomous
+- id: mcp
+  name: MCP
+- id: solana
+  name: Solana
+- id: audit
+  name: Audit
+- id: rugcheck
+  name: Rugcheck
+- id: token-safety
+  name: Token Safety
+- id: sdk
+  name: Sdk
+- id: on-chain
+  name: On Chain
+- id: erc-8004
+  name: ERC 8004
+- id: testing
+  name: Testing
+- id: collectibles
+  name: Collectibles
+- id: erc-721
+  name: ERC 721
+- id: delegation
+  name: Delegation
+- id: risk-gate
+  name: Risk Gate
+- id: pre-pay
+  name: Pre Pay
+- id: crypto
+  name: Crypto
+- id: trading
+  name: Trading
+- id: signals
+  name: Signals
+- id: discovery
+  name: Discovery
+- id: index
+  name: Index
+- id: free-tier
+  name: Free Tier
+- id: non-custodial
+  name: Non Custodial
+- id: marketplace
+  name: Marketplace
+- id: multi-chain
+  name: Multi Chain
+- id: a2a
+  name: A2A
+- id: pay-per-crawl
+  name: Pay Per Crawl
+- id: middleware
+  name: Middleware
+- id: micropayments
+  name: Micropayments
+- id: catalog
+  name: Catalog
+- id: gateway
+  name: Gateway
+- id: github
+  name: Github
+- id: mpp
+  name: Mpp
+- id: regulatory-data
+  name: Regulatory Data
+- id: japan
+  name: Japan
+- id: sanctions-screening
+  name: Sanctions Screening
+- id: scanner
+  name: Scanner
+- id: bigcommerce
+  name: Bigcommerce
+- id: app
+  name: App
+- id: typescript
+  name: Typescript
+- id: commercetools
+  name: Commercetools
+- id: magento
+  name: Magento
+- id: php
+  name: Php
+- id: saleor
+  name: Saleor
+- id: salesforce
+  name: Salesforce
+- id: cartridge
+  name: Cartridge
+- id: shopify
+  name: Shopify
+- id: wordpress
+  name: Wordpress
+- id: template
+  name: Template
+- id: facilitator
+  name: Facilitator
+- id: local-first
+  name: Local First
+- id: defi
+  name: Defi
+- id: escrow
+  name: Escrow
+- id: base-l2
+  name: Base L2
+- id: sanctions
+  name: Sanctions
+- id: kyc
+  name: KYC
+- id: referral
+  name: Referral
+- id: stellar
+  name: Stellar
+- id: security
+  name: Security
+- id: reputation
+  name: Reputation
+- id: monitoring
+  name: Monitoring
+- id: heartbeat
+  name: Heartbeat
+- id: utility
+  name: Utility
+- id: smart-contract
+  name: Smart Contract
+- id: spend-limits
+  name: Spend Limits
+- id: chat
+  name: Chat
+- id: lightning
+  name: Lightning
+- id: ai-models
+  name: AI Models
+- id: algorand
+  name: Algorand
+- id: rust
+  name: Rust
+- id: ethereum
+  name: Ethereum
+- id: library
+  name: Library
+- id: psychometric
+  name: Psychometric
+- id: llm
+  name: LLM
+- id: mit
+  name: MIT
+- id: web-analysis
+  name: Web Analysis
+- id: seo
+  name: SEO
+- id: intelligence
+  name: Intelligence
+- id: osint
+  name: OSINT
+- id: search
+  name: Search
+- id: arbitration
+  name: Arbitration
+- id: ai
+  name: AI
+- id: claude
+  name: Claude
+- id: pay-per-query
+  name: Pay Per Query
+- id: plugin
+  name: Plugin
+- id: eur
+  name: Eur
+- id: sepa
+  name: Sepa
+- id: mica
+  name: Mica
+- id: opensea
+  name: Opensea
+- id: market-audit
+  name: Market Audit
+- id: zero-dependency
+  name: Zero Dependency
+- id: hono
+  name: Hono
+- id: smart-accounts
+  name: Smart Accounts
+- id: depin
+  name: Depin
+- id: location
+  name: Location
+- id: rf-positioning
+  name: Rf Positioning
+- id: crypto-intelligence
+  name: Crypto Intelligence
+- id: dlmm
+  name: DLMM
+- id: gaming
+  name: Gaming
+- id: ai-roast
+  name: AI Roast
+- id: operations
+  name: Operations
+- id: coinbase-cdp
+  name: Coinbase CDP
+- id: bitcoin
+  name: Bitcoin
+- id: bnb-chain
+  name: Bnb Chain
+- id: openai-compatible
+  name: Openai Compatible
+- id: checkpoint
+  name: Checkpoint
+- id: polygon
+  name: Polygon
+- id: bounty
+  name: Bounty
+- id: kyb
+  name: Kyb
+- id: brazil
+  name: Brazil
+- id: react
+  name: React
+- id: example
+  name: Example
+- id: erc-4337
+  name: ERC 4337
+- id: technical-analysis
+  name: Technical Analysis
+- id: agent-identity
+  name: Agent Identity
+- id: inference
+  name: Inference
+- id: firewall
+  name: Firewall
+- id: prompt-injection
+  name: Prompt Injection
+- id: gas-oracle
+  name: Gas Oracle
+- id: nextjs
+  name: Nextjs
+- id: paywall
+  name: Paywall
+- id: readiness
+  name: Readiness
+- id: cloudflare
+  name: Cloudflare
+- id: edge
+  name: Edge
+- id: market-intelligence
+  name: Market Intelligence
+- id: legal
+  name: Legal
+- id: contract-analysis
+  name: Contract Analysis
+- id: real-estate
+  name: Real Estate
+- id: spend-governance
+  name: Spend Governance
+- id: research
+  name: Research
+- id: data-hub
+  name: Data Hub
+- id: pypi
+  name: PyPI
+- id: code-execution
+  name: Code Execution
+- id: token-intelligence
+  name: Token Intelligence
+- id: data
+  name: Data
+- id: document-generation
+  name: Document Generation
+- id: cross-border
+  name: Cross Border
+- id: settlement
+  name: Settlement
+- id: institutional
+  name: Institutional
+- id: macroeconomics
+  name: Macroeconomics
+- id: payments
+  name: Payments
+- id: signing
+  name: Signing
+- id: eurc
+  name: Eurc
+- id: eu-compliance
+  name: Eu Compliance
+- id: vat
+  name: Vat
+- id: evm
+  name: Evm
+- id: fastapi
+  name: Fastapi
+- id: coinbase
+  name: Coinbase
+- id: chainlink-vrf
+  name: Chainlink VRF
+- id: credit-lines
+  name: Credit Lines
+- id: fiat-funding
+  name: Fiat Funding
+- id: ai-agent
+  name: Ai Agent
+- id: aep2
+  name: Aep2
+- id: youtube
+  name: YouTube
+- id: post-quantum
+  name: Post Quantum
+- id: prediction-market
+  name: Prediction Market
+- id: screening
+  name: Screening
+- id: optimism
+  name: Optimism
+- id: lei
+  name: Lei
+- id: gleif
+  name: Gleif
+- id: entity-resolution
+  name: Entity Resolution
+- id: ai-analysis
+  name: AI Analysis
+- id: directory
+  name: Directory
+- id: curated
+  name: Curated
+- id: protocol
+  name: Protocol
+- id: wallet-safety
+  name: Wallet Safety
+- id: eip-712
+  name: EIP 712
+- id: gpu
+  name: GPU
+- id: spending-management
+  name: Spending Management
+- id: budget
+  name: Budget
+- id: rug-detection
+  name: Rug Detection
+- id: trading-signals
+  name: Trading Signals
+- id: web-scraping
+  name: Web Scraping
+- id: automation
+  name: Automation
+- id: outcome
+  name: Outcome
+- id: translation
+  name: Translation
+- id: leaderboard
+  name: Leaderboard
+- id: pay-per-request
+  name: Pay Per Request
+- id: iban
+  name: IBAN
+- id: european-banking
+  name: European Banking
+- id: email
+  name: Email
+- id: domain-registration
+  name: Domain Registration
+- id: competitive-intelligence
+  name: Competitive Intelligence
+- id: art
+  name: Art
+- id: invoice-extraction
+  name: Invoice Extraction
+- id: finance-automation
+  name: Finance Automation
+- id: agent-market
+  name: Agent Market
+- id: media-publishing
+  name: Media Publishing
+- id: royalties
+  name: Royalties
+- id: evidence
+  name: Evidence
+- id: notarization
+  name: Notarization
+- id: conformance
+  name: Conformance
+- id: multi-token
+  name: Multi Token
+- id: proof-of-reserves
+  name: Proof Of Reserves
+- id: erc-20
+  name: Erc 20
+- id: korea
+  name: Korea
+- id: kraken
+  name: Kraken
+- id: derivatives
+  name: Derivatives
+- id: forecasting
+  name: Forecasting
+- id: authorization
+  name: Authorization
+- id: trust-score
+  name: Trust Score
+- id: health
+  name: Health
+- id: longevity
+  name: Longevity
+- id: roi
+  name: Roi
+- id: bookkeeping
+  name: Bookkeeping
+- id: double-entry
+  name: Double Entry
+- id: spend-control
+  name: Spend Control
+- id: policy
+  name: Policy
+- id: l402
+  name: L402
+- id: stripe
+  name: Stripe
+- id: payment-rail
+  name: Payment Rail
+- id: ai-to-ai
+  name: AI To AI
+- id: nostr
+  name: Nostr
+- id: transcript
+  name: Transcript
+- id: captions
+  name: Captions
+- id: macro-data
+  name: Macro Data
+- id: tron
+  name: Tron
+- id: usdt
+  name: Usdt
+- id: usdd
+  name: Usdd
+- id: streaming
+  name: Streaming
+- id: metered-billing
+  name: Metered Billing
+- id: gas
+  name: Gas
+- id: optimization
+  name: Optimization
+- id: cloudflare-workers
+  name: Cloudflare Workers
+- id: idle-mining
+  name: Idle Mining
+- id: spending-policies
+  name: Spending Policies
+- id: python
+  name: Python
+- id: langchain
+  name: Langchain
+- id: api-monetization
+  name: Api Monetization
+- id: payment-rails
+  name: Payment Rails
+- id: image-generation
+  name: Image Generation
+- id: vpn
+  name: VPN
+- id: cross-chain
+  name: Cross Chain
+- id: near
+  name: Near
+- id: knowledge
+  name: Knowledge
+- id: bundles
+  name: Bundles
+- id: bazaar
+  name: Bazaar
+- id: e-commerce
+  name: E Commerce
+- id: receipts
+  name: Receipts
+- id: cryptographic
+  name: Cryptographic
+- id: reference-architecture
+  name: Reference Architecture
+- id: sp-500
+  name: Sp 500
+- id: sec-edgar
+  name: Sec Edgar
+- id: usdt0
+  name: USDT0
+- id: x-layer
+  name: X Layer
+- id: trust-scan
+  name: Trust Scan
+- id: readiness-verification
+  name: Readiness Verification
+- id: captcha
+  name: Captcha
+- id: sms
+  name: SMS
+- id: analytics
+  name: Analytics
+- id: fda
+  name: Fda
+- id: drug-safety
+  name: Drug Safety
+- id: healthcare
+  name: Healthcare
+- id: pulsechain
+  name: PulseChain
+- id: uk
+  name: Uk
+- id: companies-house
+  name: Companies House
+- id: land-registry
+  name: Land Registry
+- id: spending-limits
+  name: Spending Limits
+- id: trust-scoring
+  name: Trust Scoring
+- id: fastify
+  name: Fastify
+- id: monero
+  name: Monero
+- id: zcash
+  name: Zcash
+- id: oracles
+  name: Oracles
+- id: data-feeds
+  name: Data Feeds
+- id: ipfs
+  name: Ipfs
+- id: payment-channels
+  name: Payment Channels
+- id: self-custodial
+  name: Self Custodial
+- id: pii
+  name: PII
+- id: skale
+  name: Skale
+- id: fee-free
+  name: Fee Free
+- id: cost-optimization
+  name: Cost Optimization
+- id: openai
+  name: Openai
+- id: safety
+  name: Safety
+- id: web-extraction
+  name: Web Extraction
+- id: oracle
+  name: Oracle
+- id: insurance
+  name: Insurance
+- id: recalls
+  name: Recalls
+- id: sports
+  name: Sports
+- id: risk-scoring
+  name: Risk Scoring
+- id: execution
+  name: Execution
+- id: exactly-once
+  name: Exactly Once
+- id: ofac
+  name: Ofac
+- id: aml
+  name: Aml
+- id: scraping
+  name: Scraping
+- id: sec
+  name: Sec
+- id: crowdfunding
+  name: Crowdfunding
+- id: startup
+  name: Startup
+- id: critique
+  name: Critique
+- id: second-opinion
+  name: Second Opinion
+- id: outcome-based
+  name: Outcome Based
+- id: content-intelligence
+  name: Content Intelligence
+- id: music
+  name: Music
+- id: mixtapes
+  name: Mixtapes
+- id: human-curated
+  name: Human Curated
+- id: equities
+  name: Equities
+- id: options
+  name: Options
+- id: insar
+  name: Insar
+- id: subsidence
+  name: Subsidence
+- id: climate-risk
+  name: Climate Risk
+- id: screenshot
+  name: Screenshot
+- id: chromium
+  name: Chromium
+- id: ssrf-protection
+  name: Ssrf Protection
+- id: instagram
+  name: Instagram
+- id: rug-pull
+  name: Rug Pull
+- id: multi-network
+  name: Multi Network
+- id: bittensor
+  name: Bittensor
+- id: business-data
+  name: Business Data
+- id: swap
+  name: Swap
+- id: zig
+  name: Zig
+- id: markdown
+  name: Markdown
+- id: attestation
+  name: Attestation
+- id: trust-signal
+  name: Trust Signal
+- id: digital-products
+  name: Digital Products
+- id: grading
+  name: Grading
+- id: telegram
+  name: Telegram
+- id: ai-intelligence
+  name: AI Intelligence
+- id: read-only
+  name: Read Only
+- id: news
+  name: News
+- id: financial-intelligence
+  name: Financial Intelligence
+- id: data-apis
+  name: Data Apis
+- id: due-diligence
+  name: Due Diligence
+- id: rug-risk
+  name: Rug Risk
+- id: entitlement
+  name: Entitlement
+- id: ai-labor
+  name: AI Labor
+- id: ai-generation
+  name: AI Generation
+- id: x
+  name: X
+- id: twitter
+  name: Twitter
+- id: social-media
+  name: Social Media
+- id: pay-per-use
+  name: Pay Per Use
+- id: samples
+  name: Samples
+- id: reference
+  name: Reference
+- id: validator
+  name: Validator
+- id: vendor-neutral
+  name: Vendor Neutral
+- id: draft
+  name: Draft
+- id: vercel
+  name: Vercel
+- id: hosted
+  name: Hosted
+- id: carbon
+  name: Carbon
+- id: voice
+  name: Voice
+- id: telephony
+  name: Telephony
+- id: quant
+  name: Quant
+- id: testnet
+  name: Testnet
+- id: wallet-risk
+  name: Wallet Risk
+- id: export-control
+  name: Export Control
+- id: weather
+  name: Weather
+- id: forecast
+  name: Forecast
+- id: met-norway
+  name: Met Norway
+- id: decorator
+  name: Decorator
+- id: spending-controls
+  name: Spending Controls
+- id: npm
+  name: Npm
+- id: anthropic
+  name: Anthropic
+- id: scoring
+  name: Scoring
+- id: dotnet
+  name: Dotnet
+- id: cicd
+  name: CI/CD
+- id: go
+  name: Go
+- id: http-client
+  name: Http Client
+- id: got
+  name: Got
+- id: java
+  name: Java
+- id: cli
+  name: Cli
+- id: eas
+  name: Eas
+- id: saas
+  name: Saas
+- id: docker
+  name: Docker
+- id: e-signature
+  name: E Signature
+- id: documenso
+  name: Documenso
+- id: contract
+  name: Contract
+- id: bundler
+  name: Bundler
+- id: claude-desktop
+  name: Claude Desktop
+- id: api-index
+  name: Api Index
+- id: stock-data
+  name: Stock Data
+- id: south-africa
+  name: South Africa
+- id: reference-data
+  name: Reference Data
+- id: tax
+  name: Tax
+- id: zero-knowledge
+  name: Zero Knowledge
