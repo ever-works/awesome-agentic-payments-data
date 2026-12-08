@@ -1,0 +1,46 @@
+name: IMBA Wallet Agent API & MCP
+description: Prepaid spend-only agent commerce API (OpenAPI 3.0.3, Ed25519) and MIT-licensed MCP servers for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
+source_url: https://api-docs.imbawallet.com/agent
+category: Agent Wallets
+tags:
+  - api
+  - mcp
+  - open-source
+  - ai-powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  IMBA Wallet Agent API & MCP enables autonomous AI agents to issue 3-D Secure
+  virtual Visa/Mastercard cards (Apple Pay & Google Pay compatible), activate
+  150+ country Travel eSIMs, and purchase ~20,000 global digital gift cards
+  inside strict prepaid spend limits with zero crypto-withdrawal endpoints.
+
+
+  ## Features
+
+
+  - Keyless hosted Streamable HTTP docs MCP (https://imbawallet.com/mcp/docs)
+
+  - Ed25519-signed prepaid spend-only MCP (https://imbawallet.com/mcp/spend)
+
+  - Zero crypto-withdrawal endpoints by design
+
+  - OpenAPI 3.0.3 (https://imbawallet.com/openapi/agent.json) and MIT Agent Skill
+
+
+  ## Pricing
+
+
+  - Free keyless docs MCP and OpenAPI discovery; prepaid spend balances funded via USDT, TON, or BTC
+
+
+  ## Deployment
+
+
+  Cloud-hosted at imbawallet.com and MIT open source at https://github.com/IMBAwallet/agent-mcp
+brand: IMBA Wallet
+images:
+  - https://imbawallet.com/assets/imba_wallet_logo.png
+updated_at: 2026-12-08 19:00
