@@ -1,0 +1,14 @@
+name: korean-romanize
+description: Korean Hangul to Revised Romanization of Korean (2000) for addresses, place names, menus and signage, as a free HTTP API, a remote MCP server and an x402 pay-per-call endpoint (0.002 USDC per call on Base). MIT-licensed code.
+source_url: https://korean-romanize.pages.dev/home
+category: Developer SDKs
+tags:
+  - x402
+  - MCP
+  - Base
+  - Open Source
+  - Free
+featured: false
+brand: korean-romanize
+markdown: "## Overview\n\nkorean-romanize converts Korean (Hangul) text such as addresses, place names, menus and signage to the official Revised Romanization of Korean (2000). It runs on Cloudflare Pages as a free HTTP API, a remote MCP server and an x402 pay-per-call endpoint, so an AI agent can call it with or without paying per request.\n\n## Features\n\n- Free HTTP API: `POST https://korean-romanize.pages.dev/` with `{\"task\":\"<Korean text>\"}`\n- Remote MCP server (Streamable HTTP, no API key) with one tool, `romanize`\n- x402 v2 paid endpoint `/x402/romanize`, exact scheme on Base USDC\n- x402 discovery document at `/.well-known/x402`\n- Rule-based: liaison, nasal assimilation, coda neutralization and road-name suffixes (-ro, -gil, -daero)\n\n## Pricing\n\nThe HTTP API and MCP server are free with no sign-up. The x402 endpoint costs 0.002 USDC per call on Base. The code is open source under the MIT license.\n\n## Links\n\n- Website: <https://korean-romanize.pages.dev/home>\n- Remote MCP: <https://korean-romanize.pages.dev/mcp>\n- x402 discovery: <https://korean-romanize.pages.dev/.well-known/x402>\n- Source code: <https://github.com/GeunwooH/korean-romanize>\n"
+updated_at: "2026-12-17 22:06"
