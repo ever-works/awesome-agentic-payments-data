@@ -1,6 +1,6 @@
 ## Overview
 
-Sipiteno agent pre-checks are pay-per-call checks an AI agent runs before it acts or pays: EU VAT number validation (VIES), IBAN validation, OFAC sanctions name screening, x402 seller preflight and trust checks, and a transaction/signature guard. No account, no API key and no subscription. Operated by Sipiteno Ltd.
+Sipiteno agent pre-checks are pay-per-call checks an AI agent runs before it acts or pays: EU VAT number validation (VIES), IBAN validation, OFAC sanctions name screening, x402 seller preflight and trust checks, and a transaction/signature guard. No account, no API key and no subscription. Operated by Sipiteno Ltd in Larnaca, Cyprus. The same MCP server also lists Sipiteno's other paid tools.
 
 ## Features
 
@@ -17,6 +17,8 @@ Pay per call via x402 (USDC on Base), from $0.005 for IBAN and sanctions checks.
 
 ## Links
 
-- Catalog: <https://sipiteno.com/x402-catalog>
+- Payee checks (VAT, IBAN, sanctions): <https://sipiteno.com/agent-payee-checks>
+- x402 Pay Preflight: <https://sipiteno.com/x402-tools/preflight>
+- Tx Guard: <https://sipiteno.com/x402-tools/tx-guard>
 - MCP server: <https://sipiteno.com/mcp>
 - Setup: <https://sipiteno.com/connect>
