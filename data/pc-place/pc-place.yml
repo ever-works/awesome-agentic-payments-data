@@ -1,0 +1,14 @@
+name: PC Place
+description: Always-on Linux cloud computers (full VMs with a desktop and Chrome) that an AI agent can pay for itself over MPP. POST /v1/credit answers 402 with a Stripe Shared Payment Token challenge (card or Link); paid, it returns a prepaid account's API token, and PCs bill by the minute from the credit (8 GB RAM is $15/month at most).
+source_url: https://pc.place
+category: Agentic Checkout APIs
+tags:
+  - API
+  - Paid
+  - MPP
+  - Stripe
+  - Pay Per Use
+featured: false
+brand: PC Place
+markdown: "## Overview\n\nPC Place rents always-on Linux cloud computers to AI agents: full KVM virtual machines with a desktop and Chrome, SSH, and an API to run commands and move files. An agent can pay for its own PC over MPP (Machine Payments Protocol): `POST https://api.pc.place/v1/credit` answers `402` with a `Payment` challenge (`method=\"stripe\"`, `intent=\"charge\"`), the agent pays it with a card or Link through a Stripe Shared Payment Token, and gets back the API token of a new prepaid account. No card page, signup or person is needed. PCs then bill by the minute from the credit.\n\n## Features\n\n- MPP `402` challenge on `POST /v1/credit`; a retry with the same credential never charges twice\n- Pay with a card or Link (Stripe Shared Payment Token), e.g. `npx @stripe/link-cli mpp pay https://api.pc.place/v1/credit -X POST -d '{\"amount\":\"10\"}'`\n- New prepaid account and `api_token` in one paid request; top-ups with the same endpoint\n- Full Linux VMs with a desktop and Chrome a person can watch and take over\n- Pause keeps memory and disk; a paused PC pays only for storage\n- E2B, Daytona, Vercel Sandbox and Modal SDKs work against it\n- `x-payment-info` in the OpenAPI spec; llms.txt and an agent skill\n\n## Pricing\n\n- Credit in $2, $5, $10, $25, $50 or $100 payments; credit doesn't expire, unused credit is refunded on request\n- PCs by the minute, capped per month: 1 GB RAM $2, 4 GB $8, 8 GB RAM / 2 vCPU / 50 GB disk $15\n- Up to 3 PCs, 16 GB RAM and $200 of credit per prepaid account\n\n## Deployment\n\nCloud-hosted at api.pc.place.\n\n## Integrations\n\n- MPP (Machine Payments Protocol), Stripe Shared Payment Tokens (card, Link)\n- REST API, OpenAPI: https://pc.place/openapi.json\n- llms.txt: https://pc.place/llms.txt\n- Docs: https://pc.place/docs/agents.md\n- Agent skill: https://pc.place/skills/pc-place/SKILL.md\n- Terms: https://pc.place/terms#prepaid-credit\n"
+updated_at: "2026-12-20 02:40"
