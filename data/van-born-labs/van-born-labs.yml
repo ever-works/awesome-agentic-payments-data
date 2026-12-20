@@ -1,0 +1,11 @@
+name: Van Born Labs
+description: "Pay-per-call APIs for AI agents, led by pre-sign security guards for EIP-7702 delegations, Permit2 approvals and ERC-7984 operators. Also web, domain, email and market data. x402 v2, no account or API key, not charged on failure. Remote MCP server. USDC on Base, Solana, Polygon, Arbitrum."
+source_url: https://vanbornlabs.com
+category: Agent Identity & Trust
+tags:
+  - x402
+  - pay-per-call
+  - mcp
+  - security
+  - api
+featured: false
