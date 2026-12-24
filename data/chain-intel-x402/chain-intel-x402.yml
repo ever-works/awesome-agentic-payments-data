@@ -1,0 +1,12 @@
+name: "Chain Intel x402"
+description: "Pay-per-call blockchain lookups for AI agents: address format and checksum checks, wallet balances, transaction status, token information and swap fee comparison. Paid in USDC over x402 v2 on Solana or Base, with no account or API key."
+source_url: "https://chain-intel-x402.netlify.app/"
+category: "Agentic Checkout APIs"
+tags:
+  - "x402"
+  - "api"
+  - "pay-per-call"
+  - "multi-chain"
+icon_url: "https://icons.duckduckgo.com/ip3/chain-intel-x402.netlify.app.ico"
+markdown: "## Overview\n\nChain Intel x402 is a set of small paid endpoints that AI agents call over x402 v2. They cover several networks, including Ethereum, Base, Solana, Bitcoin and TRON.\n\n## Features\n\n- Address check: which network an address belongs to, plus its format and checksum\n- Token unit converter, transaction status and swap fee comparison (against SwapRoute, from the same maker)\n- Wallet balances, token authority and token information\n- Web pages with a free preview for the address, unit, transaction and swap fee tools\n\n## Pricing\n\nMost endpoints cost $0.05 USDC per call, on Solana or Base. No account or API key is needed.\n\n## Links\n\n- Website: <https://chain-intel-x402.netlify.app/>\n- Address tool: <https://chain-intel-x402.netlify.app/address/>\n- OpenAPI: <https://chain-intel-x402.netlify.app/openapi.json>\n"
+updated_at: "2026-12-24 08:50"
