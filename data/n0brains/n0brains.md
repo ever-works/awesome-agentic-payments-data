@@ -1,29 +1,27 @@
 ## Overview
 
-n0brains provides crypto intelligence with auditable per-signal-type win-rates, accessible via 6 pay-per-call x402 endpoints on Base.
+n0brains gives AI agents measured crypto market data. Calls are paid one by one over x402 on Base, or read with a key through a REST API and an MCP server. It places no orders.
 
 ## Features
 
-- Live auditable per-signal-type win-rate at /proof
-- Forward returns vs BTC with 95% CI
-- Underperforming signal types demoted in the open
-- 6 pay-per-call x402 endpoints on Base:
+- 18 pay-per-call x402 endpoints on Base, no account required, among them:
   - Signals
-  - Rotation
-  - Correlation
-  - DEX liquidation map
-  - S/R levels
-  - Macro
-- $0.005/signal USDC
-- No account required
-- MCP server with 23 tools
-- pip install n0brains-cli
-- x402 discovery at api.n0brains.com/.well-known/x402.json
+  - Trader positioning
+  - Liquidation map
+  - Support and resistance levels
+  - Correlation and rotation
+  - Market regime, liquidity and capital flows
+  - Macro and the economic calendar
+  - Check of a planned trade
+- Public record of every signal type at n0brains.com/proof, the failed ones included
+- MCP server with 53 tools at api.n0brains.com/mcp/
+- x402 discovery at api.n0brains.com/.well-known/x402
 
 ## Pricing
 
-- $0.005 per signal USDC on Base
+- $0.005 to $0.03 per call in USDC on Base
+- Free key with limits, and a Pro plan: n0brains.com/pricing
 
 ## Deployment
 
-Cloud-hosted on Base mainnet via x402 payment rail.
+Hosted service. Nothing to install. Analytical content, not financial advice.
